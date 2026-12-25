@@ -1,0 +1,846 @@
+service,domain,organisation,label,consent,account
+ChatGPT,accounts.google.com,Google Accounts,Tracking,Accept All,No Auth
+ChatGPT,accounts.google.com,Google Accounts,Tracking,Accept All,Free
+ChatGPT,accounts.google.com,Google Accounts,Tracking,Accept All,Premium
+ChatGPT,auth-cdn.oaistatic.com,First-party,Cloud/CDN,Accept All,Free
+ChatGPT,auth-cdn.oaistatic.com,First-party,Cloud/CDN,Accept All,Premium
+ChatGPT,auth.openai.com.cdn.cloudflare.net,First-party,Cloud/CDN,Accept All,Free
+ChatGPT,auth.openai.com.cdn.cloudflare.net,First-party,Cloud/CDN,Accept All,Premium
+ChatGPT,browser-intake-datadoghq.com,Datadog,Tracking,Accept All,Free
+ChatGPT,browser-intake-datadoghq.com,Datadog,Tracking,Accept All,Premium
+ChatGPT,cdn.auth0.com,Auth0 Inc.,Tracking,Accept All,Free
+ChatGPT,cdn.auth0.com,Auth0 Inc.,Tracking,Accept All,Premium
+ChatGPT,fonts.gstatic.com,Google API,,Accept All,No Auth
+ChatGPT,fonts.gstatic.com,Google API,,Accept All,Free
+ChatGPT,fonts.gstatic.com,Google API,,Accept All,Premium
+ChatGPT,ogads-pa.clients6.google.com,Google Ads,Tracking,Accept All,No Auth
+ChatGPT,ogads-pa.clients6.google.com,Google Ads,Tracking,Accept All,Free
+ChatGPT,ogads-pa.clients6.google.com,Google Ads,Tracking,Accept All,Premium
+ChatGPT,openaiassets.azureedge.net,Microsoft Azure,Cloud/CDN,Accept All,No Auth
+ChatGPT,openaiassets.azureedge.net,Microsoft Azure,Cloud/CDN,Accept All,Free
+ChatGPT,openaiassets.azureedge.net,Microsoft Azure,Cloud/CDN,Accept All,Premium
+ChatGPT,play.google.com,Other,,Accept All,Premium
+ChatGPT,sentinel.openai.com.cdn.cloudflare.net,First-party,,Accept All,Free
+ChatGPT,sentinel.openai.com.cdn.cloudflare.net,First-party,,Accept All,Premium
+ChatGPT,t0.gstatic.com,Google Cloud,,Accept All,Free
+ChatGPT,t0.gstatic.com,Google Cloud,,Accept All,Premium
+ChatGPT,t1.gstatic.com,Google Cloud,,Accept All,Premium
+ChatGPT,t2.gstatic.com,Google Cloud,,Accept All,Premium
+ChatGPT,t3.gstatic.com,Google Cloud,,Accept All,Free
+ChatGPT,t3.gstatic.com,Google Cloud,,Accept All,Premium
+ChatGPT,www.google.com,Google Search,Tracking,Accept All,No Auth
+ChatGPT,www.google.com,Google Search,Tracking,Accept All,Free
+ChatGPT,www.google.com,Google Search,Tracking,Accept All,Premium
+ChatGPT,www.googleadservices.com,Google Ads,Tracking,Accept All,No Auth
+ChatGPT,www.googleadservices.com,Google Ads,Tracking,Accept All,Free
+ChatGPT,www.googleadservices.com,Google Ads,Tracking,Accept All,Premium
+ChatGPT,www.googletagmanager.com,Google Tag Manager,Tracking,Accept All,No Auth
+ChatGPT,www.googletagmanager.com,Google Tag Manager,Tracking,Accept All,Free
+ChatGPT,www.googletagmanager.com,Google Tag Manager,Tracking,Accept All,Premium
+ChatGPT,www.gstatic.com,Google Cloud,,Accept All,No Auth
+ChatGPT,www.gstatic.com,Google Cloud,,Accept All,Free
+ChatGPT,www.gstatic.com,Google Cloud,,Accept All,Premium
+ChatGPT,accounts.google.com,Google Accounts,Tracking,Ignore Consent,No Auth
+ChatGPT,fonts.gstatic.com,Google API,,Ignore Consent,No Auth
+ChatGPT,ogads-pa.clients6.google.com,Google Ads,Tracking,Ignore Consent,No Auth
+ChatGPT,openaiassets.azureedge.net,Microsoft Azure,Cloud/CDN,Ignore Consent,No Auth
+ChatGPT,play.google.com,Other,,Ignore Consent,No Auth
+ChatGPT,www.google.com,Google Search,Tracking,Ignore Consent,No Auth
+ChatGPT,www.googleadservices.com,Google Ads,Tracking,Ignore Consent,No Auth
+ChatGPT,www.googletagmanager.com,Google Tag Manager,Tracking,Ignore Consent,No Auth
+ChatGPT,www.gstatic.com,Google Cloud,,Ignore Consent,No Auth
+ChatGPT,accounts.google.com,Google Accounts,Tracking,Reject All,No Auth
+ChatGPT,accounts.google.com,Google Accounts,Tracking,Reject All,Free
+ChatGPT,accounts.google.com,Google Accounts,Tracking,Reject All,Premium
+ChatGPT,auth-cdn.oaistatic.com,First-party,Cloud/CDN,Reject All,Free
+ChatGPT,auth-cdn.oaistatic.com,First-party,Cloud/CDN,Reject All,Premium
+ChatGPT,auth.openai.com.cdn.cloudflare.net,First-party,Cloud/CDN,Reject All,Free
+ChatGPT,auth.openai.com.cdn.cloudflare.net,First-party,Cloud/CDN,Reject All,Premium
+ChatGPT,browser-intake-datadoghq.com,Datadog,Tracking,Reject All,Free
+ChatGPT,browser-intake-datadoghq.com,Datadog,Tracking,Reject All,Premium
+ChatGPT,cdn.auth0.com,Auth0 Inc.,Tracking,Reject All,Free
+ChatGPT,cdn.auth0.com,Auth0 Inc.,Tracking,Reject All,Premium
+ChatGPT,fonts.gstatic.com,Google API,,Reject All,No Auth
+ChatGPT,fonts.gstatic.com,Google API,,Reject All,Free
+ChatGPT,fonts.gstatic.com,Google API,,Reject All,Premium
+ChatGPT,ogads-pa.clients6.google.com,Google Ads,Tracking,Reject All,No Auth
+ChatGPT,ogads-pa.clients6.google.com,Google Ads,Tracking,Reject All,Free
+ChatGPT,ogads-pa.clients6.google.com,Google Ads,Tracking,Reject All,Premium
+ChatGPT,openaiassets.azureedge.net,Microsoft Azure,Cloud/CDN,Reject All,No Auth
+ChatGPT,openaiassets.azureedge.net,Microsoft Azure,Cloud/CDN,Reject All,Free
+ChatGPT,openaiassets.azureedge.net,Microsoft Azure,Cloud/CDN,Reject All,Premium
+ChatGPT,play.google.com,Other,,Reject All,Premium
+ChatGPT,sentinel.openai.com.cdn.cloudflare.net,First-party,,Reject All,Free
+ChatGPT,sentinel.openai.com.cdn.cloudflare.net,First-party,,Reject All,Premium
+ChatGPT,www.google.com,Google Search,Tracking,Reject All,No Auth
+ChatGPT,www.google.com,Google Search,Tracking,Reject All,Free
+ChatGPT,www.google.com,Google Search,Tracking,Reject All,Premium
+ChatGPT,www.googleadservices.com,Google Ads,Tracking,Reject All,No Auth
+ChatGPT,www.googleadservices.com,Google Ads,Tracking,Reject All,Free
+ChatGPT,www.googleadservices.com,Google Ads,Tracking,Reject All,Premium
+ChatGPT,www.googletagmanager.com,Google Tag Manager,Tracking,Reject All,No Auth
+ChatGPT,www.googletagmanager.com,Google Tag Manager,Tracking,Reject All,Free
+ChatGPT,www.googletagmanager.com,Google Tag Manager,Tracking,Reject All,Premium
+ChatGPT,www.gstatic.com,Google Cloud,,Reject All,No Auth
+ChatGPT,www.gstatic.com,Google Cloud,,Reject All,Free
+ChatGPT,www.gstatic.com,Google Cloud,,Reject All,Premium
+Claude,accounts.google.com,Google Accounts,Tracking,Accept All,Free
+Claude,accounts.google.com,Google Accounts,Tracking,Accept All,Premium
+Claude,api-iam.intercom.io,Intercom,Tracking,Accept All,Free
+Claude,b-0.hexagon-cdn.com,Sift,Tracking,Accept All,Free
+Claude,b-0.hexagon-cdn.com,Sift,Tracking,Accept All,Premium
+Claude,browser-intake-us5-datadoghq.com,Datadog,Tracking,Accept All,Free
+Claude,browser-intake-us5-datadoghq.com,Datadog,Tracking,Accept All,Premium
+Claude,connect.facebook.net,Meta,Tracking,Accept All,Free
+Claude,connect.facebook.net,Meta,Tracking,Accept All,Premium
+Claude,d8f2pm4haz8u1.cloudfront.net,First-party,Claude/CDN,Accept All,Free
+Claude,d8f2pm4haz8u1.cloudfront.net,First-party,Claude/CDN,Accept All,Premium
+Claude,fonts.gstatic.com,Google API,,Accept All,Free
+Claude,fonts.gstatic.com,Google API,,Accept All,Premium
+Claude,js.intercomcdn.com,Intercom,Tracking,Accept All,Free
+Claude,nexus-websocket-a.intercom.io,Intercom,Tracking,Accept All,Free
+Claude,ogads-pa.clients6.google.com,Google Ads,Tracking,Accept All,Free
+Claude,ogads-pa.clients6.google.com,Google Ads,Tracking,Accept All,Premium
+Claude,play.google.com,Other,,Accept All,Free
+Claude,widget.intercom.io,Intercom,Tracking,Accept All,Free
+Claude,www.google.com,Google Search,Tracking,Accept All,Free
+Claude,www.google.com,Google Search,Tracking,Accept All,Premium
+Claude,www.googleadservices.com,Google Ads,Tracking,Accept All,Free
+Claude,www.googleadservices.com,Google Ads,Tracking,Accept All,Premium
+Claude,www.googletagmanager.com,Google Tag Manager,Tracking,Accept All,Free
+Claude,www.googletagmanager.com,Google Tag Manager,Tracking,Accept All,Premium
+Claude,www.gstatic.com,Google Cloud,,Accept All,Free
+Claude,www.gstatic.com,Google Cloud,,Accept All,Premium
+Claude,accounts.google.com,Google Accounts,Tracking,Ignore Consent,Free
+Claude,accounts.google.com,Google Accounts,Tracking,Ignore Consent,Premium
+Claude,b-0.hexagon-cdn.com,Sift,Tracking,Ignore Consent,Free
+Claude,b-0.hexagon-cdn.com,Sift,Tracking,Ignore Consent,Premium
+Claude,d8f2pm4haz8u1.cloudfront.net,First-party,Claude/CDN,Ignore Consent,Free
+Claude,d8f2pm4haz8u1.cloudfront.net,First-party,Claude/CDN,Ignore Consent,Premium
+Claude,fonts.gstatic.com,Google API,,Ignore Consent,Free
+Claude,fonts.gstatic.com,Google API,,Ignore Consent,Premium
+Claude,ogads-pa.clients6.google.com,Google Ads,Tracking,Ignore Consent,Free
+Claude,ogads-pa.clients6.google.com,Google Ads,Tracking,Ignore Consent,Premium
+Claude,play.google.com,Other,,Ignore Consent,Premium
+Claude,www.google.com,Google Search,Tracking,Ignore Consent,Free
+Claude,www.google.com,Google Search,Tracking,Ignore Consent,Premium
+Claude,www.googleadservices.com,Google Ads,Tracking,Ignore Consent,Free
+Claude,www.googleadservices.com,Google Ads,Tracking,Ignore Consent,Premium
+Claude,www.googletagmanager.com,Google Tag Manager,Tracking,Ignore Consent,Free
+Claude,www.googletagmanager.com,Google Tag Manager,Tracking,Ignore Consent,Premium
+Claude,www.gstatic.com,Google Cloud,,Ignore Consent,Free
+Claude,www.gstatic.com,Google Cloud,,Ignore Consent,Premium
+Claude,accounts.google.com,Google Accounts,Tracking,Reject All,Free
+Claude,accounts.google.com,Google Accounts,Tracking,Reject All,Premium
+Claude,b-0.hexagon-cdn.com,Sift,Tracking,Reject All,Free
+Claude,b-0.hexagon-cdn.com,Sift,Tracking,Reject All,Premium
+Claude,d8f2pm4haz8u1.cloudfront.net,First-party,Claude/CDN,Reject All,Free
+Claude,d8f2pm4haz8u1.cloudfront.net,First-party,Claude/CDN,Reject All,Premium
+Claude,fonts.gstatic.com,Google API,,Reject All,Free
+Claude,fonts.gstatic.com,Google API,,Reject All,Premium
+Claude,ogads-pa.clients6.google.com,Google Ads,Tracking,Reject All,Free
+Claude,ogads-pa.clients6.google.com,Google Ads,Tracking,Reject All,Premium
+Claude,www.google.com,Google Search,Tracking,Reject All,Free
+Claude,www.google.com,Google Search,Tracking,Reject All,Premium
+Claude,www.googleadservices.com,Google Ads,Tracking,Reject All,Free
+Claude,www.googleadservices.com,Google Ads,Tracking,Reject All,Premium
+Claude,www.googletagmanager.com,Google Tag Manager,Tracking,Reject All,Free
+Claude,www.googletagmanager.com,Google Tag Manager,Tracking,Reject All,Premium
+Claude,www.gstatic.com,Google Cloud,,Reject All,Free
+Claude,www.gstatic.com,Google Cloud,,Reject All,Premium
+Copilot,aadcdn.msauth.net,First-party,Tracking,Accept All,Free
+Copilot,aadcdn.msftauth.net,First-party,Tracking,Accept All,Free
+Copilot,accounts.google.com,Google Accounts,Tracking,Accept All,Premium
+Copilot,accounts.google.es,Google Accounts,Tracking,Accept All,Premium
+Copilot,accounts.youtube.com,Google Accounts,Tracking,Accept All,Premium
+Copilot,api.sprig.com,Sprig,Tracking,Accept All,No Auth
+Copilot,api.sprig.com,Sprig,Tracking,Accept All,Free
+Copilot,api.sprig.com,Sprig,Tracking,Accept All,Premium
+Copilot,auth.copilot.microsoft.com,Microsoft,First-party,Accept All,Premium
+Copilot,bat.bing.com,First-party,Tracking,Accept All,Free
+Copilot,bat.bing.com,First-party,Tracking,Accept All,Premium
+Copilot,bat.bing.net,First-party,Tracking,Accept All,Free
+Copilot,bat.bing.net,First-party,Tracking,Accept All,Premium
+Copilot,browser.events.data.microsoft.com,First-party,Tracking,Accept All,No Auth
+Copilot,browser.events.data.microsoft.com,First-party,Tracking,Accept All,Free
+Copilot,browser.events.data.microsoft.com,First-party,Tracking,Accept All,Premium
+Copilot,c.bing.com,First-party,Tracking,Accept All,No Auth
+Copilot,c.bing.com,First-party,Tracking,Accept All,Free
+Copilot,c.bing.com,First-party,Tracking,Accept All,Premium
+Copilot,cdn.sprig.com,Sprig,Tracking,Accept All,No Auth
+Copilot,cdn.sprig.com,Sprig,Tracking,Accept All,Free
+Copilot,cdn.sprig.com,Sprig,Tracking,Accept All,Premium
+Copilot,challenges.cloudflare.com,First-party,Anti-bot,Accept All,No Auth
+Copilot,challenges.cloudflare.com,First-party,Anti-bot,Accept All,Free
+Copilot,config.edge.skype.com,First-party,,Accept All,Free
+Copilot,content.lifecycle.office.net,First-party,,Accept All,Free
+Copilot,copilot.fun,First-party,,Accept All,No Auth
+Copilot,copilot.fun,First-party,,Accept All,Free
+Copilot,copilot.fun,First-party,,Accept All,Premium
+Copilot,copilot.microsoft.com,First-party,,Accept All,No Auth
+Copilot,copilot.microsoft.com,First-party,,Accept All,Free
+Copilot,copilot.microsoft.com,First-party,,Accept All,Premium
+Copilot,df.cfp.microsoft.com,First-party,,Accept All,Free
+Copilot,eu-mobile.events.data.microsoft.com,First-party,,Accept All,Free
+Copilot,fonts.gstatic.com,Google API,,Accept All,No Auth
+Copilot,fonts.gstatic.com,Google API,,Accept All,Free
+Copilot,fonts.gstatic.com,Google API,,Accept All,Premium
+Copilot,fpt.live.com,First-party,,Accept All,Free
+Copilot,graph.microsoft.com,First-party,,Accept All,Free
+Copilot,lh3.googleusercontent.com,Google User Content,Tracking,Accept All,Premium
+Copilot,login.live.com,First-party,Tracking,Accept All,No Auth
+Copilot,login.live.com,First-party,Tracking,Accept All,Free
+Copilot,login.live.com,First-party,Tracking,Accept All,Premium
+Copilot,login.microsoftonline.com,First-party,Tracking,Accept All,No Auth
+Copilot,login.microsoftonline.com,First-party,Tracking,Accept All,Free
+Copilot,login.microsoftonline.com,First-party,Tracking,Accept All,Premium
+Copilot,logincdn.msftauth.net,First-party,Tracking,Accept All,Free
+Copilot,o4508134825000960.ingest.us.sentry.io,Sentry,Tracking,Accept All,No Auth
+Copilot,o4508134825000960.ingest.us.sentry.io,Sentry,Tracking,Accept All,Free
+Copilot,o4508134825000960.ingest.us.sentry.io,Sentry,Tracking,Accept All,Premium
+Copilot,ogads-pa.clients6.google.com,Google Ads,Tracking,Accept All,No Auth
+Copilot,ogads-pa.clients6.google.com,Google Ads,Tracking,Accept All,Free
+Copilot,ogads-pa.clients6.google.com,Google Ads,Tracking,Accept All,Premium
+Copilot,play.google.com,Other,,Accept All,No Auth
+Copilot,play.google.com,Other,,Accept All,Free
+Copilot,play.google.com,Other,,Accept All,Premium
+Copilot,services.bingapis.com,First-party,,Accept All,No Auth
+Copilot,services.bingapis.com,First-party,,Accept All,Free
+Copilot,services.bingapis.com,First-party,,Accept All,Premium
+Copilot,ts1.mm.bing.net,First-Party,,Accept All,Free
+Copilot,ts2.mm.bing.net,First-Party,,Accept All,Free
+Copilot,ts3.mm.bing.net,First-Party,,Accept All,Free
+Copilot,ts4.explicit.bing.net,First-Party,,Accept All,Free
+Copilot,ts4.mm.bing.net,First-Party,,Accept All,Free
+Copilot,wps-picasso-prod-neu.webpubsub.azure.com,First-Party,Cloud/CDN,Accept All,No Auth
+Copilot,wps-picasso-prod-neu.webpubsub.azure.com,First-Party,Cloud/CDN,Accept All,Free
+Copilot,wps-picasso-prod-neu.webpubsub.azure.com,First-Party,Cloud/CDN,Accept All,Premium
+Copilot,www.bing.com,First-Party,,Accept All,Free
+Copilot,www.google.com,Google Search,Tracking,Accept All,No Auth
+Copilot,www.google.com,Google Search,Tracking,Accept All,Free
+Copilot,www.google.com,Google Search,Tracking,Accept All,Premium
+Copilot,www.googleadservices.com,Google Ads,Tracking,Accept All,No Auth
+Copilot,www.googleadservices.com,Google Ads,Tracking,Accept All,Free
+Copilot,www.googleadservices.com,Google Ads,Tracking,Accept All,Premium
+Copilot,www.googletagmanager.com,Google Tag Manager,Tracking,Accept All,No Auth
+Copilot,www.googletagmanager.com,Google Tag Manager,Tracking,Accept All,Free
+Copilot,www.googletagmanager.com,Google Tag Manager,Tracking,Accept All,Premium
+Copilot,www.gstatic.com,Google Cloud,,Accept All,No Auth
+Copilot,www.gstatic.com,Google Cloud,,Accept All,Free
+Copilot,www.gstatic.com,Google Cloud,,Accept All,Premium
+Copilot,aadcdn.msauth.net,First-party,Tracking,Ignore Consent,Free
+Copilot,accounts.google.com,Google Accounts,Tracking,Ignore Consent,Premium
+Copilot,accounts.google.es,Google Accounts,Tracking,Ignore Consent,Premium
+Copilot,accounts.youtube.com,Google Accounts,Tracking,Ignore Consent,Premium
+Copilot,api.sprig.com,Sprig,Tracking,Ignore Consent,No Auth
+Copilot,api.sprig.com,Sprig,Tracking,Ignore Consent,Free
+Copilot,api.sprig.com,Sprig,Tracking,Ignore Consent,Premium
+Copilot,auth.copilot.microsoft.com,Microsoft,First-party,Ignore Consent,Premium
+Copilot,browser.events.data.microsoft.com,First-party,Tracking,Ignore Consent,No Auth
+Copilot,browser.events.data.microsoft.com,First-party,Tracking,Ignore Consent,Free
+Copilot,browser.events.data.microsoft.com,First-party,Tracking,Ignore Consent,Premium
+Copilot,cdn.sprig.com,Sprig,Tracking,Ignore Consent,No Auth
+Copilot,cdn.sprig.com,Sprig,Tracking,Ignore Consent,Free
+Copilot,cdn.sprig.com,Sprig,Tracking,Ignore Consent,Premium
+Copilot,challenges.cloudflare.com,First-party,Anti-bot,Ignore Consent,No Auth
+Copilot,copilot.fun,First-party,,Ignore Consent,No Auth
+Copilot,copilot.fun,First-party,,Ignore Consent,Free
+Copilot,copilot.fun,First-party,,Ignore Consent,Premium
+Copilot,copilot.microsoft.com,First-party,,Ignore Consent,No Auth
+Copilot,copilot.microsoft.com,First-party,,Ignore Consent,Free
+Copilot,copilot.microsoft.com,First-party,,Ignore Consent,Premium
+Copilot,df.cfp.microsoft.com,First-party,,Ignore Consent,Free
+Copilot,eu-mobile.events.data.microsoft.com,First-party,,Ignore Consent,Free
+Copilot,fonts.gstatic.com,Google API,,Ignore Consent,No Auth
+Copilot,fonts.gstatic.com,Google API,,Ignore Consent,Free
+Copilot,fonts.gstatic.com,Google API,,Ignore Consent,Premium
+Copilot,fpt.live.com,First-party,,Ignore Consent,Free
+Copilot,graph.microsoft.com,First-party,,Ignore Consent,Free
+Copilot,lh3.googleusercontent.com,Google User Content,Tracking,Ignore Consent,Premium
+Copilot,login.live.com,First-party,Tracking,Ignore Consent,No Auth
+Copilot,login.live.com,First-party,Tracking,Ignore Consent,Free
+Copilot,login.live.com,First-party,Tracking,Ignore Consent,Premium
+Copilot,login.microsoftonline.com,First-party,Tracking,Ignore Consent,No Auth
+Copilot,login.microsoftonline.com,First-party,Tracking,Ignore Consent,Free
+Copilot,login.microsoftonline.com,First-party,Tracking,Ignore Consent,Premium
+Copilot,logincdn.msftauth.net,First-party,Tracking,Ignore Consent,Free
+Copilot,o4508134825000960.ingest.us.sentry.io,Sentry,Tracking,Ignore Consent,No Auth
+Copilot,o4508134825000960.ingest.us.sentry.io,Sentry,Tracking,Ignore Consent,Free
+Copilot,o4508134825000960.ingest.us.sentry.io,Sentry,Tracking,Ignore Consent,Premium
+Copilot,ogads-pa.clients6.google.com,Google Ads,Tracking,Ignore Consent,No Auth
+Copilot,ogads-pa.clients6.google.com,Google Ads,Tracking,Ignore Consent,Free
+Copilot,ogads-pa.clients6.google.com,Google Ads,Tracking,Ignore Consent,Premium
+Copilot,play.google.com,Other,,Ignore Consent,No Auth
+Copilot,play.google.com,Other,,Ignore Consent,Free
+Copilot,play.google.com,Other,,Ignore Consent,Premium
+Copilot,services.bingapis.com,First-party,,Ignore Consent,No Auth
+Copilot,services.bingapis.com,First-party,,Ignore Consent,Free
+Copilot,services.bingapis.com,First-party,,Ignore Consent,Premium
+Copilot,ts1.mm.bing.net,First-Party,,Ignore Consent,No Auth
+Copilot,ts3.mm.bing.net,First-Party,,Ignore Consent,No Auth
+Copilot,ts4.mm.bing.net,First-Party,,Ignore Consent,No Auth
+Copilot,wps-picasso-prod-neu.webpubsub.azure.com,First-Party,Cloud/CDN,Ignore Consent,No Auth
+Copilot,wps-picasso-prod-neu.webpubsub.azure.com,First-Party,Cloud/CDN,Ignore Consent,Free
+Copilot,wps-picasso-prod-neu.webpubsub.azure.com,First-Party,Cloud/CDN,Ignore Consent,Premium
+Copilot,www.google.com,Google Search,Tracking,Ignore Consent,No Auth
+Copilot,www.google.com,Google Search,Tracking,Ignore Consent,Free
+Copilot,www.google.com,Google Search,Tracking,Ignore Consent,Premium
+Copilot,www.googleadservices.com,Google Ads,Tracking,Ignore Consent,No Auth
+Copilot,www.googleadservices.com,Google Ads,Tracking,Ignore Consent,Free
+Copilot,www.googleadservices.com,Google Ads,Tracking,Ignore Consent,Premium
+Copilot,www.googletagmanager.com,Google Tag Manager,Tracking,Ignore Consent,No Auth
+Copilot,www.googletagmanager.com,Google Tag Manager,Tracking,Ignore Consent,Free
+Copilot,www.googletagmanager.com,Google Tag Manager,Tracking,Ignore Consent,Premium
+Copilot,www.gstatic.com,Google Cloud,,Ignore Consent,No Auth
+Copilot,www.gstatic.com,Google Cloud,,Ignore Consent,Free
+Copilot,www.gstatic.com,Google Cloud,,Ignore Consent,Premium
+Copilot,aadcdn.msauth.net,First-party,Tracking,Reject All,Free
+Copilot,accounts.google.com,Google Accounts,Tracking,Reject All,Premium
+Copilot,accounts.google.es,Google Accounts,Tracking,Reject All,Premium
+Copilot,accounts.youtube.com,Google Accounts,Tracking,Reject All,Premium
+Copilot,api.sprig.com,Sprig,Tracking,Reject All,No Auth
+Copilot,api.sprig.com,Sprig,Tracking,Reject All,Free
+Copilot,api.sprig.com,Sprig,Tracking,Reject All,Premium
+Copilot,auth.copilot.microsoft.com,Microsoft,First-party,Reject All,Premium
+Copilot,browser.events.data.microsoft.com,First-party,Tracking,Reject All,No Auth
+Copilot,browser.events.data.microsoft.com,First-party,Tracking,Reject All,Free
+Copilot,browser.events.data.microsoft.com,First-party,Tracking,Reject All,Premium
+Copilot,cdn.sprig.com,Sprig,Tracking,Reject All,No Auth
+Copilot,cdn.sprig.com,Sprig,Tracking,Reject All,Free
+Copilot,cdn.sprig.com,Sprig,Tracking,Reject All,Premium
+Copilot,challenges.cloudflare.com,First-party,Anti-bot,Reject All,No Auth
+Copilot,copilot.fun,First-party,,Reject All,No Auth
+Copilot,copilot.fun,First-party,,Reject All,Free
+Copilot,copilot.fun,First-party,,Reject All,Premium
+Copilot,copilot.microsoft.com,First-party,,Reject All,No Auth
+Copilot,copilot.microsoft.com,First-party,,Reject All,Free
+Copilot,copilot.microsoft.com,First-party,,Reject All,Premium
+Copilot,df.cfp.microsoft.com,First-party,,Reject All,Free
+Copilot,eu-mobile.events.data.microsoft.com,First-party,,Reject All,Free
+Copilot,fonts.gstatic.com,Google API,,Reject All,No Auth
+Copilot,fonts.gstatic.com,Google API,,Reject All,Free
+Copilot,fonts.gstatic.com,Google API,,Reject All,Premium
+Copilot,fpt.live.com,First-party,,Reject All,Free
+Copilot,graph.microsoft.com,First-party,,Reject All,Free
+Copilot,lh3.googleusercontent.com,Google User Content,Tracking,Reject All,Premium
+Copilot,login.live.com,First-party,Tracking,Reject All,No Auth
+Copilot,login.live.com,First-party,Tracking,Reject All,Free
+Copilot,login.live.com,First-party,Tracking,Reject All,Premium
+Copilot,login.microsoftonline.com,First-party,Tracking,Reject All,No Auth
+Copilot,login.microsoftonline.com,First-party,Tracking,Reject All,Free
+Copilot,login.microsoftonline.com,First-party,Tracking,Reject All,Premium
+Copilot,logincdn.msftauth.net,First-party,Tracking,Reject All,Free
+Copilot,o4508134825000960.ingest.us.sentry.io,Sentry,Tracking,Reject All,No Auth
+Copilot,o4508134825000960.ingest.us.sentry.io,Sentry,Tracking,Reject All,Free
+Copilot,o4508134825000960.ingest.us.sentry.io,Sentry,Tracking,Reject All,Premium
+Copilot,ogads-pa.clients6.google.com,Google Ads,Tracking,Reject All,No Auth
+Copilot,ogads-pa.clients6.google.com,Google Ads,Tracking,Reject All,Free
+Copilot,ogads-pa.clients6.google.com,Google Ads,Tracking,Reject All,Premium
+Copilot,play.google.com,Other,,Reject All,No Auth
+Copilot,play.google.com,Other,,Reject All,Free
+Copilot,play.google.com,Other,,Reject All,Premium
+Copilot,services.bingapis.com,First-party,,Reject All,No Auth
+Copilot,services.bingapis.com,First-party,,Reject All,Free
+Copilot,services.bingapis.com,First-party,,Reject All,Premium
+Copilot,ts1.mm.bing.net,First-Party,,Reject All,No Auth
+Copilot,wps-picasso-prod-eus2.webpubsub.azure.com,First-Party,Cloud/CDN,Reject All,Free
+Copilot,wps-picasso-prod-neu.webpubsub.azure.com,First-Party,Cloud/CDN,Reject All,No Auth
+Copilot,wps-picasso-prod-neu.webpubsub.azure.com,First-Party,Cloud/CDN,Reject All,Premium
+Copilot,www.google.com,Google Search,Tracking,Reject All,No Auth
+Copilot,www.google.com,Google Search,Tracking,Reject All,Free
+Copilot,www.google.com,Google Search,Tracking,Reject All,Premium
+Copilot,www.googleadservices.com,Google Ads,Tracking,Reject All,No Auth
+Copilot,www.googleadservices.com,Google Ads,Tracking,Reject All,Free
+Copilot,www.googleadservices.com,Google Ads,Tracking,Reject All,Premium
+Copilot,www.googletagmanager.com,Google Tag Manager,Tracking,Reject All,No Auth
+Copilot,www.googletagmanager.com,Google Tag Manager,Tracking,Reject All,Free
+Copilot,www.googletagmanager.com,Google Tag Manager,Tracking,Reject All,Premium
+Copilot,www.gstatic.com,Google Cloud,,Reject All,No Auth
+Copilot,www.gstatic.com,Google Cloud,,Reject All,Free
+Copilot,www.gstatic.com,Google Cloud,,Reject All,Premium
+DeepSeek,a0fea896111e.5368fe9c.eu-west-1.token.awswaf.com,AWS,Cloud/CDN,Accept All,Free
+DeepSeek,appleid.cdn-apple.com,Apple,Tracking,Accept All,Free
+DeepSeek,cdn.deepseek.com.436b7a4e.cdnhwcqwg14.com,First-party,,Accept All,Free
+DeepSeek,challenges.cloudflare.com,First-party,Anti-bot,Accept All,Free
+DeepSeek,d3bbv8sr76az5s.cloudfront.net,First-party,Claude/CDN,Accept All,Free
+DeepSeek,dlxu0q5zrzfpv.cloudfront.net,First-party,,Accept All,Free
+DeepSeek,fonts.gstatic.com,Google API,,Accept All,Free
+DeepSeek,fp-it-acc.portal101.cn,ShuMei,Tracking,Accept All,Free
+DeepSeek,ogads-pa.clients6.google.com,Google Ads,Tracking,Accept All,Free
+DeepSeek,www.google.com,Google Search,Tracking,Accept All,Free
+DeepSeek,www.googleadservices.com,Google Ads,Tracking,Accept All,Free
+DeepSeek,www.googletagmanager.com,Google Tag Manager,Tracking,Accept All,Free
+DeepSeek,www.gstatic.com,Google Cloud,,Accept All,Free
+DeepSeek,a0fea896111e.5368fe9c.eu-west-1.token.awswaf.com,AWS,Cloud/CDN,Ignore Consent,Free
+DeepSeek,appleid.cdn-apple.com,Apple,Tracking,Ignore Consent,Free
+DeepSeek,cdn.deepseek.com.436b7a4e.cdnhwcqwg14.com,First-party,,Ignore Consent,Free
+DeepSeek,challenges.cloudflare.com,First-party,Anti-bot,Ignore Consent,Free
+DeepSeek,d3bbv8sr76az5s.cloudfront.net,First-party,Claude/CDN,Ignore Consent,Free
+DeepSeek,dlxu0q5zrzfpv.cloudfront.net,First-party,,Ignore Consent,Free
+DeepSeek,fonts.gstatic.com,Google API,,Ignore Consent,Free
+DeepSeek,fp-it-acc.portal101.cn,ShuMei,Tracking,Ignore Consent,Free
+DeepSeek,ogads-pa.clients6.google.com,Google Ads,Tracking,Ignore Consent,Free
+DeepSeek,play.google.com,Other,,Ignore Consent,Free
+DeepSeek,www.google.com,Google Search,Tracking,Ignore Consent,Free
+DeepSeek,www.googleadservices.com,Google Ads,Tracking,Ignore Consent,Free
+DeepSeek,www.googletagmanager.com,Google Tag Manager,Tracking,Ignore Consent,Free
+DeepSeek,www.gstatic.com,Google Cloud,,Ignore Consent,Free
+DeepSeek,a0fea896111e.5368fe9c.eu-west-1.token.awswaf.com,AWS,Cloud/CDN,Reject All,Free
+DeepSeek,appleid.cdn-apple.com,Apple,Tracking,Reject All,Free
+DeepSeek,cdn.deepseek.com.436b7a4e.cdnhwcqwg14.com,First-party,,Reject All,Free
+DeepSeek,challenges.cloudflare.com,First-party,Anti-bot,Reject All,Free
+DeepSeek,d3bbv8sr76az5s.cloudfront.net,First-party,Claude/CDN,Reject All,Free
+DeepSeek,dlxu0q5zrzfpv.cloudfront.net,First-party,,Reject All,Free
+DeepSeek,fonts.gstatic.com,Google API,,Reject All,Free
+DeepSeek,fp-it-acc.portal101.cn,ShuMei,Tracking,Reject All,Free
+DeepSeek,ogads-pa.clients6.google.com,Google Ads,Tracking,Reject All,Free
+DeepSeek,play.google.com,Other,,Reject All,Free
+DeepSeek,www.google.com,Google Search,Tracking,Reject All,Free
+DeepSeek,www.googleadservices.com,Google Ads,Tracking,Reject All,Free
+DeepSeek,www.googletagmanager.com,Google Tag Manager,Tracking,Reject All,Free
+DeepSeek,www.gstatic.com,Google Cloud,,Reject All,Free
+Gemini,accounts.google.com,First-party,Tracking,Accept All,Free
+Gemini,accounts.google.com,First-party,Tracking,Accept All,Premium
+Gemini,accounts.google.es,First-party,Tracking,Accept All,Free
+Gemini,accounts.youtube.com,First-party,Tracking,Accept All,Free
+Gemini,consent.google.com,First-party,CMP,Accept All,No Auth
+Gemini,consent.google.com,First-party,CMP,Accept All,Free
+Gemini,encrypted-tbn0.gstatic.com,First-party,,Accept All,Free
+Gemini,encrypted-tbn1.gstatic.com,First-party,,Accept All,Free
+Gemini,fonts.gstatic.com,First-party,,Accept All,No Auth
+Gemini,fonts.gstatic.com,First-party,,Accept All,Free
+Gemini,gemini.google.com,First-party,,Accept All,No Auth
+Gemini,gemini.google.com,First-party,,Accept All,Free
+Gemini,gemini.google.com,First-party,,Accept All,Premium
+Gemini,gemini.gstatic.com,First-party,,Accept All,No Auth
+Gemini,gemini.gstatic.com,First-party,,Accept All,Free
+Gemini,lh3.google.com,First-party,,Accept All,Free
+Gemini,lh3.google.com,First-party,,Accept All,Premium
+Gemini,lh3.googleusercontent.com,First-party,Tracking,Accept All,No Auth
+Gemini,lh3.googleusercontent.com,First-party,Tracking,Accept All,Free
+Gemini,lh3.googleusercontent.com,First-party,Tracking,Accept All,Premium
+Gemini,ogads-pa.clients6.google.com,Google Ads,Tracking,Accept All,No Auth
+Gemini,ogads-pa.clients6.google.com,Google Ads,Tracking,Accept All,Free
+Gemini,play.google.com,Other,,Accept All,No Auth
+Gemini,play.google.com,Other,,Accept All,Free
+Gemini,region1.google-analytics.com,Google Analytics,Tracking,Accept All,No Auth
+Gemini,region1.google-analytics.com,Google Analytics,Tracking,Accept All,Free
+Gemini,signaler-pa.clients6.google.com,First-Party,,Accept All,No Auth
+Gemini,signaler-pa.clients6.google.com,First-Party,,Accept All,Free
+Gemini,waa-pa.clients6.google.com,First-Party,,Accept All,No Auth
+Gemini,waa-pa.clients6.google.com,First-Party,,Accept All,Free
+Gemini,www.google.com,Google Search,Tracking,Accept All,No Auth
+Gemini,www.google.com,Google Search,Tracking,Accept All,Free
+Gemini,www.googleadservices.com,Google Ads,Tracking,Accept All,No Auth
+Gemini,www.googleadservices.com,Google Ads,Tracking,Accept All,Free
+Gemini,www.googletagmanager.com,Google Tag Manager,Tracking,Accept All,No Auth
+Gemini,www.googletagmanager.com,Google Tag Manager,Tracking,Accept All,Free
+Gemini,www.gstatic.com,First-Party,,Accept All,No Auth
+Gemini,www.gstatic.com,First-Party,,Accept All,Free
+Gemini,www.gstatic.com,First-Party,,Accept All,Premium
+Gemini,,First-Party,,Accept All,No Auth
+Gemini,accounts.google.com,First-party,Tracking,Reject All,Free
+Gemini,accounts.google.com,First-party,Tracking,Reject All,Premium
+Gemini,accounts.google.es,First-party,Tracking,Reject All,Free
+Gemini,accounts.youtube.com,First-party,Tracking,Reject All,Free
+Gemini,consent.google.com,First-party,CMP,Reject All,No Auth
+Gemini,consent.google.com,First-party,CMP,Reject All,Free
+Gemini,encrypted-tbn2.gstatic.com,First-party,,Reject All,Free
+Gemini,encrypted-tbn2.gstatic.com,First-party,,Reject All,Premium
+Gemini,encrypted-tbn3.gstatic.com,First-party,,Reject All,Premium
+Gemini,fonts.gstatic.com,First-party,,Reject All,No Auth
+Gemini,fonts.gstatic.com,First-party,,Reject All,Free
+Gemini,fonts.gstatic.com,First-party,,Reject All,Premium
+Gemini,gemini.google.com,First-party,,Reject All,No Auth
+Gemini,gemini.google.com,First-party,,Reject All,Free
+Gemini,gemini.google.com,First-party,,Reject All,Premium
+Gemini,gemini.gstatic.com,First-party,,Reject All,No Auth
+Gemini,gemini.gstatic.com,First-party,,Reject All,Free
+Gemini,lh3.google.com,First-party,,Reject All,Free
+Gemini,lh3.google.com,First-party,,Reject All,Premium
+Gemini,lh3.googleusercontent.com,First-party,Tracking,Reject All,No Auth
+Gemini,lh3.googleusercontent.com,First-party,Tracking,Reject All,Free
+Gemini,lh3.googleusercontent.com,First-party,Tracking,Reject All,Premium
+Gemini,ogads-pa.clients6.google.com,Google Ads,Tracking,Reject All,No Auth
+Gemini,ogads-pa.clients6.google.com,Google Ads,Tracking,Reject All,Free
+Gemini,play.google.com,Other,,Reject All,No Auth
+Gemini,play.google.com,Other,,Reject All,Free
+Gemini,region1.google-analytics.com,Google Analytics,Tracking,Reject All,Free
+Gemini,signaler-pa.clients6.google.com,First-Party,,Reject All,No Auth
+Gemini,signaler-pa.clients6.google.com,First-Party,,Reject All,Free
+Gemini,waa-pa.clients6.google.com,First-Party,,Reject All,No Auth
+Gemini,waa-pa.clients6.google.com,First-Party,,Reject All,Free
+Gemini,www.google.com,Google Search,Tracking,Reject All,No Auth
+Gemini,www.google.com,Google Search,Tracking,Reject All,Free
+Gemini,www.google.com,Google Search,Tracking,Reject All,Premium
+Gemini,www.googleadservices.com,Google Ads,Tracking,Reject All,Free
+Gemini,www.googleadservices.com,Google Ads,Tracking,Reject All,Premium
+Gemini,www.googletagmanager.com,Google Tag Manager,Tracking,Reject All,Free
+Gemini,www.googletagmanager.com,Google Tag Manager,Tracking,Reject All,Premium
+Gemini,www.gstatic.com,First-Party,,Reject All,No Auth
+Gemini,www.gstatic.com,First-Party,,Reject All,Free
+Gemini,www.gstatic.com,First-Party,,Reject All,Premium
+Gemini,,First-Party,,Reject All,No Auth
+Gemini,,First-Party,,Reject All,Free
+Grok,analytics.tiktok.com,TikTok,Tracking,Accept All,No Auth
+Grok,analytics.tiktok.com,TikTok,Tracking,Accept All,Free
+Grok,analytics.tiktok.com,TikTok,Tracking,Accept All,Premium
+Grok,apis.google.com,Google APIs,Tracking,Accept All,No Auth
+Grok,apis.google.com,Google APIs,Tracking,Accept All,Free
+Grok,apis.google.com,Google APIs,Tracking,Accept All,Premium
+Grok,auth.grokipedia.com,Grok,First-party,Accept All,Free
+Grok,auth.grokipedia.com,Grok,First-party,Accept All,Premium
+Grok,auth.grokusercontent.com,Grok,First-party,Accept All,Free
+Grok,auth.grokusercontent.com,Grok,First-party,Accept All,Premium
+Grok,capi-automation.s3.us-east-2.amazonaws.com,AWS,Cloud/CDN,Accept All,No Auth
+Grok,capi-automation.s3.us-east-2.amazonaws.com,AWS,Cloud/CDN,Accept All,Free
+Grok,capi-automation.s3.us-east-2.amazonaws.com,AWS,Cloud/CDN,Accept All,Premium
+Grok,cdn.cookielaw.org,OneTrust,Tracking,Accept All,No Auth
+Grok,cdn.cookielaw.org,OneTrust,Tracking,Accept All,Free
+Grok,cdn.cookielaw.org,OneTrust,Tracking,Accept All,Premium
+Grok,challenges.cloudflare.com,First-party,Anti-bot,Accept All,Free
+Grok,challenges.cloudflare.com,First-party,Anti-bot,Accept All,Premium
+Grok,connect.facebook.net,Meta,Tracking,Accept All,No Auth
+Grok,connect.facebook.net,Meta,Tracking,Accept All,Free
+Grok,connect.facebook.net,Meta,Tracking,Accept All,Premium
+Grok,geolocation.onetrust.com,OneTrust,Tracking,Accept All,No Auth
+Grok,geolocation.onetrust.com,OneTrust,Tracking,Accept All,Free
+Grok,geolocation.onetrust.com,OneTrust,Tracking,Accept All,Premium
+Grok,googleads.g.doubleclick.net,Doubleclick,Tracking,Accept All,No Auth
+Grok,googleads.g.doubleclick.net,Doubleclick,Tracking,Accept All,Free
+Grok,googleads.g.doubleclick.net,Doubleclick,Tracking,Accept All,Premium
+Grok,js.stripe.com,Stripe,Tracking,Accept All,No Auth
+Grok,js.stripe.com,Stripe,Tracking,Accept All,Free
+Grok,js.stripe.com,Stripe,Tracking,Accept All,Premium
+Grok,m.stripe.com,Stripe,Tracking,Accept All,No Auth
+Grok,m.stripe.com,Stripe,Tracking,Accept All,Free
+Grok,m.stripe.com,Stripe,Tracking,Accept All,Premium
+Grok,m.stripe.network,Stripe,Tracking,Accept All,No Auth
+Grok,m.stripe.network,Stripe,Tracking,Accept All,Free
+Grok,m.stripe.network,Stripe,Tracking,Accept All,Premium
+Grok,privacyportal.onetrust.com,OneTrust,Tracking,Accept All,No Auth
+Grok,privacyportal.onetrust.com,OneTrust,Tracking,Accept All,Free
+Grok,privacyportal.onetrust.com,OneTrust,Tracking,Accept All,Premium
+Grok,sgtm-prod-985009374134.us-central1.run.app,Google Tag Manager,Tracking,Accept All,No Auth
+Grok,sgtm-prod-985009374134.us-central1.run.app,Google Tag Manager,Tracking,Accept All,Free
+Grok,sgtm-prod-985009374134.us-central1.run.app,Google Tag Manager,Tracking,Accept All,Premium
+Grok,stapecdn.com,Stape,Tracking,Accept All,No Auth
+Grok,stapecdn.com,Stape,Tracking,Accept All,Free
+Grok,stapecdn.com,Stape,Tracking,Accept All,Premium
+Grok,static.ads-twitter.com,Twitter Ads,Tracking,Accept All,No Auth
+Grok,static.ads-twitter.com,Twitter Ads,Tracking,Accept All,Free
+Grok,static.ads-twitter.com,Twitter Ads,Tracking,Accept All,Premium
+Grok,static.cloudflareinsights.com,First-Party,,Accept All,No Auth
+Grok,static.cloudflareinsights.com,First-Party,,Accept All,Free
+Grok,static.cloudflareinsights.com,First-Party,,Accept All,Premium
+Grok,t.co,First-Party,,Accept All,No Auth
+Grok,t.co,First-Party,,Accept All,Free
+Grok,t.co,First-Party,,Accept All,Premium
+Grok,t0.gstatic.com,Google Cloud,,Accept All,Free
+Grok,t0.gstatic.com,Google Cloud,,Accept All,Premium
+Grok,t1.gstatic.com,Google Cloud,,Accept All,Free
+Grok,t1.gstatic.com,Google Cloud,,Accept All,Premium
+Grok,t2.gstatic.com,Google Cloud,,Accept All,Free
+Grok,t3.gstatic.com,Google Cloud,,Accept All,Free
+Grok,t3.gstatic.com,Google Cloud,,Accept All,Premium
+Grok,wa.appsflyersdk.com,Appsflyer,Tracking,Accept All,No Auth
+Grok,wa.appsflyersdk.com,Appsflyer,Tracking,Accept All,Free
+Grok,wa.appsflyersdk.com,Appsflyer,Tracking,Accept All,Premium
+Grok,wa.onelink.me,Appsflyer,Tracking,Accept All,No Auth
+Grok,wa.onelink.me,Appsflyer,Tracking,Accept All,Free
+Grok,wa.onelink.me,Appsflyer,Tracking,Accept All,Premium
+Grok,websdk.appsflyersdk.com,Appsflyer,Tracking,Accept All,No Auth
+Grok,websdk.appsflyersdk.com,Appsflyer,Tracking,Accept All,Free
+Grok,websdk.appsflyersdk.com,Appsflyer,Tracking,Accept All,Premium
+Grok,www.facebook.com,Meta,Tracking,Accept All,No Auth
+Grok,www.facebook.com,Meta,Tracking,Accept All,Free
+Grok,www.facebook.com,Meta,Tracking,Accept All,Premium
+Grok,www.google.com,Google Search,Tracking,Accept All,No Auth
+Grok,www.google.com,Google Search,Tracking,Accept All,Free
+Grok,www.google.com,Google Search,Tracking,Accept All,Premium
+Grok,www.google.es,Google Search,Tracking,Accept All,No Auth
+Grok,www.google.es,Google Search,Tracking,Accept All,Free
+Grok,www.google.es,Google Search,Tracking,Accept All,Premium
+Grok,www.googleadservices.com,Google Ads,Tracking,Accept All,Free
+Grok,www.googleadservices.com,Google Ads,Tracking,Accept All,Premium
+Grok,www.googletagmanager.com,Google Tag Manager,Tracking,Accept All,No Auth
+Grok,www.googletagmanager.com,Google Tag Manager,Tracking,Accept All,Free
+Grok,www.googletagmanager.com,Google Tag Manager,Tracking,Accept All,Premium
+Grok,analytics.twitter.com,Twitter Analytics,Tracking,Accept All,No Auth
+Grok,analytics.twitter.com,Twitter Analytics,Tracking,Accept All,Free
+Grok,analytics.twitter.com,Twitter Analytics,Tracking,Accept All,Premium
+Grok,apis.google.com,Google APIs,Tracking,Ignore Consent,No Auth
+Grok,apis.google.com,Google APIs,Tracking,Ignore Consent,Free
+Grok,apis.google.com,Google APIs,Tracking,Ignore Consent,Premium
+Grok,auth.grokipedia.com,Grok,First-party,Ignore Consent,Free
+Grok,auth.grokipedia.com,Grok,First-party,Ignore Consent,Premium
+Grok,auth.grokusercontent.com,Grok,First-party,Ignore Consent,Free
+Grok,auth.grokusercontent.com,Grok,First-party,Ignore Consent,Premium
+Grok,cdn.cookielaw.org,OneTrust,Tracking,Ignore Consent,No Auth
+Grok,cdn.cookielaw.org,OneTrust,Tracking,Ignore Consent,Free
+Grok,cdn.cookielaw.org,OneTrust,Tracking,Ignore Consent,Premium
+Grok,challenges.cloudflare.com,First-party,Anti-bot,Ignore Consent,Free
+Grok,challenges.cloudflare.com,First-party,Anti-bot,Ignore Consent,Premium
+Grok,geolocation.onetrust.com,OneTrust,Tracking,Ignore Consent,No Auth
+Grok,geolocation.onetrust.com,OneTrust,Tracking,Ignore Consent,Free
+Grok,geolocation.onetrust.com,OneTrust,Tracking,Ignore Consent,Premium
+Grok,js.stripe.com,Stripe,Tracking,Ignore Consent,No Auth
+Grok,js.stripe.com,Stripe,Tracking,Ignore Consent,Free
+Grok,js.stripe.com,Stripe,Tracking,Ignore Consent,Premium
+Grok,m.stripe.com,Stripe,Tracking,Ignore Consent,No Auth
+Grok,m.stripe.com,Stripe,Tracking,Ignore Consent,Free
+Grok,m.stripe.com,Stripe,Tracking,Ignore Consent,Premium
+Grok,m.stripe.network,Stripe,Tracking,Ignore Consent,No Auth
+Grok,m.stripe.network,Stripe,Tracking,Ignore Consent,Free
+Grok,m.stripe.network,Stripe,Tracking,Ignore Consent,Premium
+Grok,privacyportal.onetrust.com,OneTrust,Tracking,Ignore Consent,Free
+Grok,privacyportal.onetrust.com,OneTrust,Tracking,Ignore Consent,Premium
+Grok,static.cloudflareinsights.com,First-Party,,Ignore Consent,No Auth
+Grok,static.cloudflareinsights.com,First-Party,,Ignore Consent,Free
+Grok,static.cloudflareinsights.com,First-Party,,Ignore Consent,Premium
+Grok,t0.gstatic.com,Google Cloud,,Ignore Consent,Free
+Grok,t0.gstatic.com,Google Cloud,,Ignore Consent,Premium
+Grok,t1.gstatic.com,Google Cloud,,Ignore Consent,Free
+Grok,t1.gstatic.com,Google Cloud,,Ignore Consent,Premium
+Grok,t2.gstatic.com,Google Cloud,,Ignore Consent,Free
+Grok,t2.gstatic.com,Google Cloud,,Ignore Consent,Premium
+Grok,t3.gstatic.com,Google Cloud,,Ignore Consent,Free
+Grok,t3.gstatic.com,Google Cloud,,Ignore Consent,Premium
+Grok,www.google.com,Google Search,Tracking,Ignore Consent,Free
+Grok,www.google.com,Google Search,Tracking,Ignore Consent,Premium
+Grok,www.googletagmanager.com,Google Tag Manager,Tracking,Ignore Consent,No Auth
+Grok,www.googletagmanager.com,Google Tag Manager,Tracking,Ignore Consent,Free
+Grok,www.googletagmanager.com,Google Tag Manager,Tracking,Ignore Consent,Premium
+Grok,apis.google.com,Google APIs,Tracking,Reject All,No Auth
+Grok,apis.google.com,Google APIs,Tracking,Reject All,Free
+Grok,apis.google.com,Google APIs,Tracking,Reject All,Premium
+Grok,auth.grokipedia.com,Grok,First-party,Reject All,Free
+Grok,auth.grokipedia.com,Grok,First-party,Reject All,Premium
+Grok,auth.grokusercontent.com,Grok,First-party,Reject All,Free
+Grok,auth.grokusercontent.com,Grok,First-party,Reject All,Premium
+Grok,cdn.cookielaw.org,OneTrust,Tracking,Reject All,No Auth
+Grok,cdn.cookielaw.org,OneTrust,Tracking,Reject All,Free
+Grok,cdn.cookielaw.org,OneTrust,Tracking,Reject All,Premium
+Grok,challenges.cloudflare.com,First-party,Anti-bot,Reject All,Free
+Grok,challenges.cloudflare.com,First-party,Anti-bot,Reject All,Premium
+Grok,geolocation.onetrust.com,OneTrust,Tracking,Reject All,No Auth
+Grok,geolocation.onetrust.com,OneTrust,Tracking,Reject All,Free
+Grok,geolocation.onetrust.com,OneTrust,Tracking,Reject All,Premium
+Grok,js.stripe.com,Stripe,Tracking,Reject All,No Auth
+Grok,js.stripe.com,Stripe,Tracking,Reject All,Free
+Grok,js.stripe.com,Stripe,Tracking,Reject All,Premium
+Grok,m.stripe.com,Stripe,Tracking,Reject All,No Auth
+Grok,m.stripe.com,Stripe,Tracking,Reject All,Free
+Grok,m.stripe.com,Stripe,Tracking,Reject All,Premium
+Grok,m.stripe.network,Stripe,Tracking,Reject All,No Auth
+Grok,m.stripe.network,Stripe,Tracking,Reject All,Free
+Grok,m.stripe.network,Stripe,Tracking,Reject All,Premium
+Grok,privacyportal.onetrust.com,OneTrust,Tracking,Reject All,No Auth
+Grok,privacyportal.onetrust.com,OneTrust,Tracking,Reject All,Free
+Grok,privacyportal.onetrust.com,OneTrust,Tracking,Reject All,Premium
+Grok,static.cloudflareinsights.com,First-Party,,Reject All,No Auth
+Grok,static.cloudflareinsights.com,First-Party,,Reject All,Free
+Grok,static.cloudflareinsights.com,First-Party,,Reject All,Premium
+Grok,t0.gstatic.com,Google Cloud,,Reject All,Free
+Grok,t0.gstatic.com,Google Cloud,,Reject All,Premium
+Grok,t1.gstatic.com,Google Cloud,,Reject All,Free
+Grok,t1.gstatic.com,Google Cloud,,Reject All,Premium
+Grok,t2.gstatic.com,Google Cloud,,Reject All,Free
+Grok,t2.gstatic.com,Google Cloud,,Reject All,Premium
+Grok,t3.gstatic.com,Google Cloud,,Reject All,Free
+Grok,t3.gstatic.com,Google Cloud,,Reject All,Premium
+Grok,www.google.com,Google Search,Tracking,Reject All,Free
+Grok,www.google.com,Google Search,Tracking,Reject All,Premium
+Grok,www.googletagmanager.com,Google Tag Manager,Tracking,Reject All,No Auth
+Grok,www.googletagmanager.com,Google Tag Manager,Tracking,Reject All,Free
+Grok,www.googletagmanager.com,Google Tag Manager,Tracking,Reject All,Premium
+Meta AI,scontent-mad1-1.xx.fbcdn.net,Meta,Tracking,Accept All,Free
+Meta AI,star.c10r.facebook.com,First-Party,,Accept All,Free
+Meta AI,static.xx.fbcdn.net,Meta,Tracking,Accept All,Free
+Meta AI,www.facebook.com,First-Party,,Accept All,Free
+Meta AI,www.instagram.com,First-Party,,Accept All,Free
+Meta AI,dgw.c10r.facebook.com,First-Party,,Accept All,Free
+Meta AI,scontent-mad1-1.xx.fbcdn.net,Meta,Tracking,Reject All,Free
+Meta AI,star.c10r.facebook.com,First-Party,,Reject All,Free
+Meta AI,static.xx.fbcdn.net,Meta,Tracking,Reject All,Free
+Meta AI,www.facebook.com,First-Party,,Reject All,Free
+Meta AI,www.instagram.com,First-Party,,Reject All,Free
+Meta AI,dgw.c10r.facebook.com,First-Party,,Reject All,Free
+Mistral,accounts.google.com,Google Accounts,Tracking,Accept All,Free
+Mistral,accounts.google.com,Google Accounts,Tracking,Accept All,Premium
+Mistral,lh3.googleusercontent.com,Google User Content,Tracking,Accept All,Free
+Mistral,lh3.googleusercontent.com,Google User Content,Tracking,Accept All,Premium
+Mistral,static-assets.mistralai.com,First-Party,,Accept All,Free
+Mistral,static-assets.mistralai.com,First-Party,,Accept All,Premium
+Mistral,play.google.com,Other,,Accept All,No Auth
+Mistral,static.cloudflareinsights.com,First-Party,,Accept All,No Auth
+Mistral,widget.intercom.io,Intercom,Tracking,Accept All,No Auth
+Mistral,js.intercomcdn.com,Intercom,Tracking,Accept All,No Auth
+Mistral,api-iam.eu.intercom.io,Intercom,Tracking,Accept All,No Auth
+Mistral,nexus-europe-websocket.intercom.io,Intercom,Tracking,Accept All,No Auth
+Mistral,static.cloudflareinsights.com,First-Party,,Accept All,Free
+Mistral,widget.intercom.io,Intercom,Tracking,Accept All,Free
+Mistral,js.intercomcdn.com,Intercom,Tracking,Accept All,Free
+Mistral,api-iam.eu.intercom.io,Intercom,,Accept All,Free
+Mistral,nexus-europe-websocket.intercom.io,Intercom,Tracking,Accept All,Free
+Mistral,o4507101628137472.ingest.de.sentry.io,Sentry,Tracking,Accept All,Free
+Mistral,www.gstatic.com,Google Cloud,,Accept All,Free
+Mistral,fonts.gstatic.com,Google API,,Accept All,Free
+Mistral,accounts.youtube.com,Google Accounts,Tracking,Accept All,Free
+Mistral,play.google.com,Other,,Accept All,Free
+Mistral,www.google.com,Google Search,Tracking,Accept All,Free
+Mistral,accounts.google.es,Google Accounts,Tracking,Accept All,Free
+Mistral,play.google.com,Other,,Accept All,Premium
+Mistral,static.cloudflareinsights.com,First-Party,,Accept All,Premium
+Mistral,widget.intercom.io,Intercom,Tracking,Accept All,Premium
+Mistral,js.intercomcdn.com,Intercom,Tracking,Accept All,Premium
+Mistral,api-iam.eu.intercom.io,Intercom,Tracking,Accept All,Premium
+Mistral,nexus-europe-websocket.intercom.io,Intercom,Tracking,Accept All,Premium
+Mistral,o4507101628137472.ingest.de.sentry.io,Sentry,Tracking,Accept All,Premium
+Mistral,www.gstatic.com,Google Cloud,,Accept All,Premium
+Mistral,fonts.gstatic.com,Google API,,Accept All,Premium
+Mistral,accounts.youtube.com,Google Accounts,Tracking,Accept All,Premium
+Mistral,www.google.com,Google Search,Tracking,Accept All,Premium
+Mistral,accounts.google.es,Google Accounts,Tracking,Accept All,Premium
+Perplexity,accounts.google.com,Google Accounts,Tracking,Accept All,No Auth
+Perplexity,accounts.google.com,Google Accounts,Tracking,Accept All,Free
+Perplexity,accounts.google.com,Google Accounts,Tracking,Accept All,Premium
+Perplexity,browser-intake-datadoghq.com,Datadog,Tracking,Accept All,No Auth
+Perplexity,browser-intake-datadoghq.com,Datadog,Tracking,Accept All,Free
+Perplexity,browser-intake-datadoghq.com,Datadog,Tracking,Accept All,Premium
+Perplexity,fonts.gstatic.com,Google API,,Accept All,No Auth
+Perplexity,fonts.gstatic.com,Google API,,Accept All,Free
+Perplexity,fonts.gstatic.com,Google API,,Accept All,Premium
+Perplexity,fscdn.eppo.cloud,Other,,Accept All,No Auth
+Perplexity,fscdn.eppo.cloud,Other,,Accept All,Free
+Perplexity,fscdn.eppo.cloud,Other,,Accept All,Premium
+Perplexity,ogads-pa.clients6.google.com,Google Ads,Tracking,Accept All,No Auth
+Perplexity,ogads-pa.clients6.google.com,Google Ads,Tracking,Accept All,Free
+Perplexity,ogads-pa.clients6.google.com,Google Ads,Tracking,Accept All,Premium
+Perplexity,perplexity-ai.cloudflareaccess.com,First-party,,Accept All,No Auth
+Perplexity,perplexity-ai.cloudflareaccess.com,First-party,,Accept All,Free
+Perplexity,perplexity-ai.cloudflareaccess.com,First-party,,Accept All,Premium
+Perplexity,play.google.com,Other,,Accept All,Free
+Perplexity,play.google.com,Other,,Accept All,Premium
+Perplexity,sdk-api-v1.singular.net,Singular,Tracking,Accept All,No Auth
+Perplexity,sdk-api-v1.singular.net,Singular,Tracking,Accept All,Free
+Perplexity,sdk-api-v1.singular.net,Singular,Tracking,Accept All,Premium
+Perplexity,static.cloudflareinsights.com,First-Party,,Accept All,No Auth
+Perplexity,static.cloudflareinsights.com,First-Party,,Accept All,Free
+Perplexity,static.cloudflareinsights.com,First-Party,,Accept All,Premium
+Perplexity,t0.gstatic.com,Google Cloud,,Accept All,No Auth
+Perplexity,t0.gstatic.com,Google Cloud,,Accept All,Free
+Perplexity,t0.gstatic.com,Google Cloud,,Accept All,Premium
+Perplexity,t1.gstatic.com,Google Cloud,,Accept All,No Auth
+Perplexity,t1.gstatic.com,Google Cloud,,Accept All,Free
+Perplexity,t2.gstatic.com,Google Cloud,,Accept All,No Auth
+Perplexity,t2.gstatic.com,Google Cloud,,Accept All,Free
+Perplexity,t2.gstatic.com,Google Cloud,,Accept All,Premium
+Perplexity,t3.gstatic.com,Google Cloud,,Accept All,No Auth
+Perplexity,t3.gstatic.com,Google Cloud,,Accept All,Free
+Perplexity,t3.gstatic.com,Google Cloud,,Accept All,Premium
+Perplexity,www.dubcdn.com,Dub,Tracking,Accept All,Free
+Perplexity,www.dubcdn.com,Dub,Tracking,Accept All,Premium
+Perplexity,www.google.com,Google Search,Tracking,Accept All,No Auth
+Perplexity,www.google.com,Google Search,Tracking,Accept All,Free
+Perplexity,www.google.com,Google Search,Tracking,Accept All,Premium
+Perplexity,www.googleadservices.com,Google Ads,Tracking,Accept All,No Auth
+Perplexity,www.googleadservices.com,Google Ads,Tracking,Accept All,Free
+Perplexity,www.googleadservices.com,Google Ads,Tracking,Accept All,Premium
+Perplexity,www.googletagmanager.com,Google Tag Manager,Tracking,Accept All,No Auth
+Perplexity,www.googletagmanager.com,Google Tag Manager,Tracking,Accept All,Free
+Perplexity,www.googletagmanager.com,Google Tag Manager,Tracking,Accept All,Premium
+Perplexity,www.gstatic.com,Google Cloud,,Accept All,No Auth
+Perplexity,www.gstatic.com,Google Cloud,,Accept All,Free
+Perplexity,www.gstatic.com,Google Cloud,,Accept All,Premium
+Perplexity,accounts.google.com,Google Accounts,Tracking,Ignore Consent,No Auth
+Perplexity,accounts.google.com,Google Accounts,Tracking,Ignore Consent,Free
+Perplexity,accounts.google.com,Google Accounts,Tracking,Ignore Consent,Premium
+Perplexity,browser-intake-datadoghq.com,Datadog,Tracking,Ignore Consent,No Auth
+Perplexity,browser-intake-datadoghq.com,Datadog,Tracking,Ignore Consent,Free
+Perplexity,browser-intake-datadoghq.com,Datadog,Tracking,Ignore Consent,Premium
+Perplexity,fonts.gstatic.com,Google API,,Ignore Consent,No Auth
+Perplexity,fonts.gstatic.com,Google API,,Ignore Consent,Free
+Perplexity,fonts.gstatic.com,Google API,,Ignore Consent,Premium
+Perplexity,fscdn.eppo.cloud,Other,,Ignore Consent,No Auth
+Perplexity,fscdn.eppo.cloud,Other,,Ignore Consent,Free
+Perplexity,fscdn.eppo.cloud,Other,,Ignore Consent,Premium
+Perplexity,ogads-pa.clients6.google.com,Google Ads,Tracking,Ignore Consent,No Auth
+Perplexity,ogads-pa.clients6.google.com,Google Ads,Tracking,Ignore Consent,Free
+Perplexity,ogads-pa.clients6.google.com,Google Ads,Tracking,Ignore Consent,Premium
+Perplexity,perplexity-ai.cloudflareaccess.com,First-party,,Ignore Consent,No Auth
+Perplexity,perplexity-ai.cloudflareaccess.com,First-party,,Ignore Consent,Free
+Perplexity,perplexity-ai.cloudflareaccess.com,First-party,,Ignore Consent,Premium
+Perplexity,static.cloudflareinsights.com,First-Party,,Ignore Consent,No Auth
+Perplexity,static.cloudflareinsights.com,First-Party,,Ignore Consent,Free
+Perplexity,static.cloudflareinsights.com,First-Party,,Ignore Consent,Premium
+Perplexity,t0.gstatic.com,Google Cloud,,Ignore Consent,No Auth
+Perplexity,t0.gstatic.com,Google Cloud,,Ignore Consent,Free
+Perplexity,t0.gstatic.com,Google Cloud,,Ignore Consent,Premium
+Perplexity,t1.gstatic.com,Google Cloud,,Ignore Consent,No Auth
+Perplexity,t1.gstatic.com,Google Cloud,,Ignore Consent,Free
+Perplexity,t2.gstatic.com,Google Cloud,,Ignore Consent,No Auth
+Perplexity,t2.gstatic.com,Google Cloud,,Ignore Consent,Premium
+Perplexity,t3.gstatic.com,Google Cloud,,Ignore Consent,No Auth
+Perplexity,t3.gstatic.com,Google Cloud,,Ignore Consent,Free
+Perplexity,t3.gstatic.com,Google Cloud,,Ignore Consent,Premium
+Perplexity,www.dubcdn.com,Dub,Tracking,Ignore Consent,Free
+Perplexity,www.dubcdn.com,Dub,Tracking,Ignore Consent,Premium
+Perplexity,www.google.com,Google Search,Tracking,Ignore Consent,No Auth
+Perplexity,www.google.com,Google Search,Tracking,Ignore Consent,Free
+Perplexity,www.google.com,Google Search,Tracking,Ignore Consent,Premium
+Perplexity,www.googleadservices.com,Google Ads,Tracking,Ignore Consent,No Auth
+Perplexity,www.googleadservices.com,Google Ads,Tracking,Ignore Consent,Free
+Perplexity,www.googleadservices.com,Google Ads,Tracking,Ignore Consent,Premium
+Perplexity,www.googletagmanager.com,Google Tag Manager,Tracking,Ignore Consent,No Auth
+Perplexity,www.googletagmanager.com,Google Tag Manager,Tracking,Ignore Consent,Free
+Perplexity,www.googletagmanager.com,Google Tag Manager,Tracking,Ignore Consent,Premium
+Perplexity,www.gstatic.com,Google Cloud,,Ignore Consent,No Auth
+Perplexity,www.gstatic.com,Google Cloud,,Ignore Consent,Free
+Perplexity,www.gstatic.com,Google Cloud,,Ignore Consent,Premium
+Perplexity,accounts.google.com,Google Accounts,Tracking,Reject All,No Auth
+Perplexity,accounts.google.com,Google Accounts,Tracking,Reject All,Free
+Perplexity,accounts.google.com,Google Accounts,Tracking,Reject All,Premium
+Perplexity,browser-intake-datadoghq.com,Datadog,Tracking,Reject All,No Auth
+Perplexity,browser-intake-datadoghq.com,Datadog,Tracking,Reject All,Free
+Perplexity,browser-intake-datadoghq.com,Datadog,Tracking,Reject All,Premium
+Perplexity,fonts.gstatic.com,Google API,,Reject All,No Auth
+Perplexity,fonts.gstatic.com,Google API,,Reject All,Free
+Perplexity,fonts.gstatic.com,Google API,,Reject All,Premium
+Perplexity,fscdn.eppo.cloud,Other,,Reject All,No Auth
+Perplexity,fscdn.eppo.cloud,Other,,Reject All,Free
+Perplexity,fscdn.eppo.cloud,Other,,Reject All,Premium
+Perplexity,ogads-pa.clients6.google.com,Google Ads,Tracking,Reject All,No Auth
+Perplexity,ogads-pa.clients6.google.com,Google Ads,Tracking,Reject All,Free
+Perplexity,ogads-pa.clients6.google.com,Google Ads,Tracking,Reject All,Premium
+Perplexity,perplexity-ai.cloudflareaccess.com,First-party,,Reject All,No Auth
+Perplexity,perplexity-ai.cloudflareaccess.com,First-party,,Reject All,Free
+Perplexity,perplexity-ai.cloudflareaccess.com,First-party,,Reject All,Premium
+Perplexity,play.google.com,Other,,Reject All,No Auth
+Perplexity,static.cloudflareinsights.com,First-Party,,Reject All,No Auth
+Perplexity,static.cloudflareinsights.com,First-Party,,Reject All,Free
+Perplexity,static.cloudflareinsights.com,First-Party,,Reject All,Premium
+Perplexity,t0.gstatic.com,Google Cloud,,Reject All,No Auth
+Perplexity,t0.gstatic.com,Google Cloud,,Reject All,Free
+Perplexity,t0.gstatic.com,Google Cloud,,Reject All,Premium
+Perplexity,t1.gstatic.com,Google Cloud,,Reject All,No Auth
+Perplexity,t1.gstatic.com,Google Cloud,,Reject All,Free
+Perplexity,t1.gstatic.com,Google Cloud,,Reject All,Premium
+Perplexity,t2.gstatic.com,Google Cloud,,Reject All,No Auth
+Perplexity,t2.gstatic.com,Google Cloud,,Reject All,Premium
+Perplexity,t3.gstatic.com,Google Cloud,,Reject All,Free
+Perplexity,t3.gstatic.com,Google Cloud,,Reject All,Premium
+Perplexity,www.dubcdn.com,Dub,Tracking,Reject All,Free
+Perplexity,www.dubcdn.com,Dub,Tracking,Reject All,Premium
+Perplexity,www.google.com,Google Search,Tracking,Reject All,No Auth
+Perplexity,www.google.com,Google Search,Tracking,Reject All,Free
+Perplexity,www.google.com,Google Search,Tracking,Reject All,Premium
+Perplexity,www.googleadservices.com,Google Ads,Tracking,Reject All,No Auth
+Perplexity,www.googleadservices.com,Google Ads,Tracking,Reject All,Free
+Perplexity,www.googleadservices.com,Google Ads,Tracking,Reject All,Premium
+Perplexity,www.googletagmanager.com,Google Tag Manager,Tracking,Reject All,No Auth
+Perplexity,www.googletagmanager.com,Google Tag Manager,Tracking,Reject All,Free
+Perplexity,www.googletagmanager.com,Google Tag Manager,Tracking,Reject All,Premium
+Perplexity,www.gstatic.com,Google Cloud,,Reject All,No Auth
+Perplexity,www.gstatic.com,Google Cloud,,Reject All,Free
+Perplexity,www.gstatic.com,Google Cloud,,Reject All,Premium

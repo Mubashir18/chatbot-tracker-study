@@ -1,0 +1,26 @@
+﻿host,label,owner,reason,source_url
+12f59e3b7b46.w.hcaptcha.com,anti-bot,hCaptcha (Intuition Machines),"Subdomain of hcaptcha.com, the hCaptcha challenge service",https://docs.hcaptcha.com
+431156ce0ace.w.hcaptcha.com,anti-bot,hCaptcha (Intuition Machines),"Subdomain of hcaptcha.com, the hCaptcha challenge service",https://docs.hcaptcha.com
+api.hcaptcha.com,anti-bot,hCaptcha (Intuition Machines),"Subdomain of hcaptcha.com, the hCaptcha challenge service",https://docs.hcaptcha.com
+api2.hcaptcha.com,anti-bot,hCaptcha (Intuition Machines),"Subdomain of hcaptcha.com, the hCaptcha challenge service",https://docs.hcaptcha.com
+imgs3.hcaptcha.com,anti-bot,hCaptcha (Intuition Machines),"Subdomain of hcaptcha.com, the hCaptcha challenge service",https://docs.hcaptcha.com
+js.hcaptcha.com,anti-bot,hCaptcha (Intuition Machines),"Subdomain of hcaptcha.com, the hCaptcha challenge service",https://docs.hcaptcha.com
+newassets.hcaptcha.com,anti-bot,hCaptcha (Intuition Machines),"Subdomain of hcaptcha.com, the hCaptcha challenge service",https://docs.hcaptcha.com
+a0fea896111e.edge.sdk.awswaf.com,anti-bot,Amazon Web Services,AWS WAF JavaScript integration (browser challenge); AWS name servers. The exact host name is not in the documentation,https://docs.aws.amazon.com/waf/latest/developerguide/waf-javascript-api.html
+brunhild.challenges.cloudflare.com,anti-bot,Cloudflare,"Subdomain of challenges.cloudflare.com, which the 2027 paper labels Anti-bot",https://github.com/guinucool/pbst2027
+lf3-data.volccdn.com,tracking,Volcano Engine (ByteDance),"Host that serves the DataFinder analytics script in the product's quick start; DataFinder reports to gator.volces.com, also seen here",https://docs.byteplus.com/docs/DataFinder/Quick_Start_Developers
+fscdn.eppo.cloud,other,Eppo,Feature flag and experiment configuration; WHOIS registrant is Eppo,https://docs.geteppo.com/sdks/architecture/overview/
+t0.gstatic.com,other,Google,Google static content host; name servers are ns1-4.google.com; the 2027 paper lists it as Google Cloud without a tracking label,https://github.com/guinucool/pbst2027
+t1.gstatic.com,other,Google,Google static content host; name servers are ns1-4.google.com; the 2027 paper lists it as Google Cloud without a tracking label,https://github.com/guinucool/pbst2027
+t2.gstatic.com,other,Google,Google static content host; name servers are ns1-4.google.com; the 2027 paper lists it as Google Cloud without a tracking label,https://github.com/guinucool/pbst2027
+t3.gstatic.com,other,Google,Google static content host; name servers are ns1-4.google.com; the 2027 paper lists it as Google Cloud without a tracking label,https://github.com/guinucool/pbst2027
+st.top100.ru,tracking,Rambler (Top-100),Serves the Rambler Top-100 visitor counter script top100.js,https://top-100-writer.gitbook.io/top100-documentation/nachalo-raboty-s-top-100/ustanovka-schyotchika-top-100/ustanovka-v-veb-prilozhenie-na-sait
+kraken-mdt.rambler.ru,unknown,Rambler,Owner clear from the domain; DNS alias of kraken-mdt.ad-tech.ru; purpose not documented,https://dns.google/query?name=kraken-mdt.rambler.ru&type=CNAME
+privacy-cs.mail.ru,tracking,VK (Mail.ru),Serves sync-loader.js and loads together with the Top.Mail.Ru counter; no official documentation found,https://urlscan.io/domain/privacy-cs.mail.ru
+adservings.ru,tracking,unknown,"Its home page redirects to bs.serving-sys.ru, which is in RU AdList; owner not found",https://adservings.ru
+ext.clickstream.sbrf.ru,tracking,Sber (same group as GigaChat),"Name servers are ns1.sberbank.ru; host name says clickstream (inferred purpose). Provider's own, not a third party",https://dns.google/query?name=sbrf.ru&type=NS
+stmtag.ru,tracking,Sber (same group as GigaChat),"Name servers are ns1.sberbank.ru; serves clickstream.js. Provider's own, not a third party",https://scanmalware.com/script/3957391/clickstream.js
+api.eye.sbdv.ru,unknown,"probably Sber (SberDevices), not confirmed",No public ownership record found (WHOIS did not answer),
+okr.sbdv.ru,unknown,"probably Sber (SberDevices), not confirmed","Request path names SmartApp Studio, a Sber product; no public ownership record found",
+favicon.yandex.net,other,Yandex,Host for website icons (purpose inferred from the name and from public scans),https://urlscan.io/ip/2a02:6b8::36
+mdd.yandex.net,unknown,Yandex,Registered to Yandex; purpose not documented,https://urlscan.io/domain/mdd.yandex.net

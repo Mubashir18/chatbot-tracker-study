@@ -1,0 +1,55 @@
+﻿service,account,consent,phase,date,site,host,kind,evidence,requests
+ALICE,Guest,No banner,Chat,20261224,yandex.ru,mc.yandex.ru,provider's own tracker,EasyPrivacy,156
+ALICE,Guest,No banner,Chat,20261224,mail.ru,top-fwz1.mail.ru,tracker,EasyPrivacy,3
+ALICE,Guest,No banner,Shared link opened,20261224,yandex.ru,mc.yandex.ru,provider's own tracker,EasyPrivacy,26
+ALICE,Guest,No banner,Shared link opened,20261224,mail.ru,top-fwz1.mail.ru,tracker,EasyPrivacy,2
+DEEPSEEK,Free,No banner,Chat,20261224,hcaptcha.com,12f59e3b7b46.w.hcaptcha.com,unlabelled,,1
+DEEPSEEK,Free,No banner,Chat,20261224,hcaptcha.com,431156ce0ace.w.hcaptcha.com,unlabelled,,1
+DEEPSEEK,Free,No banner,Chat,20261224,awswaf.com,a0fea896111e.edge.sdk.awswaf.com,unlabelled,,3
+DEEPSEEK,Free,No banner,Chat,20261224,hcaptcha.com,api.hcaptcha.com,unlabelled,,4
+DEEPSEEK,Free,No banner,Chat,20261224,hcaptcha.com,api2.hcaptcha.com,unlabelled,,1
+DEEPSEEK,Free,No banner,Chat,20261224,cdn-apple.com,appleid.cdn-apple.com,tracker,label in 2027 paper: Tracking,1
+DEEPSEEK,Free,No banner,Chat,20261224,cloudflare.com,challenges.cloudflare.com,other,label in 2027 paper: Anti-bot,2
+DEEPSEEK,Free,No banner,Chat,20261224,portal101.cn,fp-it-acc.portal101.cn,tracker,label in 2027 paper: Tracking,2
+DEEPSEEK,Free,No banner,Chat,20261224,volces.com,gator.volces.com,tracker,EasyPrivacy,3
+DEEPSEEK,Free,No banner,Chat,20261224,hcaptcha.com,imgs3.hcaptcha.com,unlabelled,,2
+DEEPSEEK,Free,No banner,Chat,20261224,hcaptcha.com,js.hcaptcha.com,unlabelled,,1
+DEEPSEEK,Free,No banner,Chat,20261224,volccdn.com,lf3-data.volccdn.com,unlabelled,,1
+DEEPSEEK,Free,No banner,Chat,20261224,hcaptcha.com,newassets.hcaptcha.com,unlabelled,,4
+DEEPSEEK,Free,No banner,Shared link opened,20261224,awswaf.com,a0fea896111e.5368fe9c.eu-west-1.token.awswaf.com,other,label in 2027 paper: Cloud/CDN,3
+DEEPSEEK,Free,No banner,Shared link opened,20261224,cloudflare.com,challenges.cloudflare.com,other,label in 2027 paper: Anti-bot,4
+DEEPSEEK,Free,No banner,Shared link opened,20261224,portal101.cn,fp-it-acc.portal101.cn,tracker,label in 2027 paper: Tracking,4
+DEEPSEEK,Free,No banner,Shared link opened,20261224,volccdn.com,lf3-data.volccdn.com,unlabelled,,2
+GIGACHAT,Free,No banner,Chat,20261226,adservings.ru,adservings.ru,unlabelled,,7
+GIGACHAT,Free,No banner,Chat,20261226,sbdv.ru,api.eye.sbdv.ru,unlabelled,,16
+GIGACHAT,Free,No banner,Chat,20261226,serving-sys.ru,bs.serving-sys.ru,tracker,RU AdList,7
+GIGACHAT,Free,No banner,Chat,20261226,sbrf.ru,ext.clickstream.sbrf.ru,unlabelled,,31
+GIGACHAT,Free,No banner,Chat,20261226,yandex.net,favicon.yandex.net,unlabelled,,3
+GIGACHAT,Free,No banner,Chat,20261226,rambler.ru,kraken-mdt.rambler.ru,unlabelled,,1
+GIGACHAT,Free,No banner,Chat,20261226,rambler.ru,kraken.rambler.ru,tracker,EasyPrivacy,25
+GIGACHAT,Free,No banner,Chat,20261226,yandex.ru,mc.yandex.ru,tracker,EasyPrivacy,92
+GIGACHAT,Free,No banner,Chat,20261226,yandex.net,mdd.yandex.net,unlabelled,,1
+GIGACHAT,Free,No banner,Chat,20261226,mail.ru,privacy-cs.mail.ru,unlabelled,,4
+GIGACHAT,Free,No banner,Chat,20261226,top100.ru,st.top100.ru,unlabelled,,8
+GIGACHAT,Free,No banner,Chat,20261226,stmtag.ru,stmtag.ru,unlabelled,,6
+GIGACHAT,Free,No banner,Chat,20261226,mail.ru,top-fwz1.mail.ru,tracker,EasyPrivacy,25
+GIGACHAT,Free,No banner,Shared link opened,20261226,yandex.net,favicon.yandex.net,unlabelled,,4
+GIGACHAT,Free,No banner,Shared link opened,20261226,yandex.ru,mc.yandex.ru,tracker,EasyPrivacy,8
+GIGACHAT,Free,No banner,Shared link opened,20261226,yandex.net,mdd.yandex.net,unlabelled,,1
+GIGACHAT,Free,No banner,Shared link opened,20261226,sbdv.ru,okr.sbdv.ru,unlabelled,,2
+PERPLEXITY,Free,No banner,Chat,20261226,browser-intake-datadoghq.com,browser-intake-datadoghq.com,tracker,EasyPrivacy,10
+PERPLEXITY,Free,No banner,Chat,20261226,eppo.cloud,fscdn.eppo.cloud,unlabelled,,1
+PERPLEXITY,Free,No banner,Chat,20261226,singular.net,sdk-api-v1.singular.net,tracker,EasyPrivacy,6
+PERPLEXITY,Free,No banner,Chat,20261226,cloudflareinsights.com,static.cloudflareinsights.com,tracker,EasyPrivacy,2
+PERPLEXITY,Free,No banner,Chat,20261226,gstatic.com,t0.gstatic.com,unlabelled,,2
+PERPLEXITY,Free,No banner,Chat,20261226,gstatic.com,t1.gstatic.com,unlabelled,,3
+PERPLEXITY,Free,No banner,Chat,20261226,gstatic.com,t2.gstatic.com,unlabelled,,2
+PERPLEXITY,Free,No banner,Chat,20261226,gstatic.com,t3.gstatic.com,unlabelled,,3
+PERPLEXITY,Free,No banner,Chat,20261226,google.com,www.google.com,tracker,label in 2027 paper: Tracking,10
+PERPLEXITY,Free,No banner,Shared link opened,20261226,google.com,accounts.google.com,tracker,label in 2027 paper: Tracking,6
+PERPLEXITY,Free,No banner,Shared link opened,20261226,browser-intake-datadoghq.com,browser-intake-datadoghq.com,tracker,EasyPrivacy,7
+PERPLEXITY,Free,No banner,Shared link opened,20261226,cloudflare.com,brunhild.challenges.cloudflare.com,unlabelled,,1
+PERPLEXITY,Free,No banner,Shared link opened,20261226,cloudflare.com,challenges.cloudflare.com,other,label in 2027 paper: Anti-bot,6
+PERPLEXITY,Free,No banner,Shared link opened,20261226,eppo.cloud,fscdn.eppo.cloud,unlabelled,,2
+PERPLEXITY,Free,No banner,Shared link opened,20261226,singular.net,sdk-api-v1.singular.net,tracker,EasyPrivacy,4
+PERPLEXITY,Free,No banner,Shared link opened,20261226,cloudflareinsights.com,static.cloudflareinsights.com,tracker,EasyPrivacy,4

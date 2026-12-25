@@ -1,0 +1,24 @@
+﻿service,account,consent,phase,date,site,seen
+DEEPSEEK,Free,No banner,Chat,20261224,awswaf.com,both
+DEEPSEEK,Free,No banner,Chat,20261224,cdn-apple.com,both
+DEEPSEEK,Free,No banner,Chat,20261224,cdnhwcqwg14.com,only in paper
+DEEPSEEK,Free,No banner,Chat,20261224,cloudflare.com,both
+DEEPSEEK,Free,No banner,Chat,20261224,cloudfront.net,only in paper
+DEEPSEEK,Free,No banner,Chat,20261224,google.com,only in paper
+DEEPSEEK,Free,No banner,Chat,20261224,googleadservices.com,only in paper
+DEEPSEEK,Free,No banner,Chat,20261224,googletagmanager.com,only in paper
+DEEPSEEK,Free,No banner,Chat,20261224,gstatic.com,only in paper
+DEEPSEEK,Free,No banner,Chat,20261224,hcaptcha.com,only here
+DEEPSEEK,Free,No banner,Chat,20261224,portal101.cn,both
+DEEPSEEK,Free,No banner,Chat,20261224,volccdn.com,only here
+DEEPSEEK,Free,No banner,Chat,20261224,volces.com,only here
+PERPLEXITY,Free,No banner,Chat,20261226,browser-intake-datadoghq.com,both
+PERPLEXITY,Free,No banner,Chat,20261226,cloudflareaccess.com,only in paper
+PERPLEXITY,Free,No banner,Chat,20261226,cloudflareinsights.com,both
+PERPLEXITY,Free,No banner,Chat,20261226,dubcdn.com,only in paper
+PERPLEXITY,Free,No banner,Chat,20261226,eppo.cloud,both
+PERPLEXITY,Free,No banner,Chat,20261226,google.com,both
+PERPLEXITY,Free,No banner,Chat,20261226,googleadservices.com,only in paper
+PERPLEXITY,Free,No banner,Chat,20261226,googletagmanager.com,only in paper
+PERPLEXITY,Free,No banner,Chat,20261226,gstatic.com,both
+PERPLEXITY,Free,No banner,Chat,20261226,singular.net,both

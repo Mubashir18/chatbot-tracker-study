@@ -1,0 +1,26 @@
+﻿service,account,consent,phase,date,site,host,path,kind,data_type,encoding,where,requests
+ALICE,Guest,No banner,Chat,20261224,yandex.ru,mc.yandex.ru,/watch/*,provider's own tracker,conversationurl,plain,url,4
+ALICE,Guest,No banner,Chat,20261224,yandex.ru,mc.yandex.ru,/watch/*,provider's own tracker,title,plain,url,1
+ALICE,Guest,No banner,Chat,20261224,yandex.ru,mc.yandex.ru,/watch/*/*,provider's own tracker,conversationurl,plain,url,98
+ALICE,Guest,No banner,Chat,20261224,yandex.ru,mc.yandex.ru,/watch/*/*,provider's own tracker,prompt1,plain,url,6
+ALICE,Guest,No banner,Chat,20261224,yandex.ru,mc.yandex.ru,/watch/*/*,provider's own tracker,prompt2,plain,url,2
+ALICE,Guest,No banner,Chat,20261224,yandex.ru,mc.yandex.ru,/watch/*/*,provider's own tracker,prompt3,plain,url,2
+ALICE,Guest,No banner,Chat,20261224,yandex.ru,mc.yandex.ru,/watch/*/*,provider's own tracker,title,plain,url,23
+ALICE,Guest,No banner,Shared link opened,20261224,yandex.ru,mc.yandex.ru,/watch/*,provider's own tracker,shareurl,plain,url,4
+ALICE,Guest,No banner,Shared link opened,20261224,yandex.ru,mc.yandex.ru,/watch/*/*,provider's own tracker,shareurl,plain,url,20
+GIGACHAT,Free,No banner,Chat,20261226,mail.ru,top-fwz1.mail.ru,/tracker,tracker,conversationurl,plain,url,2
+GIGACHAT,Free,No banner,Chat,20261226,rambler.ru,kraken.rambler.ru,/cnt/*/,tracker,conversationurl,plain,body,3
+GIGACHAT,Free,No banner,Chat,20261226,yandex.ru,mc.yandex.ru,/clmap/*,tracker,conversationurl,plain,url,34
+GIGACHAT,Free,No banner,Chat,20261226,yandex.ru,mc.yandex.ru,/watch/*,tracker,conversationurl,plain,url,2
+GIGACHAT,Free,No banner,Chat,20261226,yandex.ru,mc.yandex.ru,/watch/*/*,tracker,conversationurl,plain,url,20
+GIGACHAT,Free,No banner,Shared link opened,20261226,sbdv.ru,okr.sbdv.ru,/events/smartapp_studio,unlabelled,shareurl,plain,body,1
+GIGACHAT,Free,No banner,Shared link opened,20261226,yandex.ru,mc.yandex.ru,/watch/*,tracker,prompt1,plain,url,1
+GIGACHAT,Free,No banner,Shared link opened,20261226,yandex.ru,mc.yandex.ru,/watch/*,tracker,shareurl,plain,url,2
+GIGACHAT,Free,No banner,Shared link opened,20261226,yandex.ru,mc.yandex.ru,/watch/*/*,tracker,prompt1,plain,url,1
+GIGACHAT,Free,No banner,Shared link opened,20261226,yandex.ru,mc.yandex.ru,/watch/*/*,tracker,shareurl,plain,url,1
+PERPLEXITY,Free,No banner,Chat,20261226,browser-intake-datadoghq.com,browser-intake-datadoghq.com,/api/*/rum,tracker,useremail,plain,body,1
+PERPLEXITY,Free,No banner,Chat,20261226,singular.net,sdk-api-v1.singular.net,/api/*/event,tracker,useremail,sha256,body,1
+PERPLEXITY,Free,No banner,Shared link opened,20261226,browser-intake-datadoghq.com,browser-intake-datadoghq.com,/api/*/rum,tracker,conversationurl,plain,body,1
+PERPLEXITY,Free,No banner,Shared link opened,20261226,browser-intake-datadoghq.com,browser-intake-datadoghq.com,/api/*/rum,tracker,shareurl,plain,body,1
+PERPLEXITY,Free,No banner,Shared link opened,20261226,singular.net,sdk-api-v1.singular.net,/api/*/event,tracker,conversationurl,plain,body,1
+PERPLEXITY,Free,No banner,Shared link opened,20261226,singular.net,sdk-api-v1.singular.net,/api/*/event,tracker,shareurl,plain,body,1

@@ -1,0 +1,10 @@
+# Recordings hold private data and must never be committed
+captures/
+*.har
+*.val
+banners/
+*.png
+*.jpg
+
+__pycache__/
+*.pyc

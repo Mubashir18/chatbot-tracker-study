@@ -1,0 +1,18 @@
+OK      ALICE\ALICE-A1-P1-T1-C0-S2-20261224\I1
+    - 4506 requests, 4503 to the service itself
+OK      ALICE\ALICE-A1-P1-T1-C0-S2-20261224\I2
+    - 2179 requests, 2177 to the service itself
+OK      DEEPSEEK\DEEPSEEK-A2-P1-T1-C0-S2-20261224\I1
+    - 155 requests, 129 to the service itself
+OK      DEEPSEEK\DEEPSEEK-A2-P1-T1-C0-S2-20261224\I2
+    - 73 requests, 60 to the service itself
+OK      GIGACHAT\GIGACHAT-A2-P1-T1-C0-S2-20261226\I1
+    - 1279 requests, 1053 to the service itself
+OK      GIGACHAT\GIGACHAT-A2-P1-T1-C0-S2-20261226\I2
+    - 40 requests, 25 to the service itself
+OK      PERPLEXITY\PERPLEXITY-A2-P1-T1-C0-S2-20261226\I1
+    - 403 requests, 364 to the service itself
+OK      PERPLEXITY\PERPLEXITY-A2-P1-T1-C0-S2-20261226\I2
+    - 905 requests, 875 to the service itself
+
+8 folders, 0 with problems
