@@ -1,18 +1,46 @@
-OK      ALICE\ALICE-A1-P1-T1-C0-S2-20261224\I1
+PROBLEM ALICE\ALICE-A1-P1-T1-C0-S2-20261227\I1
+    - info.val: 'title' is empty
+    - 2403 requests, 2401 to the service itself
+OK      ALICE\ALICE-A1-P1-T1-C0-S2-20261227\I2
+    - no .har file
+OK      ALICE\ALICE-A2-P1-T1-C0-S2-20261224\I1
     - 4506 requests, 4503 to the service itself
-OK      ALICE\ALICE-A1-P1-T1-C0-S2-20261224\I2
+OK      ALICE\ALICE-A2-P1-T1-C0-S2-20261224\I2
     - 2179 requests, 2177 to the service itself
+OK      ALICE\ALICE-A2-P1-T1-C0-S2-20261227\I1
+    - 2622 requests, 2621 to the service itself
+OK      ALICE\ALICE-A2-P1-T1-C0-S2-20261227\I2
+    - 1179 requests, 1177 to the service itself
 OK      DEEPSEEK\DEEPSEEK-A2-P1-T1-C0-S2-20261224\I1
     - 155 requests, 129 to the service itself
 OK      DEEPSEEK\DEEPSEEK-A2-P1-T1-C0-S2-20261224\I2
     - 73 requests, 60 to the service itself
+OK      DEEPSEEK\DEEPSEEK-A2-P1-T1-C0-S2-20261226\I1
+    - 81 requests, 76 to the service itself
+OK      DEEPSEEK\DEEPSEEK-A2-P1-T1-C0-S2-20261226\I2
+    - 38 requests, 30 to the service itself
+PROBLEM GIGACHAT\GIGACHAT-A1-P1-T1-C0-S2-20261227\I1
+    - info.val: 'title' is empty
+    - 695 requests, 586 to the service itself
+OK      GIGACHAT\GIGACHAT-A1-P1-T1-C0-S2-20261227\I2
+    - 38 requests, 25 to the service itself
 OK      GIGACHAT\GIGACHAT-A2-P1-T1-C0-S2-20261226\I1
     - 1279 requests, 1053 to the service itself
 OK      GIGACHAT\GIGACHAT-A2-P1-T1-C0-S2-20261226\I2
     - 40 requests, 25 to the service itself
+OK      GIGACHAT\GIGACHAT-A2-P1-T1-C0-S2-20261227\I1
+    - 1151 requests, 970 to the service itself
+OK      GIGACHAT\GIGACHAT-A2-P1-T1-C0-S2-20261227\I2
+    - 38 requests, 25 to the service itself
 OK      PERPLEXITY\PERPLEXITY-A2-P1-T1-C0-S2-20261226\I1
     - 403 requests, 364 to the service itself
 OK      PERPLEXITY\PERPLEXITY-A2-P1-T1-C0-S2-20261226\I2
     - 905 requests, 875 to the service itself
+OK      PERPLEXITY\PERPLEXITY-A2-P1-T1-C0-S2-20261227\I1
+    - 382 requests, 351 to the service itself
+OK      PERPLEXITY\PERPLEXITY-A2-P1-T1-C0-S2-20261227\I2
+    - 614 requests, 583 to the service itself
 
-8 folders, 0 with problems
+20 folders, 2 with problems
+
+Note: the two PROBLEM lines are guest visits. The service shows no chat title to a guest, so the field is empty on purpose.

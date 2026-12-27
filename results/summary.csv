@@ -1,9 +1,20 @@
 ﻿service,account,consent,phase,date,country,chrome,requests,third_party_sites,tracker_sites,providers_own_trackers,third parties receiving chat or user data
-ALICE,Guest,No banner,Chat,20261224,ru,159.0.0.0,4506,1,1,1,"yandex.ru (conversationurl, prompt1, prompt2, prompt3, title)"
-ALICE,Guest,No banner,Shared link opened,20261224,ru,159.0.0.0,2179,1,1,1,yandex.ru (shareurl)
+ALICE,Guest,No banner,Chat,20261227,RU,159.0.0.0,2403,1,1,1,"yandex.ru (conversationurl, prompt1, prompt2, prompt3)"
+ALICE,Free,No banner,Chat,20261224,ru,159.0.0.0,4506,1,1,1,"yandex.ru (conversationurl, prompt1, prompt2, prompt3, title)"
+ALICE,Free,No banner,Shared link opened,20261224,ru,159.0.0.0,2179,1,1,1,yandex.ru (shareurl)
+ALICE,Free,No banner,Chat,20261227,RU,159.0.0.0,2622,1,1,1,"yandex.ru (conversationurl, prompt1, prompt2, prompt3, title)"
+ALICE,Free,No banner,Shared link opened,20261227,RU,159.0.0.0,1179,1,1,1,yandex.ru (shareurl)
 DEEPSEEK,Free,No banner,Chat,20261224,RU,159.0.0.0,155,7,3,0,none found
 DEEPSEEK,Free,No banner,Shared link opened,20261224,RU,159.0.0.0,73,4,1,0,none found
+DEEPSEEK,Free,No banner,Chat,20261226,RU,159.0.0.0,81,3,1,0,none found
+DEEPSEEK,Free,No banner,Shared link opened,20261226,RU,159.0.0.0,38,4,1,0,none found
+GIGACHAT,Guest,No banner,Chat,20261227,RU,159.0.0.0,695,10,4,0,mail.ru (conversationurl); rambler.ru (conversationurl); yandex.ru (conversationurl)
+GIGACHAT,Guest,No banner,Shared link opened,20261227,RU,159.0.0.0,38,3,1,0,"sbdv.ru (shareurl); yandex.ru (prompt1, shareurl)"
 GIGACHAT,Free,No banner,Chat,20261226,RU,159.0.0.0,1279,10,4,0,mail.ru (conversationurl); rambler.ru (conversationurl); yandex.ru (conversationurl)
 GIGACHAT,Free,No banner,Shared link opened,20261226,RU,159.0.0.0,40,3,1,0,"sbdv.ru (shareurl); yandex.ru (prompt1, shareurl)"
+GIGACHAT,Free,No banner,Chat,20261227,RU,159.0.0.0,1151,10,4,0,mail.ru (conversationurl); rambler.ru (conversationurl); yandex.ru (conversationurl)
+GIGACHAT,Free,No banner,Shared link opened,20261227,RU,159.0.0.0,38,3,1,0,"sbdv.ru (shareurl); yandex.ru (prompt1, shareurl)"
 PERPLEXITY,Free,No banner,Chat,20261226,RU,159.0.0.0,403,6,4,0,browser-intake-datadoghq.com (useremail); singular.net (useremail)
 PERPLEXITY,Free,No banner,Shared link opened,20261226,RU,159.0.0.0,905,6,4,0,"browser-intake-datadoghq.com (conversationurl, shareurl); singular.net (conversationurl, shareurl)"
+PERPLEXITY,Free,No banner,Chat,20261227,RU,159.0.0.0,382,6,4,0,singular.net (useremail)
+PERPLEXITY,Free,No banner,Shared link opened,20261227,RU,159.0.0.0,614,7,4,0,"singular.net (conversationurl, shareurl)"

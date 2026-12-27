@@ -1,0 +1,68 @@
+﻿service,account,phase,date,host,data_type,requests_answered,requests_not_answered
+ALICE,Guest,Chat,20261227,mc.yandex.ru,conversationurl,60,0
+ALICE,Guest,Chat,20261227,mc.yandex.ru,prompt1,21,0
+ALICE,Guest,Chat,20261227,mc.yandex.ru,prompt2,2,0
+ALICE,Guest,Chat,20261227,mc.yandex.ru,prompt3,2,0
+ALICE,Free,Chat,20261224,mc.yandex.ru,conversationurl,102,0
+ALICE,Free,Chat,20261224,mc.yandex.ru,prompt1,6,0
+ALICE,Free,Chat,20261224,mc.yandex.ru,prompt2,2,0
+ALICE,Free,Chat,20261224,mc.yandex.ru,prompt3,2,0
+ALICE,Free,Chat,20261224,mc.yandex.ru,title,24,0
+ALICE,Free,Shared link opened,20261224,mc.yandex.ru,shareurl,24,0
+ALICE,Free,Chat,20261227,mc.yandex.ru,conversationurl,68,0
+ALICE,Free,Chat,20261227,mc.yandex.ru,prompt1,6,0
+ALICE,Free,Chat,20261227,mc.yandex.ru,prompt2,2,0
+ALICE,Free,Chat,20261227,mc.yandex.ru,prompt3,2,0
+ALICE,Free,Chat,20261227,mc.yandex.ru,title,16,0
+ALICE,Free,Shared link opened,20261227,mc.yandex.ru,shareurl,24,0
+DEEPSEEK,Free,Chat,20261224,gator.volces.com,any request,0,3
+DEEPSEEK,Free,Chat,20261224,lf3-data.volccdn.com,any request,0,1
+DEEPSEEK,Free,Shared link opened,20261224,lf3-data.volccdn.com,any request,0,2
+DEEPSEEK,Free,Chat,20261226,lf3-data.volccdn.com,any request,0,1
+DEEPSEEK,Free,Shared link opened,20261226,lf3-data.volccdn.com,any request,0,1
+GIGACHAT,Guest,Chat,20261227,cnt.rambler.ru,conversationurl,1,0
+GIGACHAT,Guest,Chat,20261227,kraken.rambler.ru,conversationurl,0,4
+GIGACHAT,Guest,Chat,20261227,mc.yandex.ru,conversationurl,19,0
+GIGACHAT,Guest,Chat,20261227,top-fwz1.mail.ru,conversationurl,4,0
+GIGACHAT,Guest,Chat,20261227,ext.clickstream.sbrf.ru,any request,0,3
+GIGACHAT,Guest,Chat,20261227,kraken-mdt.rambler.ru,any request,0,1
+GIGACHAT,Guest,Chat,20261227,kraken.rambler.ru,any request,0,15
+GIGACHAT,Guest,Chat,20261227,mdd.yandex.net,any request,0,1
+GIGACHAT,Guest,Shared link opened,20261227,mc.yandex.ru,prompt1,2,0
+GIGACHAT,Guest,Shared link opened,20261227,mc.yandex.ru,shareurl,3,0
+GIGACHAT,Guest,Shared link opened,20261227,okr.sbdv.ru,shareurl,1,0
+GIGACHAT,Guest,Shared link opened,20261227,mdd.yandex.net,any request,0,1
+GIGACHAT,Free,Chat,20261226,kraken.rambler.ru,conversationurl,0,3
+GIGACHAT,Free,Chat,20261226,mc.yandex.ru,conversationurl,56,0
+GIGACHAT,Free,Chat,20261226,top-fwz1.mail.ru,conversationurl,2,0
+GIGACHAT,Free,Chat,20261226,kraken-mdt.rambler.ru,any request,0,1
+GIGACHAT,Free,Chat,20261226,kraken.rambler.ru,any request,0,25
+GIGACHAT,Free,Chat,20261226,mdd.yandex.net,any request,0,1
+GIGACHAT,Free,Shared link opened,20261226,mc.yandex.ru,prompt1,2,0
+GIGACHAT,Free,Shared link opened,20261226,mc.yandex.ru,shareurl,3,0
+GIGACHAT,Free,Shared link opened,20261226,okr.sbdv.ru,shareurl,1,0
+GIGACHAT,Free,Shared link opened,20261226,mdd.yandex.net,any request,0,1
+GIGACHAT,Free,Chat,20261227,kraken.rambler.ru,conversationurl,4,0
+GIGACHAT,Free,Chat,20261227,mc.yandex.ru,conversationurl,28,0
+GIGACHAT,Free,Chat,20261227,top-fwz1.mail.ru,conversationurl,3,0
+GIGACHAT,Free,Chat,20261227,kraken-mdt.rambler.ru,any request,0,1
+GIGACHAT,Free,Chat,20261227,mdd.yandex.net,any request,0,1
+GIGACHAT,Free,Shared link opened,20261227,mc.yandex.ru,prompt1,2,0
+GIGACHAT,Free,Shared link opened,20261227,mc.yandex.ru,shareurl,3,0
+GIGACHAT,Free,Shared link opened,20261227,okr.sbdv.ru,shareurl,1,0
+GIGACHAT,Free,Shared link opened,20261227,mdd.yandex.net,any request,0,1
+PERPLEXITY,Free,Chat,20261226,browser-intake-datadoghq.com,useremail,0,1
+PERPLEXITY,Free,Chat,20261226,sdk-api-v1.singular.net,useremail,1,0
+PERPLEXITY,Free,Chat,20261226,browser-intake-datadoghq.com,any request,0,10
+PERPLEXITY,Free,Shared link opened,20261226,browser-intake-datadoghq.com,conversationurl,0,1
+PERPLEXITY,Free,Shared link opened,20261226,browser-intake-datadoghq.com,shareurl,0,1
+PERPLEXITY,Free,Shared link opened,20261226,sdk-api-v1.singular.net,conversationurl,1,0
+PERPLEXITY,Free,Shared link opened,20261226,sdk-api-v1.singular.net,shareurl,1,0
+PERPLEXITY,Free,Shared link opened,20261226,browser-intake-datadoghq.com,any request,0,7
+PERPLEXITY,Free,Shared link opened,20261226,brunhild.challenges.cloudflare.com,any request,0,1
+PERPLEXITY,Free,Chat,20261227,sdk-api-v1.singular.net,useremail,2,0
+PERPLEXITY,Free,Chat,20261227,browser-intake-datadoghq.com,any request,0,10
+PERPLEXITY,Free,Shared link opened,20261227,sdk-api-v1.singular.net,conversationurl,1,0
+PERPLEXITY,Free,Shared link opened,20261227,sdk-api-v1.singular.net,shareurl,1,0
+PERPLEXITY,Free,Shared link opened,20261227,browser-intake-datadoghq.com,any request,0,4
+PERPLEXITY,Free,Shared link opened,20261227,brunhild.challenges.cloudflare.com,any request,0,1

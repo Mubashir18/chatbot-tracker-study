@@ -27,6 +27,9 @@ PW = [(re.compile(r'("(?:password|passwd|pwd)"\s*:\s*")(?:[^"\\]|\\.)*', re.I | 
       (re.compile(r"((?:^|&)(?:password|passwd|pwd)=)[^&]*", re.I), r"\1[removed]")]
 
 
+CHECKED = set()  # which services confirmed the country
+
+
 def own_host(url, first):
     return any(h in first for h in M.parents(urlsplit(url).hostname or ""))
 
@@ -44,10 +47,14 @@ class Direct:
         return self
 
     def country(self):
-        for _ in range(3):
-            r = subprocess.run(["curl.exe", "-s", "--max-time", "12", "-x", f"http://127.0.0.1:{self.port}", "https://ipinfo.io/country"], capture_output=True, text=True)
-            if re.fullmatch(r"[A-Z]{2}", r.stdout.strip()):
-                return r.stdout.strip()
+        """ipinfo.io; if it does not answer, Cloudflare's trace page, which reports the country in the same way."""
+        for url, rx in (("https://ipinfo.io/country", r"\s*([A-Z]{2})\s*"), ("https://www.cloudflare.com/cdn-cgi/trace", r".*^loc=([A-Z]{2})$.*")):
+            for _ in range(2):
+                r = subprocess.run(["curl.exe", "-s", "--max-time", "6", "-x", f"http://127.0.0.1:{self.port}", url], capture_output=True, text=True)
+                m = re.fullmatch(rx, r.stdout, re.S | re.M)
+                if m:
+                    CHECKED.add(urlsplit(url).hostname)
+                    return m.group(1)
         return "?"
 
     def __exit__(self, *_):

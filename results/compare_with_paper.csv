@@ -12,6 +12,17 @@ DEEPSEEK,Free,No banner,Chat,20261224,hcaptcha.com,only here
 DEEPSEEK,Free,No banner,Chat,20261224,portal101.cn,both
 DEEPSEEK,Free,No banner,Chat,20261224,volccdn.com,only here
 DEEPSEEK,Free,No banner,Chat,20261224,volces.com,only here
+DEEPSEEK,Free,No banner,Chat,20261226,awswaf.com,only in paper
+DEEPSEEK,Free,No banner,Chat,20261226,cdn-apple.com,only in paper
+DEEPSEEK,Free,No banner,Chat,20261226,cdnhwcqwg14.com,only in paper
+DEEPSEEK,Free,No banner,Chat,20261226,cloudflare.com,both
+DEEPSEEK,Free,No banner,Chat,20261226,cloudfront.net,only in paper
+DEEPSEEK,Free,No banner,Chat,20261226,google.com,only in paper
+DEEPSEEK,Free,No banner,Chat,20261226,googleadservices.com,only in paper
+DEEPSEEK,Free,No banner,Chat,20261226,googletagmanager.com,only in paper
+DEEPSEEK,Free,No banner,Chat,20261226,gstatic.com,only in paper
+DEEPSEEK,Free,No banner,Chat,20261226,portal101.cn,both
+DEEPSEEK,Free,No banner,Chat,20261226,volccdn.com,only here
 PERPLEXITY,Free,No banner,Chat,20261226,browser-intake-datadoghq.com,both
 PERPLEXITY,Free,No banner,Chat,20261226,cloudflareaccess.com,only in paper
 PERPLEXITY,Free,No banner,Chat,20261226,cloudflareinsights.com,both
@@ -22,3 +33,13 @@ PERPLEXITY,Free,No banner,Chat,20261226,googleadservices.com,only in paper
 PERPLEXITY,Free,No banner,Chat,20261226,googletagmanager.com,only in paper
 PERPLEXITY,Free,No banner,Chat,20261226,gstatic.com,both
 PERPLEXITY,Free,No banner,Chat,20261226,singular.net,both
+PERPLEXITY,Free,No banner,Chat,20261227,browser-intake-datadoghq.com,both
+PERPLEXITY,Free,No banner,Chat,20261227,cloudflareaccess.com,only in paper
+PERPLEXITY,Free,No banner,Chat,20261227,cloudflareinsights.com,both
+PERPLEXITY,Free,No banner,Chat,20261227,dubcdn.com,only in paper
+PERPLEXITY,Free,No banner,Chat,20261227,eppo.cloud,both
+PERPLEXITY,Free,No banner,Chat,20261227,google.com,both
+PERPLEXITY,Free,No banner,Chat,20261227,googleadservices.com,only in paper
+PERPLEXITY,Free,No banner,Chat,20261227,googletagmanager.com,only in paper
+PERPLEXITY,Free,No banner,Chat,20261227,gstatic.com,both
+PERPLEXITY,Free,No banner,Chat,20261227,singular.net,both
