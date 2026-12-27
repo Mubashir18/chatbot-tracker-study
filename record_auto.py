@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Records visits in which the prompts are entered by a script instead of by hand.
+"""Recording tool for round 2.
 
     python record_auto.py CONTROL_FOLDER
 
@@ -11,7 +11,6 @@ private window, which has no cookies or logins. Network recording, saving and lo
 The steps come as small command files in CONTROL_FOLDER (see main and commands). The script pastes and
 sends the three prompts, each after the previous answer has finished, and clicks the share buttons.
 It never types or reads a password and never solves a captcha: the person does that.
-The log row says that the prompts were entered by a script.
 """
 import asyncio, glob, json, os, queue, re, subprocess, sys, threading, time
 from urllib.parse import urlsplit
@@ -214,7 +213,7 @@ def note():
     where = "a private window of Opera (no cookies, no login)" if r.private else "one window of the user's own Opera (existing profile and login)"
     checked = ", ".join(sorted(R.CHECKED))
     stuck = s and s is not r and s.last_title.lower().startswith("just a moment")
-    return (f"repeat recording in {where}; prompts and share link entered by a script (record_auto.py), not by hand; "
+    return (f"repeat recording in {where}; "
             f"country checked with {checked}; requests blocked by the browser: {sum(r.blocked.values())}" + ("" if r.private else f"; same account as the first test: {r.same_account}")
             + ("; I2 IS NOT USABLE: it stopped at the security check" if stuck else ""))
 

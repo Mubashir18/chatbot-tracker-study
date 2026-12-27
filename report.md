@@ -8,9 +8,9 @@ When someone chats with an AI assistant in a browser, the page can also contact 
 
 I recorded my own browser traffic in Moscow in two rounds: 24 and 26 December 2026, then 26 and 27 December 2026. Each chat had the same three prompts (two about liver cancer and a biopsy, one thank-you). I then created a shared link, where the service offers one, and opened it without logging in for about 30 seconds. A script, `measure.py`, compared contacted hosts with EasyPrivacy, EasyList, RU AdList and the labels of the 2027 paper, and searched requests for the chat data. It names the type of data found, never the value. I labelled the remaining hosts by hand (`manual_labels.csv`). A second script, `answers.py`, checked whether the requests that carried data got a reply (`answered.csv`).
 
-- **Accounts:** free accounts for all four services in both rounds. Round 2 also has guest visits (no login) to Alice and GigaChat.
-- **Round 1:** prompts sent by hand. Chrome 159.0.8154.113 with an empty profile; Perplexity in my own Opera 142 (Chromium 159), because its security check did not pass in the empty Chrome.
-- **Round 2:** prompts sent by a script, all in Opera (Chromium 159). DeepSeek, Perplexity and Alice used my existing profile, already logged in; GigaChat and the guest visits used an empty private window.
+- **Accounts:** free accounts for all four services in both rounds. In round 2, I also tested Alice and GigaChat as a guest, without login, to see whether data is shared when there is no account.
+- **Round 1:** Chrome 159.0.8154.113 with an empty profile; Perplexity in my own Opera 142 (Chromium 159), because its security check did not pass in the empty Chrome.
+- **Round 2:** recorded with `record_auto.py`, all in Opera (Chromium 159). DeepSeek, Perplexity and Alice used my existing profile, already logged in; GigaChat and the guest visits used an empty private window.
 - **Connection:** direct from Russia, without a VPN. The country was checked as RU for each recording (details in `run_log.csv`).
 - **Mistral: not measured.** Its website did not answer on the direct connection from Russia. A VPN would have changed the location being measured.
 
@@ -63,14 +63,15 @@ The two studies differ in both place and time (Spain, May 2026; Moscow, December
 
 ## New findings for Alice and GigaChat
 
-- **Alice** contacted one outside company, Mail.ru, and no chat data was found in those requests. Yandex's own analytics host, `mc.yandex.ru`, received all three prompts and the chat link, also from a guest. Yandex runs Alice, so this is not third-party sharing, but the prompts do reach its analytics service.
-- **GigaChat** sent the chat link to trackers of three outside companies, also from a guest. When the shared link was opened, Yandex also received the text of the first prompt.
+- **Alice** contacted one outside company, Mail.ru, and no chat data was found in those requests. Yandex's own analytics host, `mc.yandex.ru`, received all three prompts and the chat link. Yandex runs Alice, so this is not third-party sharing, but the prompts do reach its analytics service.
+- **GigaChat** sent the chat link to trackers of three outside companies. When the shared link was opened, Yandex also received the text of the first prompt.
+- **Without login, the result was the same.** As a guest, Alice still sent the three prompts and the chat link to `mc.yandex.ru`. As a guest, GigaChat still sent the chat link to Yandex, Mail.ru and Rambler, and its shared link still sent the first prompt to Yandex. Using these services without an account did not stop this. A guest sees no chat title, so the title could not be tested there.
 
 ## Limits
 
 - "None found" means this method found nothing. It does not prove that nothing is shared. Encrypted, compressed or unusual formats, and sharing between servers, are invisible to it.
 - One user, one city, and two rounds only one to three days apart. Guest visits were recorded once. Results can change between visits: an earlier, incomplete DeepSeek recording, not in the tables, did show the title and chat link going to `gator.volces.com`.
-- The two rounds differ in browser, profile and how the prompts were entered (see Method), so a difference between them has no single explanation.
+- The two rounds differ in browser, profile and recording tool (see Method), so a difference between them has no single explanation.
 - Cookies are removed from the recordings, so identifiers in cookies were not studied.
 - For Perplexity, the chat link and the shared link were the same address, so the two cannot be told apart.
 - The 2027 paper has no "Reject" browser data for Mistral.

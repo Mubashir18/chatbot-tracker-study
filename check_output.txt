@@ -43,4 +43,4 @@ OK      PERPLEXITY\PERPLEXITY-A2-P1-T1-C0-S2-20261227\I2
 
 20 folders, 2 with problems
 
-Note: the two PROBLEM lines are guest visits. The service shows no chat title to a guest, so the field is empty on purpose.
+Note: the two PROBLEM lines are the guest tests of Alice and GigaChat, made on purpose to see whether data is shared without an account. The services show no chat title to a guest, so that field is empty. The recordings are complete.

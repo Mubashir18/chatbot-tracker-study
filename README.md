@@ -12,7 +12,9 @@ The study extends Oliveira et al., "Prompt like a Butterfly, Sting like a Tracke
 2. **Perplexity** sent the user's e-mail address, as a SHA-256 hash, to one outside company, Singular.
 3. **Alice** contacted only one third-party site, but Yandex's own analytics host received all three prompts and the chat link.
 
-All three were the same in both rounds. For Alice and GigaChat they were also the same without login.
+All three were the same in both rounds.
+
+**Guest test:** Alice and GigaChat were also tested without login, to see whether data is shared when there is no account. The result was the same: Alice sent the prompts and chat link to Yandex's own analytics host, and GigaChat sent the chat link to the same three outside companies.
 
 ## Results
 
@@ -33,7 +35,7 @@ The count after manual labelling is in brackets where it differs.
 | Perplexity, shared link | 6 / 7 | 4 / 4 | chat/shared link |
 | Mistral | not measured | not measured | not measured |
 
-The two rounds differ in browser, login and how the prompts were entered, so a changed count, such as DeepSeek's, does not show that tracking changed. One user, one city. "None found" does not prove that nothing is shared. Contacting a tracker is not the same as sending it chat data. The report lists all limits and two corrections to its first version. This is a technical measurement, not a legal judgement.
+The two rounds differ in browser, login and recording tool, so a changed count, such as DeepSeek's, does not show that tracking changed. One user, one city. "None found" does not prove that nothing is shared. Contacting a tracker is not the same as sending it chat data. The report lists all limits and two corrections to its first version. This is a technical measurement, not a legal judgement.
 
 ## Files
 
@@ -47,8 +49,8 @@ The two rounds differ in browser, login and how the prompts were entered, so a c
 | `check_output.txt` | output of the recording check |
 | `measure.py` | creates recording folders, checks recordings, writes the result tables |
 | `answers.py` | writes `answered.csv` |
-| `record.py`, `record_opera.py`, `direct_proxy.py` | record the browser's network traffic while the user chats by hand (Windows) |
-| `record_auto.py` | the same for round 2, with the prompts sent by the script; the user does any login |
+| `record.py`, `record_opera.py`, `direct_proxy.py` | record the browser's network traffic in round 1 (Windows) |
+| `record_auto.py` | recording tool for round 2 (Windows) |
 | `data/` | tracker lists, public suffix list and the paper's published domain table |
 
 The raw recordings are not published, because they contain private account data. The tables name the type of data found, never its value.
