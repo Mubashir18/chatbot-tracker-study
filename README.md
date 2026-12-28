@@ -1,20 +1,20 @@
 # Which third parties receive data from AI chatbot websites?
 
-A small privacy measurement of four chatbot websites, recorded from Moscow in two rounds in December 2026, with an extra language test for the two Russian services. It looks at which outside companies each website contacts, how many of them are trackers, and whether they receive the chat title, prompts, chat link, shared link or user e-mail.
+A small privacy measurement of four chatbot websites, recorded from Moscow between 24 and 28 December 2026: 22 chats, 15 opened shared links and 37,835 recorded requests. It looks at which outside companies each website contacts, how many of them are trackers, and whether they receive the chat title, prompts, chat link, shared link or user e-mail.
 
 The study extends Oliveira et al., "Prompt like a Butterfly, Sting like a Tracker: A Privacy Analysis of Web and Mobile Conversational AI Agents" (PoPETs 2027), which measured nine services from Spain. Alice and GigaChat were not part of that paper.
 
-**Read the full report: [report.md](report.md)**
+**Read the full report: [report.md](report.md). The data of every test is explained in [DATA.md](DATA.md).**
 
 ## Main findings
 
-1. **GigaChat** sent the chat link to trackers of three outside companies: Yandex, Mail.ru and Rambler. Opening its shared link sent the first prompt to Yandex.
-2. **Perplexity** sent the user's e-mail address, as a SHA-256 hash, to one outside company, Singular.
-3. **Alice** contacted only one third-party site, but Yandex's own analytics host received all three prompts and the chat link.
+1. **GigaChat** sent the chat link to trackers of three outside companies, Yandex, Mail.ru and Rambler, in 9 of 9 chats. Opening its shared link sent the first prompt to Yandex, in 9 of 9 cases.
+2. **Perplexity** sent the user's e-mail address, as a SHA-256 hash, to one outside company, Singular, in 2 of 2 chats.
+3. **Alice** contacted only one third-party site, but Yandex's own analytics host received all three prompts and the chat link, in 9 of 9 chats.
 
-All three were the same in both rounds.
+DeepSeek contacted trackers, but no chat data was found in those requests.
 
-**Guest test:** Alice and GigaChat were also tested without login, to see whether data is shared when there is no account. The result was the same: Alice sent the prompts and chat link to Yandex's own analytics host, and GigaChat sent the chat link to the same three outside companies.
+**Guest test:** Alice and GigaChat were also tested without login (14 of the 22 chats), to see whether data is shared when there is no account. The result was the same: Alice sent the prompts and chat link to Yandex's own analytics host, and GigaChat sent the chat link to the same three outside companies.
 
 **Language test:** the two rounds used English prompts. Alice and GigaChat were therefore tested again as a guest with the same prompts in Russian: three chats in Russian and three in English per service. The prompt language made no difference. All six chats of each service sent the same types of data to the same companies.
 
@@ -44,6 +44,8 @@ The table shows the two rounds; the language test is in `language_summary.csv` a
 | File | Content |
 |---|---|
 | `report.md` | question, method, results, comparison with the paper, limits |
+| `DATA.md` | what each table contains, and all tests at a glance |
+| `all_tests/` | every request of every recording, without private content |
 | `results/` | the four result tables, also as `results.zip` |
 | `manual_labels.csv` | owner and purpose of hosts that are in no tracker list, with sources |
 | `answered.csv` | whether the requests that carried data got a reply |
@@ -55,9 +57,10 @@ The table shows the two rounds; the language test is in `language_summary.csv` a
 | `record.py`, `record_opera.py`, `direct_proxy.py` | record the browser's network traffic in round 1 (Windows) |
 | `record_auto.py` | recording tool for round 2 (Windows) |
 | `language_test.py` | recording tool and analysis for the language test (Windows) |
+| `export_tests.py` | writes `all_tests/` |
 | `data/` | tracker lists, public suffix list and the paper's published domain table |
 
-The raw recordings are not published, because they contain private account data. The tables name the type of data found, never its value.
+The raw recordings are not published, because they contain private account data. `all_tests/` holds the same requests without links, cookies, headers or text. The tables name the type of data found, never its value.
 
 ## Run it yourself
 

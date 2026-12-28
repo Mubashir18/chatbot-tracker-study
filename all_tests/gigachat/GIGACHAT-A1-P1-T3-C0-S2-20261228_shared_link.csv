@@ -1,0 +1,37 @@
+﻿seconds,method,host,kind,resource_type,reply_status,data_found
+0.0,GET,giga.chat,first party,document,200,shared link
+0.78,GET,cdn-app.giga.chat,first party,font,200,
+0.78,GET,cdn-app.giga.chat,first party,font,200,
+0.78,GET,cdn-app.giga.chat,first party,font,200,
+0.78,GET,cdn-app.giga.chat,first party,font,200,
+0.78,GET,cdn-app.giga.chat,first party,stylesheet,200,
+0.78,GET,cdn-app.giga.chat,first party,stylesheet,200,
+0.78,GET,cdn-app.giga.chat,first party,stylesheet,200,
+0.78,GET,media.giga.chat,first party,stylesheet,200,
+0.78,GET,media.giga.chat,first party,stylesheet,200,
+0.78,GET,media.giga.chat,first party,script,200,
+0.78,GET,media.giga.chat,first party,script,200,
+0.78,GET,media.giga.chat,first party,script,200,
+0.78,GET,media.giga.chat,first party,script,200,
+0.78,GET,media.giga.chat,first party,script,200,
+0.81,GET,mc.yandex.ru,tracker,script,200,
+1.44,GET,mc.yandex.ru,tracker,fetch,302,prompt 1; shared link
+1.68,GET,mc.yandex.ru,tracker,fetch,200,prompt 1; shared link
+1.97,GET,mc.yandex.ru,tracker,script,200,
+3.83,POST,sentry-web.sberdevices.ru,first party,fetch,0,
+3.86,GET,media.giga.chat,first party,script,200,
+3.86,GET,media.giga.chat,first party,script,200,
+3.9,GET,media.giga.chat,first party,script,200,
+3.9,GET,mc.yandex.ru,tracker,image,200,
+4.03,GET,media.giga.chat,first party,script,200,
+4.08,GET,cdn-app.giga.chat,first party,image,200,
+4.09,GET,cdn-app.giga.chat,first party,font,200,
+4.16,GET,media.giga.chat,first party,script,200,
+4.17,POST,okr.sbdv.ru,unlabelled,fetch,201,shared link
+4.17,OPTIONS,okr.sbdv.ru,unlabelled,other,200,
+4.51,GET,favicon.yandex.net,unlabelled,image,200,
+4.51,GET,favicon.yandex.net,unlabelled,image,200,
+4.55,GET,media.giga.chat,first party,other,200,
+4.65,GET,mc.yandex.ru,tracker,document,200,
+4.94,GET,mdd.yandex.net,unlabelled,xhr,0,
+16.45,POST,mc.yandex.ru,tracker,ping,200,shared link

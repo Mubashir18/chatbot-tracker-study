@@ -1,0 +1,116 @@
+﻿seconds,method,host,kind,resource_type,reply_status,data_found
+0.0,GET,hif-dliq.deepseek.com,first party,xhr,0,
+0.0,OPTIONS,hif-dliq.deepseek.com,first party,preflight,0,
+0.27,POST,gator.volces.com,tracker,xhr,200,
+0.27,OPTIONS,gator.volces.com,tracker,preflight,200,
+3.89,POST,chat.deepseek.com,first party,xhr,200,chat link; prompt 1
+3.92,POST,chat.deepseek.com,first party,xhr,200,chat link
+3.95,POST,gator.volces.com,tracker,xhr,200,chat link
+3.95,OPTIONS,gator.volces.com,tracker,preflight,200,
+4.31,POST,gator.volces.com,tracker,xhr,200,chat link
+4.31,OPTIONS,gator.volces.com,tracker,preflight,200,
+4.37,POST,gator.volces.com,tracker,xhr,200,chat link
+4.38,OPTIONS,gator.volces.com,tracker,preflight,200,
+4.54,GET,fe-static.deepseek.com,first party,font,200,
+6.25,POST,chat.deepseek.com,first party,fetch,200,chat link
+6.29,POST,gator.volces.com,tracker,ping,200,chat link
+6.33,POST,chat.deepseek.com,first party,fetch,200,chat link
+6.64,POST,gator.volces.com,tracker,xhr,200,
+6.64,OPTIONS,gator.volces.com,tracker,preflight,200,
+7.64,POST,gator.volces.com,tracker,xhr,200,chat link; chat title
+7.64,OPTIONS,gator.volces.com,tracker,preflight,200,
+10.9,POST,gator.volces.com,tracker,xhr,200,chat link
+10.91,OPTIONS,gator.volces.com,tracker,preflight,200,
+11.17,POST,gator.volces.com,tracker,ping,200,chat link
+11.17,POST,chat.deepseek.com,first party,fetch,200,chat link
+11.27,POST,chat.deepseek.com,first party,xhr,200,chat link
+11.3,POST,gator.volces.com,tracker,xhr,200,chat link
+11.31,OPTIONS,gator.volces.com,tracker,preflight,200,
+11.59,GET,fe-static.deepseek.com,first party,other,200,
+11.61,POST,gator.volces.com,tracker,xhr,200,chat link
+11.61,OPTIONS,gator.volces.com,tracker,preflight,200,
+11.63,GET,fe-static.deepseek.com,first party,other,200,
+11.67,GET,fe-static.deepseek.com,first party,fetch,200,
+11.83,POST,gator.volces.com,tracker,xhr,200,chat link
+11.83,OPTIONS,gator.volces.com,tracker,preflight,200,
+13.37,POST,gator.volces.com,tracker,xhr,200,chat link
+13.37,OPTIONS,gator.volces.com,tracker,preflight,200,
+15.53,POST,gator.volces.com,tracker,xhr,200,chat link
+15.53,OPTIONS,gator.volces.com,tracker,preflight,200,
+15.94,POST,chat.deepseek.com,first party,xhr,200,chat link; prompt 2
+15.97,POST,gator.volces.com,tracker,xhr,200,chat link
+15.97,OPTIONS,gator.volces.com,tracker,preflight,200,
+16.25,GET,hif-dliq.deepseek.com,first party,xhr,0,
+16.25,OPTIONS,hif-dliq.deepseek.com,first party,preflight,0,
+16.32,POST,gator.volces.com,tracker,xhr,200,chat link
+16.32,OPTIONS,gator.volces.com,tracker,preflight,200,
+16.54,POST,gator.volces.com,tracker,xhr,200,chat link
+16.54,OPTIONS,gator.volces.com,tracker,preflight,200,
+16.82,GET,fe-static.deepseek.com,first party,font,200,
+18.36,POST,chat.deepseek.com,first party,fetch,200,chat link
+18.39,POST,gator.volces.com,tracker,ping,200,chat link
+18.45,POST,chat.deepseek.com,first party,fetch,200,chat link
+18.64,POST,gator.volces.com,tracker,xhr,200,chat link; chat title
+18.64,OPTIONS,gator.volces.com,tracker,preflight,200,
+19.66,POST,gator.volces.com,tracker,xhr,200,chat link
+19.66,OPTIONS,gator.volces.com,tracker,preflight,200,
+22.68,POST,gator.volces.com,tracker,xhr,200,chat link
+22.68,OPTIONS,gator.volces.com,tracker,preflight,200,
+22.88,POST,gator.volces.com,tracker,ping,200,chat link
+22.89,POST,chat.deepseek.com,first party,fetch,200,chat link
+22.95,POST,chat.deepseek.com,first party,xhr,200,chat link
+22.99,POST,gator.volces.com,tracker,xhr,200,chat link; chat title
+22.99,OPTIONS,gator.volces.com,tracker,preflight,200,
+23.27,GET,fe-static.deepseek.com,first party,other,200,
+23.29,POST,gator.volces.com,tracker,xhr,200,chat link
+23.29,OPTIONS,gator.volces.com,tracker,preflight,200,
+23.31,GET,fe-static.deepseek.com,first party,other,200,
+23.35,GET,fe-static.deepseek.com,first party,fetch,200,
+23.49,POST,gator.volces.com,tracker,xhr,200,chat link
+23.49,OPTIONS,gator.volces.com,tracker,preflight,200,
+31.22,POST,gator.volces.com,tracker,xhr,200,chat link
+31.22,OPTIONS,gator.volces.com,tracker,preflight,200,
+32.22,POST,gator.volces.com,tracker,xhr,200,chat link
+32.22,OPTIONS,gator.volces.com,tracker,preflight,200,
+32.63,POST,chat.deepseek.com,first party,xhr,200,chat link; prompt 3
+32.66,POST,gator.volces.com,tracker,xhr,200,chat link
+32.67,OPTIONS,gator.volces.com,tracker,preflight,200,
+33.02,POST,gator.volces.com,tracker,xhr,200,chat link
+33.02,OPTIONS,gator.volces.com,tracker,preflight,200,
+33.18,POST,gator.volces.com,tracker,xhr,200,chat link
+33.18,OPTIONS,gator.volces.com,tracker,preflight,200,
+33.45,POST,chat.deepseek.com,first party,fetch,200,chat link
+33.61,POST,gator.volces.com,tracker,xhr,200,chat link
+33.61,OPTIONS,gator.volces.com,tracker,preflight,200,
+34.72,POST,chat.deepseek.com,first party,fetch,200,chat link
+34.73,POST,gator.volces.com,tracker,ping,200,chat link
+34.75,POST,chat.deepseek.com,first party,fetch,200,chat link
+35.65,POST,gator.volces.com,tracker,xhr,200,chat link; chat title
+35.66,OPTIONS,gator.volces.com,tracker,preflight,200,
+38.25,POST,gator.volces.com,tracker,xhr,200,chat link
+38.26,OPTIONS,gator.volces.com,tracker,preflight,200,
+38.58,POST,gator.volces.com,tracker,ping,200,chat link
+38.59,POST,chat.deepseek.com,first party,fetch,200,chat link
+38.64,POST,gator.volces.com,tracker,xhr,200,chat link; chat title
+38.65,OPTIONS,gator.volces.com,tracker,preflight,200,
+38.66,POST,chat.deepseek.com,first party,xhr,200,chat link
+38.7,POST,gator.volces.com,tracker,xhr,200,chat link
+38.7,OPTIONS,gator.volces.com,tracker,preflight,200,
+38.99,GET,fe-static.deepseek.com,first party,other,200,
+39.01,POST,gator.volces.com,tracker,xhr,200,chat link
+39.02,OPTIONS,gator.volces.com,tracker,preflight,200,
+39.03,GET,fe-static.deepseek.com,first party,other,200,
+39.08,GET,fe-static.deepseek.com,first party,fetch,200,
+39.28,POST,gator.volces.com,tracker,xhr,200,chat link
+39.28,OPTIONS,gator.volces.com,tracker,preflight,200,
+39.8,POST,gator.volces.com,tracker,ping,200,chat link
+39.81,POST,chat.deepseek.com,first party,fetch,200,chat link
+39.82,POST,chat.deepseek.com,first party,fetch,200,chat link
+40.64,POST,gator.volces.com,tracker,xhr,200,chat link; chat title
+40.65,OPTIONS,gator.volces.com,tracker,preflight,200,
+48.65,GET,hif-dliq.deepseek.com,first party,xhr,0,
+48.66,OPTIONS,hif-dliq.deepseek.com,first party,preflight,0,
+49.65,POST,gator.volces.com,tracker,xhr,200,chat link
+49.65,OPTIONS,gator.volces.com,tracker,preflight,200,
+61.99,POST,gator.volces.com,tracker,xhr,200,chat link
+61.99,OPTIONS,gator.volces.com,tracker,preflight,200,

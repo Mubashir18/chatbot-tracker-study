@@ -1,0 +1,39 @@
+﻿seconds,method,host,kind,resource_type,reply_status,data_found
+0.0,GET,chat.deepseek.com,first party,document,202,shared link
+0.26,GET,a0fea896111e.5368fe9c.eu-west-1.token.awswaf.com,other,script,200,
+0.7,GET,a0fea896111e.5368fe9c.eu-west-1.token.awswaf.com,other,fetch,200,
+0.71,GET,chat.deepseek.com,first party,other,200,shared link
+0.96,POST,a0fea896111e.5368fe9c.eu-west-1.token.awswaf.com,other,fetch,200,
+1.18,GET,chat.deepseek.com,first party,document,200,shared link
+1.54,GET,fe-static.deepseek.com,first party,script,200,
+1.54,GET,fe-static.deepseek.com,first party,script,200,
+1.54,GET,fe-static.deepseek.com,first party,stylesheet,200,
+2.61,GET,fe-static.deepseek.com,first party,stylesheet,200,
+2.61,GET,fe-static.deepseek.com,first party,script,200,
+2.63,GET,chat.deepseek.com,first party,script,200,shared link
+2.63,GET,chat.deepseek.com,first party,xhr,200,shared link
+2.63,GET,chat.deepseek.com,first party,xhr,200,shared link
+2.64,GET,chat.deepseek.com,first party,xhr,200,shared link
+2.64,GET,chat.deepseek.com,first party,xhr,200,shared link
+2.71,GET,fe-static.deepseek.com,first party,font,200,
+2.73,GET,fe-static.deepseek.com,first party,script,200,
+2.73,GET,challenges.cloudflare.com,other,script,302,
+2.74,GET,chat.deepseek.com,first party,xhr,200,shared link
+2.74,GET,chat.deepseek.com,first party,xhr,200,shared link
+2.95,GET,lf3-data.volccdn.com,unlabelled,script,0,
+2.98,GET,challenges.cloudflare.com,other,script,200,
+3.3,POST,fp-it-acc.portal101.cn,tracker,xhr,200,
+3.3,OPTIONS,fp-it-acc.portal101.cn,tracker,other,200,
+3.31,GET,fe-static.deepseek.com,first party,font,200,
+3.61,GET,fe-static.deepseek.com,first party,font,200,
+3.62,GET,fe-static.deepseek.com,first party,font,200,
+3.64,GET,cdn.deepseek.com,first party,image,200,
+3.64,GET,cdn.deepseek.com,first party,image,200,
+3.64,GET,cdn.deepseek.com,first party,image,200,
+3.64,GET,cdn.deepseek.com,first party,image,200,
+3.64,GET,cdn.deepseek.com,first party,image,200,
+3.64,GET,cdn.deepseek.com,first party,image,200,
+3.64,GET,cdn.deepseek.com,first party,image,200,
+7.62,GET,fe-static.deepseek.com,first party,script,200,
+7.65,GET,fe-static.deepseek.com,first party,script,200,
+7.7,GET,fe-static.deepseek.com,first party,fetch,200,

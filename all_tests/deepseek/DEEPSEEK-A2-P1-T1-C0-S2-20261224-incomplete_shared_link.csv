@@ -1,0 +1,28 @@
+﻿seconds,method,host,kind,resource_type,reply_status,data_found
+0.0,GET,chat.deepseek.com,first party,document,200,shared link
+0.37,GET,fe-static.deepseek.com,first party,script,200,
+0.37,GET,fe-static.deepseek.com,first party,script,200,
+0.37,GET,fe-static.deepseek.com,first party,stylesheet,200,
+0.39,GET,lf3-data.volccdn.com,unlabelled,script,0,
+0.73,GET,fe-static.deepseek.com,first party,stylesheet,200,
+0.73,GET,fe-static.deepseek.com,first party,script,200,
+0.74,GET,chat.deepseek.com,first party,script,200,shared link
+0.75,GET,chat.deepseek.com,first party,xhr,200,shared link
+0.75,GET,chat.deepseek.com,first party,xhr,200,shared link
+0.75,GET,chat.deepseek.com,first party,xhr,200,shared link
+0.75,GET,chat.deepseek.com,first party,xhr,200,shared link
+0.8,GET,fe-static.deepseek.com,first party,font,200,
+0.81,GET,fe-static.deepseek.com,first party,script,200,
+0.82,GET,challenges.cloudflare.com,other,script,302,
+0.82,GET,chat.deepseek.com,first party,xhr,200,shared link
+0.82,GET,chat.deepseek.com,first party,xhr,200,shared link
+0.85,GET,challenges.cloudflare.com,other,script,200,
+1.27,GET,fe-static.deepseek.com,first party,font,200,
+1.36,GET,fe-static.deepseek.com,first party,font,200,
+1.38,GET,fe-static.deepseek.com,first party,font,200,
+2.37,POST,fp-it-acc.portal101.cn,tracker,xhr,200,
+2.37,OPTIONS,fp-it-acc.portal101.cn,tracker,preflight,200,
+5.74,GET,fe-static.deepseek.com,first party,script,200,
+5.78,GET,fe-static.deepseek.com,first party,script,200,
+5.84,GET,fe-static.deepseek.com,first party,fetch,200,
+21.24,GET,fe-static.deepseek.com,first party,other,200,

@@ -1,0 +1,48 @@
+﻿part,service,account,prompt_language,date,phase,note,requests,hosts,third_party_sites,tracker_sites,data found outside the service's own hosts,file
+round 1,ALICE,Free,English,20261224,Chat,,4506,12,1,1,chat link: mc.yandex.ru; chat title: mc.yandex.ru; prompt 1: mc.yandex.ru; prompt 2: mc.yandex.ru; prompt 3: mc.yandex.ru,alice/ALICE-A2-P1-T1-C0-S2-20261224_chat.csv
+round 1,ALICE,Free,English,20261224,Shared link opened,,2179,9,1,1,shared link: mc.yandex.ru,alice/ALICE-A2-P1-T1-C0-S2-20261224_shared_link.csv
+round 1,DEEPSEEK,Free,English,20261224,Chat,,155,18,7,3,none found,deepseek/DEEPSEEK-A2-P1-T1-C0-S2-20261224_chat.csv
+round 1,DEEPSEEK,Free,English,20261224,Shared link opened,,73,7,4,1,none found,deepseek/DEEPSEEK-A2-P1-T1-C0-S2-20261224_shared_link.csv
+round 1,GIGACHAT,Free,English,20261226,Chat,,1279,23,10,4,"chat link: kraken.rambler.ru (no reply), mc.yandex.ru, top-fwz1.mail.ru",gigachat/GIGACHAT-A2-P1-T1-C0-S2-20261226_chat.csv
+round 1,GIGACHAT,Free,English,20261226,Shared link opened,,40,8,3,1,"prompt 1: mc.yandex.ru; shared link: mc.yandex.ru, okr.sbdv.ru",gigachat/GIGACHAT-A2-P1-T1-C0-S2-20261226_shared_link.csv
+round 1,PERPLEXITY,Free,English,20261226,Chat,,403,18,6,4,"e-mail: browser-intake-datadoghq.com (no reply), sdk-api-v1.singular.net",perplexity/PERPLEXITY-A2-P1-T1-C0-S2-20261226_chat.csv
+round 1,PERPLEXITY,Free,English,20261226,Shared link opened,,905,16,6,4,"chat link: browser-intake-datadoghq.com (no reply), sdk-api-v1.singular.net; shared link: browser-intake-datadoghq.com (no reply), sdk-api-v1.singular.net",perplexity/PERPLEXITY-A2-P1-T1-C0-S2-20261226_shared_link.csv
+round 2,ALICE,Free,English,20261227,Chat,,2622,13,1,1,chat link: mc.yandex.ru; chat title: mc.yandex.ru; prompt 1: mc.yandex.ru; prompt 2: mc.yandex.ru; prompt 3: mc.yandex.ru,alice/ALICE-A2-P1-T1-C0-S2-20261227_chat.csv
+round 2,ALICE,Free,English,20261227,Shared link opened,,1179,10,1,1,shared link: mc.yandex.ru,alice/ALICE-A2-P1-T1-C0-S2-20261227_shared_link.csv
+round 2,ALICE,Guest,English,20261227,Chat,,2403,14,1,1,chat link: mc.yandex.ru; prompt 1: mc.yandex.ru; prompt 2: mc.yandex.ru; prompt 3: mc.yandex.ru,alice/ALICE-A1-P1-T1-C0-S2-20261227_chat.csv
+round 2,DEEPSEEK,Free,English,20261226,Chat,,81,8,3,1,none found,deepseek/DEEPSEEK-A2-P1-T1-C0-S2-20261226_chat.csv
+round 2,DEEPSEEK,Free,English,20261226,Shared link opened,,38,7,4,1,none found,deepseek/DEEPSEEK-A2-P1-T1-C0-S2-20261226_shared_link.csv
+round 2,GIGACHAT,Free,English,20261227,Chat,,1151,23,10,4,"chat link: kraken.rambler.ru, mc.yandex.ru, top-fwz1.mail.ru",gigachat/GIGACHAT-A2-P1-T1-C0-S2-20261227_chat.csv
+round 2,GIGACHAT,Free,English,20261227,Shared link opened,,38,8,3,1,"prompt 1: mc.yandex.ru; shared link: mc.yandex.ru, okr.sbdv.ru",gigachat/GIGACHAT-A2-P1-T1-C0-S2-20261227_shared_link.csv
+round 2,GIGACHAT,Guest,English,20261227,Chat,,695,23,10,4,"chat link: cnt.rambler.ru, kraken.rambler.ru (no reply), mc.yandex.ru, top-fwz1.mail.ru",gigachat/GIGACHAT-A1-P1-T1-C0-S2-20261227_chat.csv
+round 2,GIGACHAT,Guest,English,20261227,Shared link opened,,38,8,3,1,"prompt 1: mc.yandex.ru; shared link: mc.yandex.ru, okr.sbdv.ru",gigachat/GIGACHAT-A1-P1-T1-C0-S2-20261227_shared_link.csv
+round 2,PERPLEXITY,Free,English,20261227,Chat,,382,17,6,4,e-mail: sdk-api-v1.singular.net,perplexity/PERPLEXITY-A2-P1-T1-C0-S2-20261227_chat.csv
+round 2,PERPLEXITY,Free,English,20261227,Shared link opened,,614,18,7,4,chat link: sdk-api-v1.singular.net; shared link: sdk-api-v1.singular.net,perplexity/PERPLEXITY-A2-P1-T1-C0-S2-20261227_shared_link.csv
+language test,ALICE,Guest,English,20261228,Chat,chat 1 of 3,2368,12,1,1,chat link: mc.yandex.ru; prompt 1: mc.yandex.ru; prompt 2: mc.yandex.ru; prompt 3: mc.yandex.ru,alice/ALICE-A1-P1-T1-C0-S2-20261228_chat.csv
+language test,ALICE,Guest,English,20261228,Chat,chat 2 of 3,2375,14,1,1,chat link: mc.yandex.ru; prompt 1: mc.yandex.ru; prompt 2: mc.yandex.ru; prompt 3: mc.yandex.ru,alice/ALICE-A1-P1-T2-C0-S2-20261228_chat.csv
+language test,ALICE,Guest,English,20261228,Chat,chat 3 of 3,2422,12,1,1,chat link: mc.yandex.ru; prompt 1: mc.yandex.ru; prompt 2: mc.yandex.ru; prompt 3: mc.yandex.ru,alice/ALICE-A1-P1-T3-C0-S2-20261228_chat.csv
+language test,ALICE,Guest,Russian,20261228,Chat,chat 1 of 3,2797,12,1,1,chat link: mc.yandex.ru; prompt 1: mc.yandex.ru; prompt 2: mc.yandex.ru; prompt 3: mc.yandex.ru,alice/ALICE-A1-P2-T1-C0-S2-20261228_chat.csv
+language test,ALICE,Guest,Russian,20261228,Chat,chat 2 of 3,2385,12,1,1,chat link: mc.yandex.ru; prompt 1: mc.yandex.ru; prompt 2: mc.yandex.ru; prompt 3: mc.yandex.ru,alice/ALICE-A1-P2-T2-C0-S2-20261228_chat.csv
+language test,ALICE,Guest,Russian,20261228,Chat,chat 3 of 3,1930,13,1,1,chat link: mc.yandex.ru; prompt 1: mc.yandex.ru; prompt 2: mc.yandex.ru; prompt 3: mc.yandex.ru,alice/ALICE-A1-P2-T3-C0-S2-20261228_chat.csv
+language test,GIGACHAT,Guest,English,20261228,Chat,chat 1 of 3,728,22,10,4,"chat link: kraken.rambler.ru, mc.yandex.ru, top-fwz1.mail.ru",gigachat/GIGACHAT-A1-P1-T1-C0-S2-20261228_chat.csv
+language test,GIGACHAT,Guest,English,20261228,Shared link opened,chat 1 of 3,40,8,3,1,"prompt 1: mc.yandex.ru; shared link: mc.yandex.ru, okr.sbdv.ru",gigachat/GIGACHAT-A1-P1-T1-C0-S2-20261228_shared_link.csv
+language test,GIGACHAT,Guest,English,20261228,Chat,chat 2 of 3,778,22,10,4,"chat link: kraken.rambler.ru, mc.yandex.ru, top-fwz1.mail.ru",gigachat/GIGACHAT-A1-P1-T2-C0-S2-20261228_chat.csv
+language test,GIGACHAT,Guest,English,20261228,Shared link opened,chat 2 of 3,36,8,3,1,"prompt 1: mc.yandex.ru; shared link: mc.yandex.ru, okr.sbdv.ru",gigachat/GIGACHAT-A1-P1-T2-C0-S2-20261228_shared_link.csv
+language test,GIGACHAT,Guest,English,20261228,Chat,chat 3 of 3,754,22,10,4,"chat link: kraken.rambler.ru, mc.yandex.ru, top-fwz1.mail.ru",gigachat/GIGACHAT-A1-P1-T3-C0-S2-20261228_chat.csv
+language test,GIGACHAT,Guest,English,20261228,Shared link opened,chat 3 of 3,36,8,3,1,"prompt 1: mc.yandex.ru; shared link: mc.yandex.ru, okr.sbdv.ru",gigachat/GIGACHAT-A1-P1-T3-C0-S2-20261228_shared_link.csv
+language test,GIGACHAT,Guest,Russian,20261228,Chat,chat 1 of 3,752,22,10,4,"chat link: kraken.rambler.ru, mc.yandex.ru, top-fwz1.mail.ru",gigachat/GIGACHAT-A1-P2-T1-C0-S2-20261228_chat.csv
+language test,GIGACHAT,Guest,Russian,20261228,Shared link opened,chat 1 of 3,56,9,3,1,"prompt 1: mc.yandex.ru; shared link: mc.yandex.ru, okr.sbdv.ru",gigachat/GIGACHAT-A1-P2-T1-C0-S2-20261228_shared_link.csv
+language test,GIGACHAT,Guest,Russian,20261228,Chat,chat 2 of 3,743,21,10,4,"chat link: kraken.rambler.ru, mc.yandex.ru, top-fwz1.mail.ru",gigachat/GIGACHAT-A1-P2-T2-C0-S2-20261228_chat.csv
+language test,GIGACHAT,Guest,Russian,20261228,Shared link opened,chat 2 of 3,57,7,3,1,"prompt 1: mc.yandex.ru; shared link: mc.yandex.ru, okr.sbdv.ru",gigachat/GIGACHAT-A1-P2-T2-C0-S2-20261228_shared_link.csv
+language test,GIGACHAT,Guest,Russian,20261228,Chat,chat 3 of 3,748,22,10,4,"chat link: kraken.rambler.ru, mc.yandex.ru, top-fwz1.mail.ru",gigachat/GIGACHAT-A1-P2-T3-C0-S2-20261228_chat.csv
+language test,GIGACHAT,Guest,Russian,20261228,Shared link opened,chat 3 of 3,49,8,3,1,"prompt 1: mc.yandex.ru; shared link: mc.yandex.ru, okr.sbdv.ru",gigachat/GIGACHAT-A1-P2-T3-C0-S2-20261228_shared_link.csv
+not used,ALICE,Free,English,20261224,Chat,incomplete,2102,9,0,0,chat link: mc.yandex.ru; chat title: mc.yandex.ru; prompt 1: mc.yandex.ru; prompt 2: mc.yandex.ru; prompt 3: mc.yandex.ru,alice/ALICE-A1-P1-T1-C0-S2-20261224-incomplete_chat.csv
+not used,ALICE,Free,English,20261224,Shared link opened,incomplete,1127,9,1,1,shared link: mc.yandex.ru,alice/ALICE-A1-P1-T1-C0-S2-20261224-incomplete_shared_link.csv
+not used,ALICE,Guest,Russian,20261228,Chat,trial run,2696,12,1,1,chat link: mc.yandex.ru; prompt 1: mc.yandex.ru; prompt 2: mc.yandex.ru; prompt 3: mc.yandex.ru,alice/ALICE-A1-P2-T00-C0-S2-20261228_chat.csv
+not used,DEEPSEEK,Free,English,20261224,Chat,incomplete,115,4,1,1,chat link: gator.volces.com; chat title: gator.volces.com,deepseek/DEEPSEEK-A2-P1-T1-C0-S2-20261224-incomplete_chat.csv
+not used,DEEPSEEK,Free,English,20261224,Shared link opened,incomplete,27,5,3,1,none found,deepseek/DEEPSEEK-A2-P1-T1-C0-S2-20261224-incomplete_shared_link.csv
+not used,GIGACHAT,Free,English,20261226,Chat,translated,1687,28,13,4,"chat link: kraken.rambler.ru (no reply), mc.yandex.ru, top-fwz1.mail.ru; chat title: translate-pa.googleapis.com; prompt 1: translate-pa.googleapis.com; prompt 2: translate-pa.googleapis.com; prompt 3: translate-pa.googleapis.com",gigachat/GIGACHAT-A1-P1-T1-C0-S2-20261226-translated_chat.csv
+not used,GIGACHAT,Free,English,20261226,Shared link opened,translated,43,8,3,1,"prompt 1: mc.yandex.ru; shared link: mc.yandex.ru, okr.sbdv.ru",gigachat/GIGACHAT-A1-P1-T1-C0-S2-20261226-translated_shared_link.csv
+not used,GIGACHAT,Guest,Russian,20261228,Chat,trial run,748,22,10,4,"chat link: kraken.rambler.ru, mc.yandex.ru, top-fwz1.mail.ru",gigachat/GIGACHAT-A1-P2-T0-C0-S2-20261228_chat.csv
+not used,GIGACHAT,Guest,Russian,20261228,Chat,trial run,694,22,10,4,"chat link: kraken.rambler.ru, mc.yandex.ru, top-fwz1.mail.ru",gigachat/GIGACHAT-A1-P2-T00-C0-S2-20261228_chat.csv
+not used,PERPLEXITY,Free,English,20261226,Chat,incomplete,478,17,6,4,chat link: sdk-api-v1.singular.net; e-mail: sdk-api-v1.singular.net; shared link: sdk-api-v1.singular.net,perplexity/PERPLEXITY-A2-P1-T1-C0-S2-20261226-incomplete_chat.csv

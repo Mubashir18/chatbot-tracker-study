@@ -6,7 +6,7 @@ When someone chats with an AI assistant in a browser, the page can also contact 
 
 ## Method
 
-I recorded my own browser traffic in Moscow in two rounds: 24 and 26 December 2026, then 26 and 27 December 2026, followed by a language test on 28 December. Each chat had the same three prompts (two about liver cancer and a biopsy, one thank-you). I then created a shared link, where the service offers one, and opened it without logging in for about 30 seconds. A script, `measure.py`, compared contacted hosts with EasyPrivacy, EasyList, RU AdList and the labels of the 2027 paper, and searched requests for the chat data. It names the type of data found, never the value. I labelled the remaining hosts by hand (`manual_labels.csv`). A second script, `answers.py`, checked whether the requests that carried data got a reply (`answered.csv`).
+I recorded my own browser traffic in Moscow in two rounds: 24 and 26 December 2026, then 26 and 27 December 2026, followed by a language test on 28 December. In total, this report uses 22 chats, 15 opened shared links and 37,835 recorded requests (`DATA.md`, `all_tests/`). Each chat had the same three prompts (two about liver cancer and a biopsy, one thank-you). I then created a shared link, where the service offers one, and opened it without logging in for about 30 seconds. A script, `measure.py`, compared contacted hosts with EasyPrivacy, EasyList, RU AdList and the labels of the 2027 paper, and searched requests for the chat data. It names the type of data found, never the value. I labelled the remaining hosts by hand (`manual_labels.csv`). A second script, `answers.py`, checked whether the requests that carried data got a reply (`answered.csv`).
 
 - **Accounts:** free accounts for all four services in both rounds. In round 2, I also tested Alice and GigaChat as a guest, without login, to see whether data is shared when there is no account.
 - **Round 1:** Chrome 159.0.8154.113 with an empty profile; Perplexity in my own Opera 142 (Chromium 159), because its security check did not pass in the empty Chrome.
@@ -93,6 +93,6 @@ The two studies differ in both place and time (Spain, May 2026; Moscow, December
 
 ## Three main findings
 
-1. GigaChat sent the chat link to trackers of 3 outside companies (Yandex, Mail.ru and Rambler) in both rounds, and opening its shared link sent the first prompt to Yandex. This was also true without login and with Russian prompts (`leaks.csv`, `answered.csv`, `language_leaks.csv`).
-2. Perplexity sent the user's e-mail address as a SHA-256 hash to 1 outside company, Singular, in both rounds (`leaks.csv`, `answered.csv`).
-3. Alice contacted only 1 third-party site, but Yandex's own analytics host received all 3 prompts and the chat link in both rounds, with and without login, in Russian and in English (`summary.csv`, `leaks.csv`, `language_leaks.csv`).
+1. GigaChat sent the chat link to trackers of 3 outside companies (Yandex, Mail.ru and Rambler) in 9 of 9 chats, and its shared link sent the first prompt to Yandex in 9 of 9 openings, with and without login, in Russian and in English (`leaks.csv`, `answered.csv`, `language_leaks.csv`).
+2. Perplexity sent the user's e-mail address as a SHA-256 hash to 1 outside company, Singular, in 2 of 2 chats (`leaks.csv`, `answered.csv`).
+3. Alice contacted only 1 third-party site, but Yandex's own analytics host received all 3 prompts and the chat link in 9 of 9 chats, with and without login, in Russian and in English (`summary.csv`, `leaks.csv`, `language_leaks.csv`).
