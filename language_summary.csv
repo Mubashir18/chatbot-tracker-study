@@ -1,0 +1,19 @@
+﻿service,prompt_language,repeat,date,phase,country,requests,prompts_seen_by_the_service,third_party_sites,tracker_sites,providers_own_trackers,data found outside the service's own hosts
+ALICE,English,1,20261228,Chat,RU,2368,3,1,1,1,mc.yandex.ru: conversationurl; mc.yandex.ru: prompt1; mc.yandex.ru: prompt1 (first part); mc.yandex.ru: prompt2; mc.yandex.ru: prompt2 (first part); mc.yandex.ru: prompt3
+ALICE,English,2,20261228,Chat,RU,2375,3,1,1,1,mc.yandex.ru: conversationurl; mc.yandex.ru: prompt1; mc.yandex.ru: prompt2; mc.yandex.ru: prompt3
+ALICE,English,3,20261228,Chat,RU,2422,3,1,1,1,mc.yandex.ru: conversationurl; mc.yandex.ru: prompt1; mc.yandex.ru: prompt2; mc.yandex.ru: prompt3
+ALICE,Russian,1,20261228,Chat,RU,2797,3,1,1,1,mc.yandex.ru: conversationurl; mc.yandex.ru: prompt1; mc.yandex.ru: prompt2; mc.yandex.ru: prompt3
+ALICE,Russian,2,20261228,Chat,RU,2385,3,1,1,1,mc.yandex.ru: conversationurl; mc.yandex.ru: prompt1; mc.yandex.ru: prompt2; mc.yandex.ru: prompt3
+ALICE,Russian,3,20261228,Chat,RU,1930,3,1,1,1,mc.yandex.ru: conversationurl; mc.yandex.ru: prompt1; mc.yandex.ru: prompt2; mc.yandex.ru: prompt3
+GIGACHAT,English,1,20261228,Chat,RU,728,3,10,4,0,kraken.rambler.ru: conversationurl; mc.yandex.ru: conversationurl; top-fwz1.mail.ru: conversationurl
+GIGACHAT,English,1,20261228,Shared link opened,RU,40,,3,1,0,mc.yandex.ru: prompt1; mc.yandex.ru: shareurl; okr.sbdv.ru: shareurl
+GIGACHAT,English,2,20261228,Chat,RU,778,3,10,4,0,kraken.rambler.ru: conversationurl; mc.yandex.ru: conversationurl; top-fwz1.mail.ru: conversationurl
+GIGACHAT,English,2,20261228,Shared link opened,RU,36,,3,1,0,mc.yandex.ru: prompt1; mc.yandex.ru: shareurl; okr.sbdv.ru: shareurl
+GIGACHAT,English,3,20261228,Chat,RU,754,3,10,4,0,kraken.rambler.ru: conversationurl; mc.yandex.ru: conversationurl; top-fwz1.mail.ru: conversationurl
+GIGACHAT,English,3,20261228,Shared link opened,RU,36,,3,1,0,mc.yandex.ru: prompt1; mc.yandex.ru: shareurl; okr.sbdv.ru: shareurl
+GIGACHAT,Russian,1,20261228,Chat,RU,752,3,10,4,0,kraken.rambler.ru: conversationurl; mc.yandex.ru: conversationurl; top-fwz1.mail.ru: conversationurl
+GIGACHAT,Russian,1,20261228,Shared link opened,RU,56,,3,1,0,mc.yandex.ru: prompt1; mc.yandex.ru: shareurl; okr.sbdv.ru: shareurl
+GIGACHAT,Russian,2,20261228,Chat,RU,743,3,10,4,0,kraken.rambler.ru: conversationurl; mc.yandex.ru: conversationurl; top-fwz1.mail.ru: conversationurl
+GIGACHAT,Russian,2,20261228,Shared link opened,RU,57,,3,1,0,mc.yandex.ru: prompt1; mc.yandex.ru: shareurl; okr.sbdv.ru: shareurl
+GIGACHAT,Russian,3,20261228,Chat,RU,748,3,10,4,0,kraken.rambler.ru: conversationurl; mc.yandex.ru: conversationurl; top-fwz1.mail.ru: conversationurl
+GIGACHAT,Russian,3,20261228,Shared link opened,RU,49,,3,1,0,mc.yandex.ru: prompt1; mc.yandex.ru: shareurl; okr.sbdv.ru: shareurl

@@ -63,6 +63,8 @@ class Direct:
 
 class Recorder:
     """A fresh Chrome whose traffic is recorded from before the first page opens."""
+    extra_args = []
+
     def __init__(self, port, headless=False):
         self.port, self.headless = port, headless
         self.byid, self.extra, self.resp, self.order, self.ws = {}, {}, {}, [], {}
@@ -76,7 +78,7 @@ class Recorder:
             json.dump({"translate": {"enabled": False}}, f)
         args = [CHROME, f"--user-data-dir={self.prof}", "--remote-debugging-port=0", "--no-first-run", "--no-default-browser-check", "--disable-features=Translate",
                 f"--proxy-server=http://127.0.0.1:{self.port}", "--disable-quic", "--force-webrtc-ip-handling-policy=disable_non_proxied_udp",
-                *(["--headless=new"] if self.headless else ["--window-position=0,0", "--window-size=1150,900"]), "about:blank"]
+                *(["--headless=new"] if self.headless else ["--window-position=0,0", "--window-size=1150,900"]), *self.extra_args, "about:blank"]
         self.proc = subprocess.Popen(args, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         f = os.path.join(self.prof, "DevToolsActivePort")
         for _ in range(100):

@@ -1,0 +1,23 @@
+﻿service,prompt_language,phase,host,kind,data_type,encoding,seen_in_repeats,of_repeats,requests_answered,requests_not_answered
+ALICE,English,Chat,mc.yandex.ru,provider's own tracker,conversationurl,plain,3,3,179,0
+ALICE,English,Chat,mc.yandex.ru,provider's own tracker,prompt1,plain,3,3,67,0
+ALICE,English,Chat,mc.yandex.ru,provider's own tracker,prompt1 (first part),plain,1,3,6,0
+ALICE,English,Chat,mc.yandex.ru,provider's own tracker,prompt2,plain,3,3,6,0
+ALICE,English,Chat,mc.yandex.ru,provider's own tracker,prompt2 (first part),plain,1,3,3,0
+ALICE,English,Chat,mc.yandex.ru,provider's own tracker,prompt3,plain,3,3,6,0
+ALICE,Russian,Chat,mc.yandex.ru,provider's own tracker,conversationurl,plain,3,3,188,0
+ALICE,Russian,Chat,mc.yandex.ru,provider's own tracker,prompt1,plain,3,3,66,0
+ALICE,Russian,Chat,mc.yandex.ru,provider's own tracker,prompt2,plain,3,3,6,0
+ALICE,Russian,Chat,mc.yandex.ru,provider's own tracker,prompt3,plain,3,3,6,0
+GIGACHAT,English,Chat,kraken.rambler.ru,tracker,conversationurl,plain,3,3,11,0
+GIGACHAT,English,Chat,mc.yandex.ru,tracker,conversationurl,plain,3,3,50,0
+GIGACHAT,English,Chat,top-fwz1.mail.ru,tracker,conversationurl,plain,3,3,12,0
+GIGACHAT,English,Shared link opened,mc.yandex.ru,tracker,prompt1,plain,3,3,6,0
+GIGACHAT,English,Shared link opened,mc.yandex.ru,tracker,shareurl,plain,3,3,9,0
+GIGACHAT,English,Shared link opened,okr.sbdv.ru,unlabelled,shareurl,plain,3,3,3,0
+GIGACHAT,Russian,Chat,kraken.rambler.ru,tracker,conversationurl,plain,3,3,11,0
+GIGACHAT,Russian,Chat,mc.yandex.ru,tracker,conversationurl,plain,3,3,48,0
+GIGACHAT,Russian,Chat,top-fwz1.mail.ru,tracker,conversationurl,plain,3,3,12,0
+GIGACHAT,Russian,Shared link opened,mc.yandex.ru,tracker,prompt1,plain,3,3,6,0
+GIGACHAT,Russian,Shared link opened,mc.yandex.ru,tracker,shareurl,plain,3,3,9,0
+GIGACHAT,Russian,Shared link opened,okr.sbdv.ru,unlabelled,shareurl,plain,3,3,3,0

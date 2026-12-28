@@ -1,5 +1,6 @@
 # Recordings hold private data and must never be committed
 captures/
+captures_language/
 *.har
 *.val
 banners/
