@@ -1,0 +1,71 @@
+﻿country,service,cookie_choice,phase,host,kind,data_type,seen_in_repeats,of_repeats,requests_answered,requests_not_answered
+CA,ALICE,no banner,Chat,mc.yandex.com,provider's own tracker,conversationurl,3,3,151,0
+CA,ALICE,no banner,Chat,mc.yandex.com,provider's own tracker,prompt1,3,3,67,0
+CA,ALICE,no banner,Chat,mc.yandex.com,provider's own tracker,prompt2,3,3,6,0
+CA,ALICE,no banner,Chat,mc.yandex.com,provider's own tracker,prompt3,3,3,6,0
+CA,GIGACHAT,no banner,Chat,kraken.rambler.ru,tracker,conversationurl,3,3,0,9
+CA,GIGACHAT,no banner,Chat,mc.yandex.com,tracker,conversationurl,3,3,44,0
+CA,GIGACHAT,no banner,Chat,mc.yandex.com,tracker,prompt1,1,3,0,1
+CA,GIGACHAT,no banner,Chat,mc.yandex.com,tracker,prompt2,1,3,0,1
+CA,GIGACHAT,no banner,Chat,mc.yandex.com,tracker,prompt3,1,3,0,1
+CA,GIGACHAT,no banner,Chat,top-fwz1.mail.ru,tracker,conversationurl,3,3,11,0
+CA,GIGACHAT,no banner,Shared link opened,mc.yandex.com,tracker,prompt1,3,3,6,0
+CA,GIGACHAT,no banner,Shared link opened,mc.yandex.com,tracker,shareurl,3,3,8,0
+CA,GIGACHAT,no banner,Shared link opened,okr.sbdv.ru,unlabelled,shareurl,3,3,3,0
+ES,ALICE,all allowed,Chat,mc.yandex.com,provider's own tracker,conversationurl,3,3,159,0
+ES,ALICE,all allowed,Chat,mc.yandex.com,provider's own tracker,prompt1,3,3,63,0
+ES,ALICE,all allowed,Chat,mc.yandex.com,provider's own tracker,prompt2,3,3,6,0
+ES,ALICE,all allowed,Chat,mc.yandex.com,provider's own tracker,prompt3,3,3,6,0
+ES,ALICE,all allowed,Chat,mc.yandex.ru,provider's own tracker,conversationurl,1,3,2,0
+ES,ALICE,all allowed,Chat,mc.yandex.ru,provider's own tracker,prompt1,1,3,2,0
+ES,ALICE,banner ignored,Chat,mc.yandex.ru,provider's own tracker,conversationurl,1,3,1,0
+ES,ALICE,only essential,Chat,mc.yandex.com,provider's own tracker,conversationurl,3,3,160,0
+ES,ALICE,only essential,Chat,mc.yandex.com,provider's own tracker,prompt1,3,3,61,0
+ES,ALICE,only essential,Chat,mc.yandex.com,provider's own tracker,prompt2,3,3,6,0
+ES,ALICE,only essential,Chat,mc.yandex.com,provider's own tracker,prompt3,3,3,6,0
+ES,GIGACHAT,no banner,Chat,cnt.rambler.ru,tracker,conversationurl,1,3,0,1
+ES,GIGACHAT,no banner,Chat,kraken.rambler.ru,tracker,conversationurl,3,3,0,9
+ES,GIGACHAT,no banner,Chat,mc.yandex.com,tracker,conversationurl,3,3,42,0
+ES,GIGACHAT,no banner,Chat,top-fwz1.mail.ru,tracker,conversationurl,3,3,14,0
+ES,GIGACHAT,no banner,Shared link opened,mc.yandex.com,tracker,prompt1,3,3,6,0
+ES,GIGACHAT,no banner,Shared link opened,mc.yandex.com,tracker,shareurl,3,3,9,0
+ES,GIGACHAT,no banner,Shared link opened,okr.sbdv.ru,unlabelled,shareurl,3,3,3,0
+IN,ALICE,no banner,Chat,mc.yandex.ru,provider's own tracker,conversationurl,3,3,168,0
+IN,ALICE,no banner,Chat,mc.yandex.ru,provider's own tracker,prompt1,3,3,52,0
+IN,ALICE,no banner,Chat,mc.yandex.ru,provider's own tracker,prompt2,3,3,6,0
+IN,ALICE,no banner,Chat,mc.yandex.ru,provider's own tracker,prompt3,3,3,6,0
+IN,GIGACHAT,no banner,Chat,kraken.rambler.ru,tracker,conversationurl,3,3,7,2
+IN,GIGACHAT,no banner,Chat,mc.yandex.ru,tracker,conversationurl,3,3,42,0
+IN,GIGACHAT,no banner,Chat,top-fwz1.mail.ru,tracker,conversationurl,3,3,11,0
+IN,GIGACHAT,no banner,Shared link opened,mc.yandex.ru,tracker,prompt1,3,3,6,0
+IN,GIGACHAT,no banner,Shared link opened,mc.yandex.ru,tracker,shareurl,3,3,8,0
+IN,GIGACHAT,no banner,Shared link opened,okr.sbdv.ru,unlabelled,shareurl,3,3,3,0
+RU,ALICE,no banner,Chat,mc.yandex.ru,provider's own tracker,conversationurl,3,3,177,0
+RU,ALICE,no banner,Chat,mc.yandex.ru,provider's own tracker,prompt1,3,3,74,0
+RU,ALICE,no banner,Chat,mc.yandex.ru,provider's own tracker,prompt2,3,3,9,0
+RU,ALICE,no banner,Chat,mc.yandex.ru,provider's own tracker,prompt3,3,3,6,0
+RU,GIGACHAT,no banner,Chat,kraken.rambler.ru,tracker,conversationurl,3,3,9,0
+RU,GIGACHAT,no banner,Chat,mc.yandex.ru,tracker,conversationurl,3,3,45,0
+RU,GIGACHAT,no banner,Chat,mc.yandex.ru,tracker,prompt1,1,3,0,1
+RU,GIGACHAT,no banner,Chat,mc.yandex.ru,tracker,prompt2,1,3,0,1
+RU,GIGACHAT,no banner,Chat,mc.yandex.ru,tracker,prompt3,1,3,0,1
+RU,GIGACHAT,no banner,Chat,top-fwz1.mail.ru,tracker,conversationurl,3,3,12,0
+RU,GIGACHAT,no banner,Shared link opened,mc.yandex.ru,tracker,prompt1,3,3,6,0
+RU,GIGACHAT,no banner,Shared link opened,mc.yandex.ru,tracker,shareurl,3,3,9,0
+RU,GIGACHAT,no banner,Shared link opened,okr.sbdv.ru,unlabelled,shareurl,3,3,3,0
+SE,ALICE,only essential,Chat,mc.yandex.com,provider's own tracker,conversationurl,4,4,214,0
+SE,ALICE,only essential,Chat,mc.yandex.com,provider's own tracker,prompt1,4,4,81,0
+SE,ALICE,only essential,Chat,mc.yandex.com,provider's own tracker,prompt2,4,4,8,0
+SE,ALICE,only essential,Chat,mc.yandex.com,provider's own tracker,prompt3,4,4,8,0
+SE,GIGACHAT,no banner,Chat,mc.yandex.com,tracker,conversationurl,2,2,30,0
+SE,GIGACHAT,no banner,Chat,top-fwz1.mail.ru,tracker,conversationurl,2,2,7,0
+SE,GIGACHAT,no banner,Shared link opened,mc.yandex.com,tracker,prompt1,2,2,4,0
+SE,GIGACHAT,no banner,Shared link opened,mc.yandex.com,tracker,shareurl,2,2,6,0
+SE,GIGACHAT,no banner,Shared link opened,okr.sbdv.ru,unlabelled,shareurl,1,2,1,0
+US,ALICE,only essential,Chat,mc.yandex.com,provider's own tracker,conversationurl,3,3,162,0
+US,ALICE,only essential,Chat,mc.yandex.com,provider's own tracker,prompt1,3,3,63,0
+US,ALICE,only essential,Chat,mc.yandex.com,provider's own tracker,prompt2,3,3,6,0
+US,ALICE,only essential,Chat,mc.yandex.com,provider's own tracker,prompt3,3,3,6,0
+US,GIGACHAT,no banner,Chat,kraken.rambler.ru,tracker,conversationurl,1,1,0,3
+US,GIGACHAT,no banner,Chat,mc.yandex.com,tracker,conversationurl,1,1,14,0
+US,GIGACHAT,no banner,Chat,top-fwz1.mail.ru,tracker,conversationurl,1,1,3,0

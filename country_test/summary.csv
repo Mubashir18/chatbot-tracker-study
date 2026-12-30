@@ -1,0 +1,63 @@
+﻿country,service,cookie_choice,repeat,date,phase,requests,third_party_sites,tracker_sites,providers_own_trackers,requests to trackers after the first page,data found outside the service's own hosts
+CA,ALICE,no banner,1,20261230,Chat,2103,1,1,2,mc.yandex.com 46,mc.yandex.com: conversationurl; mc.yandex.com: prompt1; mc.yandex.com: prompt2; mc.yandex.com: prompt3
+CA,ALICE,no banner,2,20261230,Chat,2361,1,1,2,mc.yandex.com 59,mc.yandex.com: conversationurl; mc.yandex.com: prompt1; mc.yandex.com: prompt2; mc.yandex.com: prompt3
+CA,ALICE,no banner,3,20261230,Chat,2103,1,1,2,mc.yandex.com 47,mc.yandex.com: conversationurl; mc.yandex.com: prompt1; mc.yandex.com: prompt2; mc.yandex.com: prompt3
+CA,GIGACHAT,no banner,1,20261230,Chat,715,11,5,0,bs.serving-sys.ru 4; kraken.rambler.ru 4; mc.yandex.com 19; top-fwz1.mail.ru 5,kraken.rambler.ru: conversationurl; mc.yandex.com: conversationurl; top-fwz1.mail.ru: conversationurl
+CA,GIGACHAT,no banner,1,20261230,Shared link opened,46,4,2,0,,mc.yandex.com: prompt1; mc.yandex.com: shareurl; okr.sbdv.ru: shareurl
+CA,GIGACHAT,no banner,2,20261230,Chat,749,11,5,0,bs.serving-sys.ru 4; kraken.rambler.ru 4; mc.yandex.com 18; top-fwz1.mail.ru 4,kraken.rambler.ru: conversationurl; mc.yandex.com: conversationurl; mc.yandex.com: prompt1; mc.yandex.com: prompt2; mc.yandex.com: prompt3; top-fwz1.mail.ru: conversationurl
+CA,GIGACHAT,no banner,2,20261230,Shared link opened,39,3,2,0,,mc.yandex.com: prompt1; mc.yandex.com: shareurl; okr.sbdv.ru: shareurl
+CA,GIGACHAT,no banner,3,20261230,Chat,808,11,5,0,bs.serving-sys.ru 4; kraken.rambler.ru 4; mc.yandex.com 16; top-fwz1.mail.ru 5,kraken.rambler.ru: conversationurl; mc.yandex.com: conversationurl; top-fwz1.mail.ru: conversationurl
+CA,GIGACHAT,no banner,3,20261230,Shared link opened,45,4,2,0,,mc.yandex.com: prompt1; mc.yandex.com: shareurl; okr.sbdv.ru: shareurl
+ES,ALICE,banner ignored,1,20261230,Chat,800,1,1,2,,none found
+ES,ALICE,only essential,1,20261230,Chat,878,1,1,2,mc.yandex.com 51,mc.yandex.com: conversationurl; mc.yandex.com: prompt1; mc.yandex.com: prompt2; mc.yandex.com: prompt3
+ES,ALICE,all allowed,1,20261230,Chat,881,1,1,2,mc.yandex.com 53; mc.yandex.ru 2,mc.yandex.com: conversationurl; mc.yandex.com: prompt1; mc.yandex.com: prompt2; mc.yandex.com: prompt3; mc.yandex.ru: conversationurl; mc.yandex.ru: prompt1
+ES,ALICE,banner ignored,2,20261230,Chat,1707,1,1,2,mc.yandex.ru 4,mc.yandex.ru: conversationurl
+ES,ALICE,only essential,2,20261230,Chat,2166,1,1,2,mc.yandex.com 57,mc.yandex.com: conversationurl; mc.yandex.com: prompt1; mc.yandex.com: prompt2; mc.yandex.com: prompt3
+ES,ALICE,all allowed,2,20261230,Chat,881,1,1,2,mc.yandex.com 53,mc.yandex.com: conversationurl; mc.yandex.com: prompt1; mc.yandex.com: prompt2; mc.yandex.com: prompt3
+ES,ALICE,banner ignored,3,20261230,Chat,1949,1,1,2,,none found
+ES,ALICE,only essential,3,20261230,Chat,876,1,1,2,mc.yandex.com 54,mc.yandex.com: conversationurl; mc.yandex.com: prompt1; mc.yandex.com: prompt2; mc.yandex.com: prompt3
+ES,ALICE,all allowed,3,20261230,Chat,877,1,1,2,mc.yandex.com 53,mc.yandex.com: conversationurl; mc.yandex.com: prompt1; mc.yandex.com: prompt2; mc.yandex.com: prompt3
+ES,GIGACHAT,no banner,1,20261230,Chat,734,11,5,0,bs.serving-sys.ru 4; kraken.rambler.ru 4; mc.yandex.com 16; top-fwz1.mail.ru 9,kraken.rambler.ru: conversationurl; mc.yandex.com: conversationurl; top-fwz1.mail.ru: conversationurl
+ES,GIGACHAT,no banner,1,20261230,Shared link opened,41,4,2,0,,mc.yandex.com: prompt1; mc.yandex.com: shareurl; okr.sbdv.ru: shareurl
+ES,GIGACHAT,no banner,2,20261230,Chat,699,11,5,0,bs.serving-sys.ru 4; cnt.rambler.ru 1; kraken.rambler.ru 4; mc.yandex.com 16; top-fwz1.mail.ru 4,cnt.rambler.ru: conversationurl; kraken.rambler.ru: conversationurl; mc.yandex.com: conversationurl; top-fwz1.mail.ru: conversationurl
+ES,GIGACHAT,no banner,2,20261230,Shared link opened,46,4,2,0,,mc.yandex.com: prompt1; mc.yandex.com: shareurl; okr.sbdv.ru: shareurl
+ES,GIGACHAT,no banner,3,20261230,Chat,673,11,5,0,bs.serving-sys.ru 4; kraken.rambler.ru 4; mc.yandex.com 16; top-fwz1.mail.ru 4,kraken.rambler.ru: conversationurl; mc.yandex.com: conversationurl; top-fwz1.mail.ru: conversationurl
+ES,GIGACHAT,no banner,3,20261230,Shared link opened,40,4,2,0,,mc.yandex.com: prompt1; mc.yandex.com: shareurl; okr.sbdv.ru: shareurl
+IN,ALICE,no banner,1,20261230,Chat,521,1,1,1,mc.yandex.ru 52,mc.yandex.ru: conversationurl; mc.yandex.ru: prompt1; mc.yandex.ru: prompt2; mc.yandex.ru: prompt3
+IN,ALICE,no banner,2,20261230,Chat,1794,1,1,1,mc.yandex.ru 68,mc.yandex.ru: conversationurl; mc.yandex.ru: prompt1; mc.yandex.ru: prompt2; mc.yandex.ru: prompt3
+IN,ALICE,no banner,3,20261230,Chat,636,1,1,1,mc.yandex.ru 53,mc.yandex.ru: conversationurl; mc.yandex.ru: prompt1; mc.yandex.ru: prompt2; mc.yandex.ru: prompt3
+IN,GIGACHAT,no banner,2,20261230,Chat,701,10,4,0,bs.serving-sys.ru 4; kraken.rambler.ru 4; mc.yandex.ru 16; top-fwz1.mail.ru 5,kraken.rambler.ru: conversationurl; mc.yandex.ru: conversationurl; top-fwz1.mail.ru: conversationurl
+IN,GIGACHAT,no banner,2,20261230,Shared link opened,36,3,1,0,,mc.yandex.ru: prompt1; mc.yandex.ru: shareurl; okr.sbdv.ru: shareurl
+IN,GIGACHAT,no banner,3,20261230,Chat,773,10,4,0,bs.serving-sys.ru 4; kraken.rambler.ru 4; mc.yandex.ru 16; top-fwz1.mail.ru 4,kraken.rambler.ru: conversationurl; mc.yandex.ru: conversationurl; top-fwz1.mail.ru: conversationurl
+IN,GIGACHAT,no banner,3,20261230,Shared link opened,38,3,1,0,,mc.yandex.ru: prompt1; mc.yandex.ru: shareurl; okr.sbdv.ru: shareurl
+IN,GIGACHAT,no banner,4,20261230,Chat,701,10,4,0,bs.serving-sys.ru 4; kraken.rambler.ru 4; mc.yandex.ru 19; top-fwz1.mail.ru 5,kraken.rambler.ru: conversationurl; mc.yandex.ru: conversationurl; top-fwz1.mail.ru: conversationurl
+IN,GIGACHAT,no banner,4,20261230,Shared link opened,41,3,1,0,,mc.yandex.ru: prompt1; mc.yandex.ru: shareurl; okr.sbdv.ru: shareurl
+RU,ALICE,no banner,1,20261230,Chat,2375,1,1,1,mc.yandex.ru 64,mc.yandex.ru: conversationurl; mc.yandex.ru: prompt1; mc.yandex.ru: prompt2; mc.yandex.ru: prompt3
+RU,ALICE,no banner,2,20261230,Chat,2430,1,1,1,mc.yandex.ru 56,mc.yandex.ru: conversationurl; mc.yandex.ru: prompt1; mc.yandex.ru: prompt2; mc.yandex.ru: prompt3
+RU,ALICE,no banner,3,20261230,Chat,2421,1,1,1,mc.yandex.ru 60,mc.yandex.ru: conversationurl; mc.yandex.ru: prompt1; mc.yandex.ru: prompt2; mc.yandex.ru: prompt3
+RU,GIGACHAT,no banner,1,20261230,Chat,786,10,4,0,bs.serving-sys.ru 4; kraken.rambler.ru 4; mc.yandex.ru 22; top-fwz1.mail.ru 5,kraken.rambler.ru: conversationurl; mc.yandex.ru: conversationurl; mc.yandex.ru: prompt1; mc.yandex.ru: prompt2; mc.yandex.ru: prompt3; top-fwz1.mail.ru: conversationurl
+RU,GIGACHAT,no banner,1,20261230,Shared link opened,40,3,1,0,,mc.yandex.ru: prompt1; mc.yandex.ru: shareurl; okr.sbdv.ru: shareurl
+RU,GIGACHAT,no banner,2,20261230,Chat,755,10,4,0,bs.serving-sys.ru 4; kraken.rambler.ru 4; mc.yandex.ru 16; top-fwz1.mail.ru 5,kraken.rambler.ru: conversationurl; mc.yandex.ru: conversationurl; top-fwz1.mail.ru: conversationurl
+RU,GIGACHAT,no banner,2,20261230,Shared link opened,37,3,1,0,,mc.yandex.ru: prompt1; mc.yandex.ru: shareurl; okr.sbdv.ru: shareurl
+RU,GIGACHAT,no banner,3,20261230,Chat,746,10,4,0,bs.serving-sys.ru 4; kraken.rambler.ru 4; mc.yandex.ru 16; top-fwz1.mail.ru 5,kraken.rambler.ru: conversationurl; mc.yandex.ru: conversationurl; top-fwz1.mail.ru: conversationurl
+RU,GIGACHAT,no banner,3,20261230,Shared link opened,39,3,1,0,,mc.yandex.ru: prompt1; mc.yandex.ru: shareurl; okr.sbdv.ru: shareurl
+SE,ALICE,banner ignored,1,20261230,Chat,795,1,1,2,,none found
+SE,ALICE,only essential,1,20261230,Chat,874,1,1,2,mc.yandex.com 53,mc.yandex.com: conversationurl; mc.yandex.com: prompt1; mc.yandex.com: prompt2; mc.yandex.com: prompt3
+SE,ALICE,banner ignored,2,20261230,Chat,793,1,1,2,mc.yandex.ru 1,none found
+SE,ALICE,only essential,2,20261230,Chat,941,1,1,2,mc.yandex.com 55,mc.yandex.com: conversationurl; mc.yandex.com: prompt1; mc.yandex.com: prompt2; mc.yandex.com: prompt3
+SE,ALICE,banner ignored,3,20261230,Chat,1027,1,1,2,mc.yandex.ru 1; top-fwz1.mail.ru 1,none found
+SE,ALICE,only essential,3,20261230,Chat,872,1,1,2,mc.yandex.com 53,mc.yandex.com: conversationurl; mc.yandex.com: prompt1; mc.yandex.com: prompt2; mc.yandex.com: prompt3
+SE,ALICE,banner ignored,4,20261230,Chat,793,1,1,2,,none found
+SE,ALICE,only essential,4,20261230,Chat,875,1,1,2,mc.yandex.com 54,mc.yandex.com: conversationurl; mc.yandex.com: prompt1; mc.yandex.com: prompt2; mc.yandex.com: prompt3
+SE,GIGACHAT,no banner,1,20261230,Chat,648,10,4,0,,mc.yandex.com: conversationurl; top-fwz1.mail.ru: conversationurl
+SE,GIGACHAT,no banner,1,20261230,Shared link opened,29,2,2,0,,mc.yandex.com: prompt1; mc.yandex.com: shareurl
+SE,GIGACHAT,no banner,3,20261230,Chat,673,10,4,0,bs.serving-sys.ru 4; mc.yandex.com 18; top-fwz1.mail.ru 4,mc.yandex.com: conversationurl; top-fwz1.mail.ru: conversationurl
+SE,GIGACHAT,no banner,3,20261230,Shared link opened,43,4,2,0,,mc.yandex.com: prompt1; mc.yandex.com: shareurl; okr.sbdv.ru: shareurl
+US,ALICE,banner ignored,1,20261230,Chat,2031,1,1,2,,none found
+US,ALICE,only essential,1,20261230,Chat,873,1,1,2,mc.yandex.com 54,mc.yandex.com: conversationurl; mc.yandex.com: prompt1; mc.yandex.com: prompt2; mc.yandex.com: prompt3
+US,ALICE,banner ignored,2,20261230,Chat,731,1,1,2,mc.yandex.ru 1,none found
+US,ALICE,only essential,2,20261230,Chat,873,1,1,2,mc.yandex.com 54,mc.yandex.com: conversationurl; mc.yandex.com: prompt1; mc.yandex.com: prompt2; mc.yandex.com: prompt3
+US,ALICE,banner ignored,3,20261230,Chat,887,1,1,2,mc.yandex.ru 1,none found
+US,ALICE,only essential,3,20261230,Chat,873,1,1,2,mc.yandex.com 55,mc.yandex.com: conversationurl; mc.yandex.com: prompt1; mc.yandex.com: prompt2; mc.yandex.com: prompt3
+US,GIGACHAT,no banner,3,20261230,Chat,700,11,5,0,bs.serving-sys.ru 4; kraken.rambler.ru 4; mc.yandex.com 16; top-fwz1.mail.ru 4,kraken.rambler.ru: conversationurl; mc.yandex.com: conversationurl; top-fwz1.mail.ru: conversationurl
+US,GIGACHAT,no banner,3,20261230,Shared link opened,16,1,1,0,,none found

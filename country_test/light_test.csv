@@ -1,0 +1,53 @@
+﻿service,country,measured,why_not,cookie_banner,banner_buttons,metrica_eu,metrica_region,session_replay_in_this_visit,tracker_hosts,tries,date
+ALICE,AT,yes,,yes,Allow all; Allow essential cookies,1,AT,no,mc.yandex.com; mc.yandex.ru; top-fwz1.mail.ru,1,2026-12-30
+ALICE,AU,yes,,no,,0,AU,no,mc.yandex.com; mc.yandex.ru; top-fwz1.mail.ru,4,2026-12-30
+ALICE,BE,yes,,yes,Allow all; Allow essential cookies,1,BE,no,mc.yandex.com; mc.yandex.ru; top-fwz1.mail.ru,1,2026-12-30
+ALICE,BR,not measured,no connection to this country,,,,,,,3,2026-12-30
+ALICE,CA,yes,,no,,0,CA,no,mc.yandex.com; mc.yandex.ru; top-fwz1.mail.ru,1,2026-12-30
+ALICE,CH,yes,,yes,Allow all; Allow essential cookies,1,CH,no,mc.yandex.com; mc.yandex.ru; top-fwz1.mail.ru,1,2026-12-30
+ALICE,CZ,yes,,yes,Allow all; Allow essential cookies,1,CZ,no,mc.yandex.com; mc.yandex.ru; top-fwz1.mail.ru,2,2026-12-30
+ALICE,DE,yes,,yes,Allow all; Allow essential cookies,1,DE,no,mc.yandex.com; mc.yandex.ru; top-fwz1.mail.ru,1,2026-12-30
+ALICE,DK,yes,,yes,Allow all; Allow essential cookies,1,DK,no,mc.yandex.com; mc.yandex.ru; top-fwz1.mail.ru,1,2026-12-30
+ALICE,ES,yes,,yes,Allow all; Allow essential cookies,1,ES,no,mc.yandex.com; mc.yandex.ru; top-fwz1.mail.ru,1,2026-12-30
+ALICE,FR,yes,,yes,Allow all; Allow essential cookies,1,FR,no,mc.yandex.com; mc.yandex.ru; top-fwz1.mail.ru,1,2026-12-30
+ALICE,GB,yes,,yes,Allow all; Allow essential cookies,1,GB,no,mc.yandex.com; mc.yandex.ru; top-fwz1.mail.ru,1,2026-12-30
+ALICE,ID,not measured,no connection to this country,,,,,,,3,2026-12-30
+ALICE,IE,yes,,yes,Allow all; Allow essential cookies,1,IE,no,mc.yandex.com; mc.yandex.ru; top-fwz1.mail.ru,1,2026-12-30
+ALICE,IN,yes,,no,,0,IN,no,mc.yandex.ru; top-fwz1.mail.ru,1,2026-12-30
+ALICE,IT,not measured,no connection to this country,,,,,,,3,2026-12-30
+ALICE,JP,yes,,no,,0,JP,no,mc.yandex.ru,2,2026-12-30
+ALICE,LT,not measured,page did not load,,,,,,,4,2026-12-30
+ALICE,NL,yes,,yes,Allow all; Allow essential cookies,1,NL,no,mc.yandex.com; mc.yandex.ru; top-fwz1.mail.ru,1,2026-12-30
+ALICE,NO,yes,,yes,Allow all; Allow essential cookies,1,NO,no,mc.yandex.com; mc.yandex.ru; top-fwz1.mail.ru,1,2026-12-30
+ALICE,PL,yes,,yes,Allow all; Allow essential cookies,1,PL,no,mc.yandex.com; mc.yandex.ru; top-fwz1.mail.ru,1,2026-12-30
+ALICE,RO,yes,,yes,Allow all; Allow essential cookies,1,RO,no,mc.yandex.com; mc.yandex.ru; top-fwz1.mail.ru,1,2026-12-30
+ALICE,RS,yes,,no,,0,RS,no,mc.yandex.com; mc.yandex.ru; top-fwz1.mail.ru,1,2026-12-30
+ALICE,SE,yes,,yes,Allow all; Allow essential cookies,1,SE,no,mc.yandex.com; mc.yandex.ru; top-fwz1.mail.ru,1,2026-12-30
+ALICE,SG,yes,,no,,0,SG,no,mc.yandex.ru; top-fwz1.mail.ru,1,2026-12-30
+ALICE,US,yes,,yes,Allow all; Allow essential cookies,2,US,no,mc.yandex.com; mc.yandex.ru; top-fwz1.mail.ru,1,2026-12-30
+GIGACHAT,AT,yes,,no,,1,AT,no,bs.serving-sys.ru; kraken.rambler.ru; mc.yandex.com; mc.yandex.ru; top-fwz1.mail.ru,1,2026-12-30
+GIGACHAT,AU,not measured,page did not load,,,,,,,4,2026-12-30
+GIGACHAT,BE,yes,,no,,1,BE,no,bs.serving-sys.ru; kraken.rambler.ru; mc.yandex.com; mc.yandex.ru; top-fwz1.mail.ru,1,2026-12-30
+GIGACHAT,BR,not measured,no connection to this country,,,,,,,3,2026-12-30
+GIGACHAT,CA,yes,,no,,0,CA,no,bs.serving-sys.ru; cnt.rambler.ru; kraken.rambler.ru; mc.yandex.com; mc.yandex.ru; top-fwz1.mail.ru,1,2026-12-30
+GIGACHAT,CH,yes,,no,,1,CH,no,bs.serving-sys.ru; cnt.rambler.ru; kraken.rambler.ru; mc.yandex.com; mc.yandex.ru; top-fwz1.mail.ru,1,2026-12-30
+GIGACHAT,CZ,yes,,no,,1,CZ,no,bs.serving-sys.ru; cnt.rambler.ru; kraken.rambler.ru; mc.yandex.com; mc.yandex.ru; top-fwz1.mail.ru,2,2026-12-30
+GIGACHAT,DE,yes,,no,,1,DE,no,cnt.rambler.ru; kraken.rambler.ru; mc.yandex.com; mc.yandex.ru; top-fwz1.mail.ru,1,2026-12-30
+GIGACHAT,DK,yes,,no,,1,DK,no,bs.serving-sys.ru; kraken.rambler.ru; mc.yandex.com; mc.yandex.ru; top-fwz1.mail.ru,1,2026-12-30
+GIGACHAT,ES,yes,,no,,1,ES,no,bs.serving-sys.ru; kraken.rambler.ru; mc.yandex.com; mc.yandex.ru; top-fwz1.mail.ru,1,2026-12-30
+GIGACHAT,FR,yes,,no,,1,FR,no,bs.serving-sys.ru; cnt.rambler.ru; kraken.rambler.ru; mc.yandex.com; mc.yandex.ru; top-fwz1.mail.ru,1,2026-12-30
+GIGACHAT,GB,yes,,no,,1,GB,no,cnt.rambler.ru; kraken.rambler.ru; mc.yandex.com; mc.yandex.ru; top-fwz1.mail.ru,1,2026-12-30
+GIGACHAT,ID,not measured,no connection to this country,,,,,,,3,2026-12-30
+GIGACHAT,IE,yes,,no,,1,IE,no,bs.serving-sys.ru; kraken.rambler.ru; mc.yandex.com; mc.yandex.ru; top-fwz1.mail.ru,1,2026-12-30
+GIGACHAT,IN,yes,,no,,0,IN,no,bs.serving-sys.ru; kraken.rambler.ru; mc.yandex.ru; top-fwz1.mail.ru,1,2026-12-30
+GIGACHAT,IT,not measured,no connection to this country,,,,,,,3,2026-12-30
+GIGACHAT,JP,yes,,no,,0,JP,no,bs.serving-sys.ru; cnt.rambler.ru; kraken.rambler.ru; mc.yandex.ru; top-fwz1.mail.ru,2,2026-12-30
+GIGACHAT,LT,yes,,no,,not seen,not seen,no,cnt.rambler.ru; kraken.rambler.ru; mc.yandex.ru; top-fwz1.mail.ru,4,2026-12-30
+GIGACHAT,NL,yes,,no,,1,NL,no,bs.serving-sys.ru; kraken.rambler.ru; mc.yandex.com; mc.yandex.ru; top-fwz1.mail.ru,1,2026-12-30
+GIGACHAT,NO,yes,,no,,1,NO,no,cnt.rambler.ru; kraken.rambler.ru; mc.yandex.com; mc.yandex.ru; top-fwz1.mail.ru,1,2026-12-30
+GIGACHAT,PL,yes,,no,,1,PL,no,bs.serving-sys.ru; cnt.rambler.ru; kraken.rambler.ru; mc.yandex.com; mc.yandex.ru; top-fwz1.mail.ru,1,2026-12-30
+GIGACHAT,RO,yes,,no,,1,RO,no,bs.serving-sys.ru; cnt.rambler.ru; kraken.rambler.ru; mc.yandex.com; mc.yandex.ru; top-fwz1.mail.ru,1,2026-12-30
+GIGACHAT,RS,yes,,no,,0,RS,no,bs.serving-sys.ru; kraken.rambler.ru; mc.yandex.com; mc.yandex.ru; top-fwz1.mail.ru,1,2026-12-30
+GIGACHAT,SE,yes,,no,,1,SE,no,bs.serving-sys.ru; mc.yandex.com; mc.yandex.ru; top-fwz1.mail.ru,1,2026-12-30
+GIGACHAT,SG,yes,,no,,0,SG,no,bs.serving-sys.ru; cnt.rambler.ru; kraken.rambler.ru; mc.yandex.ru; top-fwz1.mail.ru,1,2026-12-30
+GIGACHAT,US,yes,,no,,2,US,no,bs.serving-sys.ru; kraken.rambler.ru; mc.yandex.com; mc.yandex.ru; top-fwz1.mail.ru,1,2026-12-30

@@ -1,0 +1,56 @@
+﻿country,app,host,kind,data_type,company,seen_in_repeats,of_repeats,requests
+RU,ALICE,mc.yandex.ru,provider's own tracker,AppMetrica device ID,Yandex Metrica (web analytics),3,3,240
+RU,ALICE,mc.yandex.ru,provider's own tracker,chat number,Yandex Metrica (web analytics),3,3,182
+RU,ALICE,mc.yandex.ru,provider's own tracker,prompt1,Yandex Metrica (web analytics),3,3,64
+RU,ALICE,mc.yandex.ru,provider's own tracker,prompt2,Yandex Metrica (web analytics),3,3,6
+RU,ALICE,mc.yandex.ru,provider's own tracker,prompt3,Yandex Metrica (web analytics),3,3,6
+RU,ALICE,report.appmetrica.yandex.net,provider's own tracker,AppMetrica device ID,Yandex AppMetrica (app analytics),3,3,211
+RU,ALICE,report.appmetrica.yandex.net,provider's own tracker,advertising ID,Yandex AppMetrica (app analytics),3,3,199
+RU,ALICE,report.appmetrica.yandex.net,provider's own tracker,app set ID,Yandex AppMetrica (app analytics),3,3,199
+RU,ALICE,startup.mobile.yandex.net,provider's own tracker,AppMetrica device ID,Yandex AppMetrica (app analytics),3,3,6
+RU,ALICE,startup.mobile.yandex.net,provider's own tracker,advertising ID,Yandex AppMetrica (app analytics),3,3,3
+RU,ALICE,startup.mobile.yandex.net,provider's own tracker,app set ID,Yandex AppMetrica (app analytics),3,3,3
+RU,GIGACHAT,report.appmetrica.yandex.net,unlabelled,AppMetrica device ID,Yandex AppMetrica (app analytics),4,4,73
+RU,GIGACHAT,report.appmetrica.yandex.net,unlabelled,advertising ID,Yandex AppMetrica (app analytics),4,4,73
+RU,GIGACHAT,report.appmetrica.yandex.net,unlabelled,app set ID,Yandex AppMetrica (app analytics),4,4,73
+RU,GIGACHAT,startup.mobile.yandex.net,unlabelled,AppMetrica device ID,Yandex AppMetrica (app analytics),4,4,4
+RU,GIGACHAT,startup.mobile.yandex.net,unlabelled,advertising ID,Yandex AppMetrica (app analytics),4,4,4
+RU,GIGACHAT,startup.mobile.yandex.net,unlabelled,app set ID,Yandex AppMetrica (app analytics),4,4,4
+SE,ALICE,mc.yandex.com,provider's own tracker,AppMetrica device ID,Yandex Metrica (web analytics),3,3,224
+SE,ALICE,mc.yandex.com,provider's own tracker,chat number,Yandex Metrica (web analytics),3,3,163
+SE,ALICE,mc.yandex.com,provider's own tracker,prompt1,Yandex Metrica (web analytics),3,3,64
+SE,ALICE,mc.yandex.com,provider's own tracker,prompt2,Yandex Metrica (web analytics),3,3,6
+SE,ALICE,mc.yandex.com,provider's own tracker,prompt3,Yandex Metrica (web analytics),3,3,6
+SE,ALICE,mc.yandex.ru,provider's own tracker,AppMetrica device ID,Yandex Metrica (web analytics),3,3,6
+SE,ALICE,report.appmetrica.yandex.net,provider's own tracker,AppMetrica device ID,Yandex AppMetrica (app analytics),3,3,15
+SE,ALICE,report.appmetrica.yandex.net,provider's own tracker,advertising ID,Yandex AppMetrica (app analytics),3,3,181
+SE,ALICE,report.appmetrica.yandex.net,provider's own tracker,app set ID,Yandex AppMetrica (app analytics),3,3,181
+SE,ALICE,startup.mobile.yandex.net,provider's own tracker,AppMetrica device ID,Yandex AppMetrica (app analytics),3,3,3
+SE,ALICE,startup.mobile.yandex.net,provider's own tracker,advertising ID,Yandex AppMetrica (app analytics),3,3,3
+SE,ALICE,startup.mobile.yandex.net,provider's own tracker,app set ID,Yandex AppMetrica (app analytics),3,3,3
+SE,GIGACHAT,app-measurement.com,unlabelled,advertising ID,Google Analytics for Firebase,1,3,7
+SE,GIGACHAT,report.appmetrica.yandex.net,unlabelled,AppMetrica device ID,Yandex AppMetrica (app analytics),3,3,47
+SE,GIGACHAT,report.appmetrica.yandex.net,unlabelled,advertising ID,Yandex AppMetrica (app analytics),3,3,47
+SE,GIGACHAT,report.appmetrica.yandex.net,unlabelled,app set ID,Yandex AppMetrica (app analytics),3,3,47
+SE,GIGACHAT,startup.mobile.yandex.net,unlabelled,AppMetrica device ID,Yandex AppMetrica (app analytics),3,3,3
+SE,GIGACHAT,startup.mobile.yandex.net,unlabelled,advertising ID,Yandex AppMetrica (app analytics),3,3,3
+SE,GIGACHAT,startup.mobile.yandex.net,unlabelled,app set ID,Yandex AppMetrica (app analytics),3,3,3
+US,ALICE,mc.yandex.com,provider's own tracker,AppMetrica device ID,Yandex Metrica (web analytics),3,3,225
+US,ALICE,mc.yandex.com,provider's own tracker,chat number,Yandex Metrica (web analytics),3,3,168
+US,ALICE,mc.yandex.com,provider's own tracker,prompt1,Yandex Metrica (web analytics),3,3,65
+US,ALICE,mc.yandex.com,provider's own tracker,prompt2,Yandex Metrica (web analytics),3,3,6
+US,ALICE,mc.yandex.com,provider's own tracker,prompt3,Yandex Metrica (web analytics),3,3,6
+US,ALICE,mc.yandex.ru,provider's own tracker,AppMetrica device ID,Yandex Metrica (web analytics),3,3,10
+US,ALICE,mc.yandex.ru,provider's own tracker,chat number,Yandex Metrica (web analytics),1,3,4
+US,ALICE,report.appmetrica.yandex.net,provider's own tracker,AppMetrica device ID,Yandex AppMetrica (app analytics),3,3,66
+US,ALICE,report.appmetrica.yandex.net,provider's own tracker,advertising ID,Yandex AppMetrica (app analytics),3,3,159
+US,ALICE,report.appmetrica.yandex.net,provider's own tracker,app set ID,Yandex AppMetrica (app analytics),3,3,159
+US,ALICE,startup.mobile.yandex.net,provider's own tracker,AppMetrica device ID,Yandex AppMetrica (app analytics),3,3,4
+US,ALICE,startup.mobile.yandex.net,provider's own tracker,advertising ID,Yandex AppMetrica (app analytics),3,3,3
+US,ALICE,startup.mobile.yandex.net,provider's own tracker,app set ID,Yandex AppMetrica (app analytics),3,3,3
+US,GIGACHAT,report.appmetrica.yandex.net,unlabelled,AppMetrica device ID,Yandex AppMetrica (app analytics),3,3,31
+US,GIGACHAT,report.appmetrica.yandex.net,unlabelled,advertising ID,Yandex AppMetrica (app analytics),3,3,31
+US,GIGACHAT,report.appmetrica.yandex.net,unlabelled,app set ID,Yandex AppMetrica (app analytics),3,3,31
+US,GIGACHAT,startup.mobile.yandex.net,unlabelled,AppMetrica device ID,Yandex AppMetrica (app analytics),3,3,3
+US,GIGACHAT,startup.mobile.yandex.net,unlabelled,advertising ID,Yandex AppMetrica (app analytics),3,3,3
+US,GIGACHAT,startup.mobile.yandex.net,unlabelled,app set ID,Yandex AppMetrica (app analytics),3,3,3

@@ -1,0 +1,753 @@
+﻿seconds,method,host,kind,company,reply_status,marked_encrypted,data_found
+0.0,POST,firebaseinstallations.googleapis.com,unlabelled,Google Firebase,200,,
+0.08,POST,e.mail.ru,unlabelled,Mail.ru (VK),200,,
+0.18,GET,yastatic.net,first party,,200,,
+0.19,GET,yastatic.net,first party,,200,,
+0.19,POST,uid.yandex.ru,first party,,200,,
+0.58,POST,e.mail.ru,unlabelled,Mail.ru (VK),304,,
+0.71,POST,stats.rustore.ru,unlabelled,RuStore (VK),200,,
+1.32,POST,stats.rustore.ru,unlabelled,RuStore (VK),200,,
+1.56,GET,startup.mobile.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,,AppMetrica device ID; advertising ID; app set ID
+2.06,POST,android.clients.google.com,phone system,,200,,
+2.74,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+2.74,GET,mobileproxy.passport.yandex.net,first party,,200,,AppMetrica device ID
+2.75,GET,mobileproxy.passport.yandex.net,first party,,200,,AppMetrica device ID
+2.75,GET,mobileproxy.passport.yandex.net,first party,,200,,AppMetrica device ID
+2.76,GET,mobileproxy.passport.yandex.net,first party,,200,,AppMetrica device ID
+2.83,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+2.96,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+3.23,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+3.89,GET,startup.mobile.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,,AppMetrica device ID
+4.1,GET,alice.yandex.ru,first party,,200,,AppMetrica device ID
+4.28,POST,quasar.yandex.net,first party,,200,,AppMetrica device ID
+4.36,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+4.45,GET,quasar.yandex.net,first party,,200,,AppMetrica device ID
+4.78,GET,alice.yandex.ru,first party,,200,,AppMetrica device ID
+5.05,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+5.9,GET,yastatic.net,first party,,200,,
+5.91,GET,yastatic.net,first party,,200,,
+5.91,GET,yastatic.net,first party,,200,,
+5.93,GET,yastatic.net,first party,,200,,
+5.95,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+6.15,GET,alice.yandex.ru,first party,,101,,AppMetrica device ID
+6.55,GET,yastatic.net,first party,,200,,
+6.55,GET,yastatic.net,first party,,200,,
+6.55,GET,yastatic.net,first party,,200,,
+7.18,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+7.19,GET,yastatic.net,first party,,200,,
+8.79,GET,content-autofill.googleapis.com,unlabelled,,200,,
+8.98,GET,alice.yandex.ru,first party,,200,,AppMetrica device ID
+9.41,POST,yandex.ru,first party,,200,,
+9.61,GET,yandex.ru,first party,,200,,
+9.75,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+10.14,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+10.54,POST,yandex.ru,first party,,200,,
+10.76,GET,yastatic.net,first party,,200,,
+10.77,GET,yastatic.net,first party,,200,,
+10.78,GET,yastatic.net,first party,,200,,
+10.88,POST,yandex.ru,first party,,200,,
+10.99,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+11.07,POST,yandex.ru,first party,,200,,
+11.58,GET,yastatic.net,first party,,200,,
+11.59,GET,yastatic.net,first party,,200,,
+11.6,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+11.61,GET,yastatic.net,first party,,200,,
+11.69,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+11.69,GET,yastatic.net,first party,,200,,
+11.7,GET,yastatic.net,first party,,200,,
+11.7,GET,yastatic.net,first party,,200,,
+11.71,GET,yastatic.net,first party,,200,,
+11.74,GET,yastatic.net,first party,,200,,
+11.74,GET,yastatic.net,first party,,200,,
+11.74,GET,yastatic.net,first party,,200,,
+11.75,GET,yastatic.net,first party,,200,,
+11.75,GET,yastatic.net,first party,,200,,
+11.75,GET,yastatic.net,first party,,200,,
+11.8,GET,yastatic.net,first party,,200,,
+11.86,GET,yastatic.net,first party,,200,,
+11.94,GET,yastatic.net,first party,,200,,
+12.01,GET,yastatic.net,first party,,200,,
+12.03,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+12.03,GET,yastatic.net,first party,,200,,
+12.09,GET,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,
+12.1,GET,yastatic.net,first party,,200,,
+12.13,GET,yastatic.net,first party,,200,,
+12.16,GET,yastatic.net,first party,,200,,
+12.16,GET,yastatic.net,first party,,200,,
+12.16,GET,yastatic.net,first party,,200,,
+12.18,GET,yastatic.net,first party,,200,,
+12.18,GET,yastatic.net,first party,,200,,
+12.18,GET,yastatic.net,first party,,200,,
+12.18,GET,yastatic.net,first party,,200,,
+12.18,GET,yastatic.net,first party,,200,,
+12.18,GET,yastatic.net,first party,,200,,
+12.18,GET,yastatic.net,first party,,200,,
+12.18,GET,yastatic.net,first party,,200,,
+12.18,GET,yastatic.net,first party,,200,,
+12.18,GET,yastatic.net,first party,,200,,
+12.18,GET,yastatic.net,first party,,200,,
+12.18,GET,yastatic.net,first party,,200,,
+12.18,GET,yastatic.net,first party,,200,,
+12.18,GET,yastatic.net,first party,,200,,
+12.18,GET,yastatic.net,first party,,200,,
+12.25,GET,yastatic.net,first party,,200,,
+12.25,GET,yastatic.net,first party,,200,,
+12.25,GET,yastatic.net,first party,,200,,
+12.25,GET,yastatic.net,first party,,200,,
+12.25,GET,yastatic.net,first party,,200,,
+12.25,GET,yastatic.net,first party,,200,,
+12.25,GET,yastatic.net,first party,,200,,
+12.25,GET,yastatic.net,first party,,200,,
+12.25,GET,yastatic.net,first party,,200,,
+12.25,GET,yastatic.net,first party,,200,,
+12.25,GET,yastatic.net,first party,,200,,
+12.25,GET,alice.yandex.ru,first party,,200,,AppMetrica device ID
+12.52,POST,yandex.ru,first party,,200,,AppMetrica device ID
+12.71,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+12.82,POST,yandex.ru,first party,,200,,AppMetrica device ID
+12.85,POST,yandex.ru,first party,,200,,AppMetrica device ID
+12.85,POST,yandex.ru,first party,,200,,AppMetrica device ID
+12.96,GET,yastatic.net,first party,,200,,
+13.21,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+13.65,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,,AppMetrica device ID
+13.66,POST,yandex.ru,first party,,200,,AppMetrica device ID
+13.76,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,,AppMetrica device ID
+14.09,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+14.65,GET,yastatic.net,first party,,200,,
+14.65,GET,yastatic.net,first party,,200,,
+14.65,GET,yastatic.net,first party,,200,,
+14.66,GET,yastatic.net,first party,,200,,
+14.67,GET,yastatic.net,first party,,200,,
+14.69,GET,yastatic.net,first party,,200,,
+14.73,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+14.74,POST,yandex.ru,first party,,200,,AppMetrica device ID
+15.08,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+15.15,POST,yandex.ru,first party,,200,,AppMetrica device ID
+15.18,GET,yastatic.net,first party,,200,,
+15.2,GET,yastatic.net,first party,,200,,
+15.24,GET,yastatic.net,first party,,200,,
+15.25,POST,yandex.ru,first party,,200,,AppMetrica device ID
+15.27,POST,yandex.ru,first party,,200,,AppMetrica device ID
+15.29,POST,yandex.ru,first party,,200,,AppMetrica device ID
+15.44,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+15.44,POST,api.browser.yandex.ru,first party,,200,,
+15.48,GET,14735.beacon.alice.yandex.ru,first party,,200,,
+15.49,POST,yandex.ru,first party,,200,,AppMetrica device ID
+15.54,GET,yandex.ru,first party,,200,,
+15.54,GET,yandex.ru,first party,,200,,
+15.54,GET,yandex.ru,first party,,200,,
+15.58,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+15.63,GET,yandex.ru,first party,,200,,
+15.64,GET,yandex.ru,first party,,200,,
+15.66,GET,yastatic.net,first party,,200,,
+15.72,GET,yastatic.net,first party,,200,,
+15.72,GET,yastatic.net,first party,,200,,
+15.74,GET,yastatic.net,first party,,200,,
+15.8,GET,yastatic.net,first party,,200,,
+15.82,GET,yastatic.net,first party,,200,,
+15.92,GET,yastatic.net,first party,,200,,
+15.95,GET,yastatic.net,first party,,200,,
+15.96,GET,yastatic.net,first party,,200,,
+15.97,GET,yastatic.net,first party,,200,,
+16.0,GET,yastatic.net,first party,,200,,
+16.0,GET,yastatic.net,first party,,200,,
+16.0,GET,yastatic.net,first party,,200,,
+16.03,GET,yastatic.net,first party,,200,,
+16.03,GET,yastatic.net,first party,,200,,
+16.07,GET,yastatic.net,first party,,200,,
+16.15,GET,yastatic.net,first party,,200,,
+16.25,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+16.33,GET,yastatic.net,first party,,200,,
+16.34,GET,yastatic.net,first party,,200,,
+16.34,GET,yastatic.net,first party,,200,,
+16.36,GET,yastatic.net,first party,,200,,
+16.36,GET,yastatic.net,first party,,200,,
+16.49,GET,yastatic.net,first party,,200,,
+16.52,GET,yastatic.net,first party,,200,,
+16.61,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+16.67,GET,yastatic.net,first party,,200,,
+16.68,GET,yastatic.net,first party,,200,,
+16.68,GET,yastatic.net,first party,,200,,
+16.68,GET,yastatic.net,first party,,200,,
+16.69,GET,yastatic.net,first party,,200,,
+16.83,GET,yastatic.net,first party,,200,,
+16.94,GET,yastatic.net,first party,,200,,
+16.95,GET,yastatic.net,first party,,200,,
+16.95,GET,yastatic.net,first party,,200,,
+16.96,GET,yastatic.net,first party,,200,,
+17.05,GET,yastatic.net,first party,,200,,
+17.06,GET,yastatic.net,first party,,200,,
+17.06,GET,yastatic.net,first party,,200,,
+17.06,GET,yastatic.net,first party,,200,,
+17.06,GET,yastatic.net,first party,,200,,
+17.06,GET,yastatic.net,first party,,200,,
+17.06,GET,yastatic.net,first party,,200,,
+17.06,GET,yastatic.net,first party,,200,,
+17.06,GET,yastatic.net,first party,,200,,
+17.22,GET,yastatic.net,first party,,200,,
+17.27,GET,yastatic.net,first party,,200,,
+17.4,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+17.51,GET,yastatic.net,first party,,200,,
+17.65,GET,yastatic.net,first party,,200,,
+17.75,GET,yastatic.net,first party,,200,,
+17.76,GET,yastatic.net,first party,,200,,
+17.76,GET,yastatic.net,first party,,200,,
+17.76,GET,yastatic.net,first party,,200,,
+17.76,GET,yastatic.net,first party,,200,,
+17.76,GET,yastatic.net,first party,,200,,
+17.78,GET,yastatic.net,first party,,200,,
+17.78,GET,yastatic.net,first party,,200,,
+17.78,GET,yastatic.net,first party,,200,,
+17.78,GET,yastatic.net,first party,,200,,
+17.78,GET,yastatic.net,first party,,200,,
+17.78,GET,yastatic.net,first party,,200,,
+17.78,GET,yastatic.net,first party,,200,,
+17.78,GET,yastatic.net,first party,,200,,
+17.78,GET,yastatic.net,first party,,200,,
+17.79,GET,yastatic.net,first party,,200,,
+17.79,GET,yastatic.net,first party,,200,,
+17.79,GET,yastatic.net,first party,,200,,
+17.79,GET,yastatic.net,first party,,200,,
+17.79,GET,yastatic.net,first party,,200,,
+17.92,GET,yastatic.net,first party,,200,,
+17.92,GET,yastatic.net,first party,,200,,
+17.92,GET,yastatic.net,first party,,200,,
+18.11,GET,yastatic.net,first party,,200,,
+18.25,GET,yastatic.net,first party,,200,,
+18.25,GET,yastatic.net,first party,,200,,
+18.25,GET,yastatic.net,first party,,200,,
+18.25,GET,yastatic.net,first party,,200,,
+18.31,GET,yastatic.net,first party,,200,,
+18.31,GET,yastatic.net,first party,,200,,
+18.31,GET,yastatic.net,first party,,200,,
+18.31,GET,yastatic.net,first party,,200,,
+18.31,GET,yastatic.net,first party,,200,,
+18.31,GET,yastatic.net,first party,,200,,
+18.34,GET,yastatic.net,first party,,200,,
+18.45,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+18.54,GET,yastatic.net,first party,,200,,
+18.54,GET,yastatic.net,first party,,200,,
+18.54,GET,yastatic.net,first party,,200,,
+18.55,GET,yastatic.net,first party,,200,,
+18.55,GET,yastatic.net,first party,,200,,
+18.55,GET,yastatic.net,first party,,200,,
+18.55,GET,yastatic.net,first party,,200,,
+18.55,GET,yastatic.net,first party,,200,,
+18.55,GET,yastatic.net,first party,,200,,
+18.55,GET,yastatic.net,first party,,200,,
+18.55,GET,yastatic.net,first party,,200,,
+18.55,GET,yastatic.net,first party,,200,,
+18.55,GET,yastatic.net,first party,,200,,
+18.55,GET,yastatic.net,first party,,200,,
+18.55,GET,yastatic.net,first party,,200,,
+18.55,GET,yastatic.net,first party,,200,,
+18.55,GET,yastatic.net,first party,,200,,
+18.56,GET,yastatic.net,first party,,200,,
+18.56,GET,yastatic.net,first party,,200,,
+18.56,GET,yastatic.net,first party,,200,,
+18.56,GET,yastatic.net,first party,,200,,
+18.64,GET,yastatic.net,first party,,200,,
+18.65,GET,yastatic.net,first party,,200,,
+18.65,GET,yastatic.net,first party,,200,,
+18.65,GET,yastatic.net,first party,,200,,
+18.65,GET,yastatic.net,first party,,200,,
+18.65,GET,yastatic.net,first party,,200,,
+18.65,GET,yastatic.net,first party,,200,,
+18.65,GET,yastatic.net,first party,,200,,
+18.65,GET,yastatic.net,first party,,200,,
+18.65,GET,yastatic.net,first party,,200,,
+19.13,GET,yastatic.net,first party,,200,,
+19.13,GET,yastatic.net,first party,,200,,
+19.13,GET,yastatic.net,first party,,200,,
+19.13,GET,yastatic.net,first party,,200,,
+19.13,GET,yastatic.net,first party,,200,,
+19.13,GET,yastatic.net,first party,,200,,
+19.13,GET,yastatic.net,first party,,200,,
+19.13,GET,yastatic.net,first party,,200,,
+19.13,GET,yastatic.net,first party,,200,,
+19.13,GET,yastatic.net,first party,,200,,
+19.13,GET,yastatic.net,first party,,200,,
+19.13,GET,yastatic.net,first party,,200,,
+19.13,GET,yastatic.net,first party,,200,,
+19.14,GET,yastatic.net,first party,,200,,
+19.14,GET,yastatic.net,first party,,200,,
+19.14,GET,yastatic.net,first party,,200,,
+19.14,GET,yastatic.net,first party,,200,,
+19.14,GET,yastatic.net,first party,,200,,
+19.14,GET,yastatic.net,first party,,200,,
+19.14,GET,yastatic.net,first party,,200,,
+19.34,GET,yastatic.net,first party,,200,,
+19.34,GET,yastatic.net,first party,,200,,
+19.34,GET,yastatic.net,first party,,200,,
+19.34,GET,yastatic.net,first party,,200,,
+19.35,GET,yastatic.net,first party,,200,,
+19.35,GET,yastatic.net,first party,,200,,
+19.35,GET,yastatic.net,first party,,200,,
+19.35,GET,yastatic.net,first party,,200,,
+19.35,GET,yastatic.net,first party,,200,,
+19.35,GET,yastatic.net,first party,,200,,
+19.35,GET,yastatic.net,first party,,200,,
+19.35,GET,yastatic.net,first party,,200,,
+19.96,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+19.97,GET,yastatic.net,first party,,200,,
+19.97,GET,yastatic.net,first party,,200,,
+19.97,GET,yastatic.net,first party,,200,,
+19.97,GET,yastatic.net,first party,,200,,
+19.97,GET,yastatic.net,first party,,200,,
+19.97,GET,yastatic.net,first party,,200,,
+19.97,GET,yastatic.net,first party,,200,,
+19.97,GET,yastatic.net,first party,,200,,
+19.97,GET,yastatic.net,first party,,200,,
+19.98,GET,yastatic.net,first party,,200,,
+19.98,GET,yastatic.net,first party,,200,,
+19.98,GET,yastatic.net,first party,,200,,
+20.31,POST,yandex.ru,first party,,200,,AppMetrica device ID
+20.61,GET,yastatic.net,first party,,200,,
+20.95,GET,yastatic.net,first party,,200,,
+21.08,GET,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),302,,AppMetrica device ID
+21.1,GET,yastatic.net,first party,,200,,
+21.12,GET,yastatic.net,first party,,200,,
+21.12,GET,yastatic.net,first party,,200,,
+21.14,GET,yastatic.net,first party,,200,,
+21.19,GET,uniproxy.alice.yandex.ru,first party,,101,,AppMetrica device ID; chat number
+21.21,GET,yastatic.net,first party,,200,,
+21.22,GET,yastatic.net,first party,,200,,
+21.22,GET,yastatic.net,first party,,200,,
+21.22,GET,yastatic.net,first party,,200,,
+21.47,GET,yastatic.net,first party,,200,,
+21.57,GET,yastatic.net,first party,,200,,
+21.57,GET,yastatic.net,first party,,200,,
+21.58,GET,yastatic.net,first party,,200,,
+21.65,GET,yastatic.net,first party,,200,,
+21.66,GET,yastatic.net,first party,,200,,
+21.66,GET,yastatic.net,first party,,200,,
+21.67,GET,yastatic.net,first party,,200,,
+21.67,GET,yastatic.net,first party,,200,,
+21.68,GET,yastatic.net,first party,,200,,
+21.68,GET,yastatic.net,first party,,200,,
+21.68,GET,yastatic.net,first party,,200,,
+21.68,GET,yastatic.net,first party,,200,,
+21.85,GET,yastatic.net,first party,,200,,
+21.85,GET,yastatic.net,first party,,200,,
+21.86,GET,yastatic.net,first party,,200,,
+21.86,GET,yastatic.net,first party,,200,,
+21.86,GET,yastatic.net,first party,,200,,
+21.86,GET,yastatic.net,first party,,200,,
+21.86,GET,yastatic.net,first party,,200,,
+21.86,GET,yastatic.net,first party,,200,,
+21.86,GET,yastatic.net,first party,,200,,
+21.87,POST,yandex.ru,first party,,200,,AppMetrica device ID
+22.05,GET,yastatic.net,first party,,200,,
+22.08,GET,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,
+22.08,GET,yastatic.net,first party,,200,,
+22.08,GET,yastatic.net,first party,,200,,
+22.08,GET,yastatic.net,first party,,200,,
+22.08,GET,yastatic.net,first party,,200,,
+22.08,GET,yastatic.net,first party,,200,,
+22.08,GET,yastatic.net,first party,,200,,
+22.09,POST,yandex.ru,first party,,200,,
+22.1,OPTIONS,rpc.alice.yandex.ru,first party,,200,,
+22.19,OPTIONS,rpc.alice.yandex.ru,first party,,200,,
+22.23,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+22.32,GET,yastatic.net,first party,,200,,
+22.35,GET,yastatic.net,first party,,200,,
+22.35,GET,yastatic.net,first party,,200,,
+22.35,GET,yastatic.net,first party,,200,,
+22.41,GET,avatars.mds.yandex.net,first party,,200,,
+22.5,POST,rpc.alice.yandex.ru,first party,,200,,AppMetrica device ID
+22.51,POST,rpc.alice.yandex.ru,first party,,200,,AppMetrica device ID
+22.51,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+22.56,GET,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID
+22.69,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+22.77,POST,yandex.ru,first party,,200,,AppMetrica device ID
+22.78,GET,yastatic.net,first party,,200,,
+22.8,GET,yastatic.net,first party,,200,,
+22.89,GET,yastatic.net,first party,,200,,
+22.89,GET,yastatic.net,first party,,200,,
+22.97,GET,yastatic.net,first party,,200,,
+23.02,GET,yastatic.net,first party,,200,,
+23.02,GET,yastatic.net,first party,,200,,
+23.02,GET,yastatic.net,first party,,200,,
+23.03,GET,yastatic.net,first party,,200,,
+23.06,GET,yastatic.net,first party,,200,,
+23.06,GET,yastatic.net,first party,,200,,
+23.16,GET,yastatic.net,first party,,200,,
+23.23,GET,yastatic.net,first party,,200,,
+23.24,GET,yastatic.net,first party,,200,,
+23.24,GET,yastatic.net,first party,,200,,
+23.24,GET,yastatic.net,first party,,200,,
+23.24,GET,yastatic.net,first party,,200,,
+23.25,GET,yastatic.net,first party,,200,,
+23.25,GET,yastatic.net,first party,,200,,
+23.25,GET,yastatic.net,first party,,200,,
+23.26,GET,yastatic.net,first party,,200,,
+23.26,GET,yastatic.net,first party,,200,,
+23.28,GET,yastatic.net,first party,,200,,
+23.57,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+23.9,GET,yastatic.net,first party,,200,,
+23.9,GET,yastatic.net,first party,,200,,
+24.0,GET,yastatic.net,first party,,200,,
+24.02,POST,yandex.ru,first party,,200,,AppMetrica device ID
+24.65,POST,yandex.ru,first party,,200,,AppMetrica device ID
+24.98,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID
+24.99,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID
+25.05,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID
+25.05,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID
+25.08,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number
+25.09,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID
+25.13,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID
+25.13,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID
+25.29,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID
+25.29,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID
+25.32,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number
+25.34,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID
+25.34,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID
+25.46,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+25.47,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID
+25.5,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID
+25.88,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID
+25.92,GET,yandex.ru,first party,,200,,
+25.94,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+26.06,POST,yandex.ru,first party,,200,,AppMetrica device ID
+26.38,GET,yandex.ru,first party,,200,,
+26.42,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+26.75,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+27.03,GET,yastatic.net,first party,,200,,
+27.05,GET,yastatic.net,first party,,200,,
+27.09,GET,yastatic.net,first party,,200,,
+27.1,GET,yastatic.net,first party,,200,,
+27.11,GET,yastatic.net,first party,,200,,
+27.12,GET,yastatic.net,first party,,200,,
+27.14,GET,yastatic.net,first party,,200,,
+27.16,GET,yastatic.net,first party,,200,,
+27.16,GET,yastatic.net,first party,,200,,
+27.17,GET,yastatic.net,first party,,200,,
+27.39,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+27.42,GET,alice.yandex.ru,first party,,101,,AppMetrica device ID; chat number; prompt 1; prompt 2; prompt 3
+27.49,POST,clck.yandex.net,first party,,200,,AppMetrica device ID
+27.5,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID
+27.6,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number
+27.6,GET,yastatic.net,first party,,200,,
+27.61,GET,connectivitycheck.gstatic.com,phone system,,204,,
+27.66,POST,yandex.ru,first party,,200,,AppMetrica device ID
+27.72,GET,surveys.yandex.ru,first party,,200,,
+27.73,GET,iot.quasar.yandex.ru,first party,,401,,
+27.8,POST,yandex.ru,first party,,200,,AppMetrica device ID
+27.82,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+27.85,GET,www.google.com,phone system,,204,,
+28.22,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID
+28.42,GET,yastatic.net,first party,,200,,
+28.52,GET,yastatic.net,first party,,200,,
+28.52,GET,yastatic.net,first party,,200,,
+28.53,GET,yastatic.net,first party,,200,,
+28.58,GET,yastatic.net,first party,,200,,
+28.62,POST,yandex.ru,first party,,200,,
+28.75,GET,iot.quasar.yandex.ru,first party,,401,,
+28.87,POST,yandex.ru,first party,,200,,AppMetrica device ID
+28.88,OPTIONS,surveys.yandex.ru,first party,,200,,AppMetrica device ID
+28.96,POST,surveys.yandex.ru,first party,,200,,AppMetrica device ID
+29.3,GET,yastatic.net,first party,,200,,
+29.35,GET,yastatic.net,first party,,200,,
+29.36,GET,yastatic.net,first party,,200,,
+29.4,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+29.43,POST,yandex.ru,first party,,200,,AppMetrica device ID
+29.56,POST,yandex.ru,first party,,200,,
+30.65,GET,alice.yandex.ru,first party,,200,,AppMetrica device ID
+31.73,GET,yastatic.net,first party,,200,,
+31.74,POST,yandex.ru,first party,,200,,AppMetrica device ID
+32.48,GET,yastatic.net,first party,,200,,
+32.49,GET,yastatic.net,first party,,200,,
+32.5,GET,yastatic.net,first party,,200,,
+32.5,GET,yastatic.net,first party,,200,,
+33.55,GET,yastatic.net,first party,,200,,
+33.87,GET,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID
+34.38,HEAD,yandex.ru,first party,,200,,
+34.43,GET,yastatic.net,first party,,200,,
+34.74,GET,yastatic.net,first party,,200,,
+34.93,GET,yabs.yandex.ru,first party,,200,,
+35.12,GET,yastatic.net,first party,,200,,
+35.45,GET,yastatic.net,first party,,200,,
+35.61,GET,yastatic.net,first party,,200,,
+35.85,GET,yandex.ru,first party,,200,,
+36.02,GET,yastatic.net,first party,,200,,
+36.44,GET,yastatic.net,first party,,200,,
+36.91,GET,yastatic.net,first party,,200,,
+37.35,GET,yastatic.net,first party,,200,,
+37.73,GET,yastatic.net,first party,,200,,
+38.2,GET,yastatic.net,first party,,200,,
+38.73,GET,yastatic.net,first party,,200,,
+39.22,GET,yastatic.net,first party,,200,,
+39.57,GET,yastatic.net,first party,,200,,
+40.0,GET,yastatic.net,first party,,200,,
+41.07,GET,yastatic.net,first party,,200,,
+41.42,GET,yastatic.net,first party,,200,,
+41.45,GET,yastatic.net,first party,,200,,
+41.95,GET,yastatic.net,first party,,200,,
+42.35,GET,yastatic.net,first party,,200,,
+42.83,GET,yastatic.net,first party,,200,,
+43.43,GET,yastatic.net,first party,,200,,
+43.59,GET,yastatic.net,first party,,200,,
+43.85,GET,yastatic.net,first party,,200,,
+44.28,GET,yastatic.net,first party,,200,,
+44.33,GET,yastatic.net,first party,,200,,
+44.39,GET,yastatic.net,first party,,200,,
+45.55,GET,yastatic.net,first party,,200,,
+45.66,GET,yastatic.net,first party,,200,,
+47.52,POST,clck.yandex.net,first party,,200,,AppMetrica device ID
+47.99,GET,yastatic.net,first party,,200,,
+48.18,GET,yastatic.net,first party,,200,,
+48.82,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,,AppMetrica device ID
+49.17,GET,yastatic.net,first party,,200,,
+49.82,GET,yastatic.net,first party,,200,,
+50.63,GET,yastatic.net,first party,,200,,
+50.95,GET,yastatic.net,first party,,200,,
+51.5,GET,yastatic.net,first party,,200,,
+51.85,GET,yastatic.net,first party,,200,,
+52.29,GET,yastatic.net,first party,,200,,
+54.02,POST,yandex.ru,first party,,200,,AppMetrica device ID
+54.23,POST,yandex.ru,first party,,200,,AppMetrica device ID
+57.35,POST,yandex.ru,first party,,200,,AppMetrica device ID
+100.51,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+105.75,POST,yandex.ru,first party,,200,,AppMetrica device ID
+105.75,POST,yandex.ru,first party,,200,,AppMetrica device ID
+105.96,GET,iot.quasar.yandex.ru,first party,,401,,
+106.08,POST,yandex.ru,first party,,200,,AppMetrica device ID
+106.17,GET,suggest.yandex.ru,first party,,200,,prompt 1
+106.17,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+106.24,GET,yandex.ru,first party,,200,,
+106.36,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+106.4,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+107.22,GET,yandex.ru,first party,,200,,
+107.25,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number
+107.33,POST,yandex.ru,first party,,200,,AppMetrica device ID
+107.37,GET,yandex.ru,first party,,200,,
+107.58,GET,21040.beacon.alice.yandex.ru,first party,,200,,
+107.67,GET,yastatic.net,first party,,200,,
+107.7,GET,yastatic.net,first party,,200,,
+107.71,GET,yastatic.net,first party,,200,,
+107.71,POST,yandex.ru,first party,,200,,AppMetrica device ID
+107.73,GET,yastatic.net,first party,,200,,
+107.73,GET,yastatic.net,first party,,200,,
+107.73,GET,yastatic.net,first party,,200,,
+107.77,GET,yastatic.net,first party,,200,,
+107.77,GET,yastatic.net,first party,,200,,
+107.77,GET,yastatic.net,first party,,200,,
+107.82,GET,yandex.ru,first party,,200,,
+107.89,POST,yandex.ru,first party,,200,,AppMetrica device ID
+108.03,POST,yandex.ru,first party,,200,,AppMetrica device ID
+108.13,GET,yandex.ru,first party,,200,,
+108.38,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number
+108.46,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+108.64,GET,yandex.ru,first party,,200,,
+108.88,POST,yandex.ru,first party,,200,,AppMetrica device ID
+109.11,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+109.13,POST,yandex.ru,first party,,200,,AppMetrica device ID
+109.78,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+109.79,POST,yandex.ru,first party,,200,,AppMetrica device ID
+109.9,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number
+109.93,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number
+109.94,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number; prompt 1
+109.94,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number; prompt 1
+109.94,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number; prompt 1
+109.95,POST,yandex.ru,first party,,200,,
+110.35,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+110.42,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number; prompt 1
+110.48,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+111.15,POST,yandex.ru,first party,,200,,AppMetrica device ID
+111.35,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number
+111.69,GET,yastatic.net,first party,,200,,
+111.73,GET,yastatic.net,first party,,200,,
+111.79,GET,yastatic.net,first party,,200,,
+111.8,GET,yastatic.net,first party,,200,,
+111.85,GET,yastatic.net,first party,,200,,
+111.92,POST,yandex.ru,first party,,200,,AppMetrica device ID
+111.92,GET,yastatic.net,first party,,200,,
+111.93,GET,yastatic.net,first party,,200,,
+111.93,GET,yastatic.net,first party,,200,,
+111.94,GET,yastatic.net,first party,,200,,
+112.02,GET,yastatic.net,first party,,200,,
+112.03,GET,yastatic.net,first party,,200,,
+112.03,GET,yastatic.net,first party,,200,,
+112.03,GET,yastatic.net,first party,,200,,
+112.18,GET,yastatic.net,first party,,200,,
+112.19,GET,yastatic.net,first party,,200,,
+112.19,GET,yastatic.net,first party,,200,,
+112.27,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+112.36,GET,yastatic.net,first party,,200,,
+112.37,GET,yastatic.net,first party,,200,,
+112.38,POST,yandex.ru,first party,,200,,AppMetrica device ID
+112.42,GET,yastatic.net,first party,,200,,
+112.49,GET,yastatic.net,first party,,200,,
+112.6,GET,yastatic.net,first party,,200,,
+112.6,GET,yastatic.net,first party,,200,,
+112.6,GET,yastatic.net,first party,,200,,
+112.62,GET,yastatic.net,first party,,200,,
+112.62,GET,yastatic.net,first party,,200,,
+112.72,GET,yastatic.net,first party,,200,,
+112.72,GET,yastatic.net,first party,,200,,
+112.72,GET,yastatic.net,first party,,200,,
+112.72,GET,yastatic.net,first party,,200,,
+112.72,GET,yastatic.net,first party,,200,,
+112.72,GET,yastatic.net,first party,,200,,
+112.72,GET,yastatic.net,first party,,200,,
+112.72,GET,yastatic.net,first party,,200,,
+112.78,GET,yandex.ru,first party,,200,,
+112.79,GET,yastatic.net,first party,,200,,
+112.79,GET,yastatic.net,first party,,200,,
+112.79,GET,yastatic.net,first party,,200,,
+112.79,GET,yastatic.net,first party,,200,,
+112.79,GET,yastatic.net,first party,,200,,
+112.96,GET,yastatic.net,first party,,200,,
+113.02,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+114.86,POST,yandex.ru,first party,,200,,AppMetrica device ID
+114.94,POST,yandex.ru,first party,,200,,AppMetrica device ID
+114.94,POST,yandex.ru,first party,,200,,chat number
+115.83,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number
+115.84,POST,yandex.ru,first party,,200,,AppMetrica device ID
+116.72,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+118.65,GET,yandex.ru,first party,,200,,
+118.65,GET,yandex.ru,first party,,200,,
+118.66,GET,yandex.ru,first party,,200,,
+119.26,POST,yandex.ru,first party,,200,,AppMetrica device ID
+119.61,POST,yandex.ru,first party,,200,,AppMetrica device ID; chat number
+119.62,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number
+119.62,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number; prompt 1
+119.63,POST,yandex.ru,first party,,200,,chat number
+119.65,OPTIONS,rpc.alice.yandex.ru,first party,,200,,
+119.69,POST,rpc.alice.yandex.ru,first party,,200,,AppMetrica device ID; chat number
+119.7,POST,yandex.ru,first party,,200,,AppMetrica device ID
+121.3,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number
+121.42,POST,yandex.ru,first party,,200,,AppMetrica device ID
+121.73,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+121.76,GET,yandex.ru,first party,,200,,
+121.94,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+122.97,GET,yandex.ru,first party,,200,,
+122.97,GET,yandex.ru,first party,,200,,
+122.99,GET,yastatic.net,first party,,200,,
+123.16,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number
+123.17,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number; prompt 1
+123.24,POST,yandex.ru,first party,,200,,AppMetrica device ID
+123.28,POST,yandex.ru,first party,,200,,
+123.35,POST,yandex.ru,first party,,200,,AppMetrica device ID
+123.43,POST,yandex.ru,first party,,200,,
+123.45,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number; prompt 1
+123.5,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number; prompt 1
+123.51,POST,yandex.ru,first party,,200,,
+124.19,GET,favicon.yandex.net,first party,Yandex (icons of web pages),200,,
+126.05,POST,clck.yandex.net,first party,,200,,AppMetrica device ID
+135.99,GET,yandex.ru,first party,,200,,
+136.07,POST,yandex.ru,first party,,200,,AppMetrica device ID
+136.1,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number; prompt 1
+136.2,GET,yandex.ru,first party,,200,,
+136.23,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+136.33,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+136.54,GET,yandex.ru,first party,,200,,
+136.55,GET,yandex.ru,first party,,200,,
+136.65,POST,yandex.ru,first party,,200,,AppMetrica device ID
+136.69,GET,yandex.ru,first party,,200,,
+136.92,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number; prompt 1
+137.15,GET,yandex.ru,first party,,200,,
+137.46,POST,yandex.ru,first party,,200,,AppMetrica device ID
+137.63,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number
+137.67,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number
+137.84,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number
+137.87,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number
+137.91,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number; prompt 1
+137.99,POST,yandex.ru,first party,,200,,AppMetrica device ID
+138.12,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number
+138.14,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number
+138.21,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number; prompt 2
+138.31,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number; prompt 2
+138.34,POST,yandex.ru,first party,,200,,chat number
+138.66,POST,yandex.ru,first party,,200,,AppMetrica device ID
+138.84,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number
+139.11,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+139.26,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number; prompt 1
+139.74,GET,yandex.ru,first party,,200,,
+139.8,GET,yastatic.net,first party,,200,,
+139.86,POST,yandex.ru,first party,,200,,AppMetrica device ID
+140.02,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+140.05,POST,yandex.ru,first party,,200,,AppMetrica device ID
+140.28,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+140.52,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number
+140.53,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number; prompt 1
+140.58,POST,yandex.ru,first party,,200,,AppMetrica device ID; chat number
+140.61,POST,yandex.ru,first party,,200,,chat number
+140.77,GET,yandex.ru,first party,,200,,
+140.77,GET,yandex.ru,first party,,200,,
+140.85,POST,yandex.ru,first party,,200,,AppMetrica device ID
+140.9,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number
+141.34,POST,yandex.ru,first party,,200,,
+142.55,GET,yandex.ru,first party,,200,,
+142.66,POST,yandex.ru,first party,,200,,AppMetrica device ID
+142.68,OPTIONS,rpc.alice.yandex.ru,first party,,200,,
+142.8,POST,rpc.alice.yandex.ru,first party,,200,,AppMetrica device ID; chat number
+142.86,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number
+142.92,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number
+142.97,POST,yandex.ru,first party,,200,,AppMetrica device ID
+143.01,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number
+143.04,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number
+143.1,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number; prompt 1
+143.16,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,,AppMetrica device ID
+143.17,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+143.27,GET,yandex.ru,first party,,200,,
+143.52,POST,yandex.ru,first party,,200,,
+143.62,POST,yandex.ru,first party,,200,,AppMetrica device ID
+143.63,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number; prompt 1
+143.65,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number; prompt 1
+143.72,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number
+143.81,GET,yandex.ru,first party,,200,,
+143.9,POST,yandex.ru,first party,,200,,
+143.94,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+144.09,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+155.52,GET,yandex.ru,first party,,200,,
+155.52,POST,clck.yandex.net,first party,,200,,AppMetrica device ID
+155.58,POST,yandex.ru,first party,,200,,AppMetrica device ID
+155.59,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number; prompt 1
+155.65,GET,yandex.ru,first party,,200,,
+155.77,GET,yandex.ru,first party,,200,,
+155.78,GET,yandex.ru,first party,,200,,
+155.83,GET,yandex.ru,first party,,200,,
+155.85,POST,yandex.ru,first party,,200,,AppMetrica device ID
+155.95,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number; prompt 1
+156.03,POST,yandex.ru,first party,,200,,AppMetrica device ID
+156.09,GET,yandex.ru,first party,,200,,
+156.17,POST,yandex.ru,first party,,200,,AppMetrica device ID
+156.18,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+156.19,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number; prompt 1
+156.2,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number
+156.28,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number
+156.3,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number; prompt 3
+156.31,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+156.32,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number; prompt 3
+156.57,POST,yandex.ru,first party,,200,,chat number
+157.36,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number
+157.37,POST,yandex.ru,first party,,200,,AppMetrica device ID; chat number
+157.81,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+157.84,GET,yandex.ru,first party,,200,,
+157.87,GET,yandex.ru,first party,,200,,
+158.06,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number
+158.09,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number; prompt 1
+158.27,POST,yandex.ru,first party,,200,,AppMetrica device ID; chat number
+158.29,POST,yandex.ru,first party,,200,,chat number
+159.98,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+159.99,POST,yandex.ru,first party,,200,,AppMetrica device ID
+160.21,POST,yandex.ru,first party,,200,,AppMetrica device ID
+160.78,POST,yandex.ru,first party,,200,,AppMetrica device ID
+162.75,GET,yandex.ru,first party,,200,,
+162.93,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number
+163.03,OPTIONS,rpc.alice.yandex.ru,first party,,200,,
+163.1,POST,rpc.alice.yandex.ru,first party,,200,,AppMetrica device ID; chat number
+163.36,OPTIONS,rpc.alice.yandex.ru,first party,,200,,
+163.41,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+163.43,POST,rpc.alice.yandex.ru,first party,,200,,AppMetrica device ID; chat number
+163.46,POST,yandex.ru,first party,,200,,AppMetrica device ID
+163.55,POST,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+163.76,GET,yandex.ru,first party,,200,,
+163.87,POST,yandex.ru,first party,,200,,AppMetrica device ID
+164.05,POST,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),200,,AppMetrica device ID; chat number
+164.08,POST,yandex.ru,first party,,200,,chat number
+165.1,GET,yandex.ru,first party,,200,,
+165.11,GET,yandex.ru,first party,,200,,
+166.35,GET,alice.yandex.ru,first party,,101,,AppMetrica device ID
+175.8,POST,clck.yandex.net,first party,,200,,AppMetrica device ID

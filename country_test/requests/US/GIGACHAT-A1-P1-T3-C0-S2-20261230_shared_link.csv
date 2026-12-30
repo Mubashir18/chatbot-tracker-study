@@ -1,0 +1,17 @@
+﻿seconds,method,host,kind,resource_type,reply_status,data_found
+0.0,GET,giga.chat,first party,document,200,shared link
+2.12,GET,cdn-app.giga.chat,first party,font,0,
+2.12,GET,cdn-app.giga.chat,first party,font,0,
+2.12,GET,cdn-app.giga.chat,first party,font,0,
+2.12,GET,cdn-app.giga.chat,first party,font,0,
+2.12,GET,cdn-app.giga.chat,first party,stylesheet,0,
+2.12,GET,cdn-app.giga.chat,first party,stylesheet,200,
+2.12,GET,cdn-app.giga.chat,first party,stylesheet,200,
+2.12,GET,media.giga.chat,first party,stylesheet,0,
+2.12,GET,media.giga.chat,first party,stylesheet,0,
+2.12,GET,media.giga.chat,first party,script,0,
+2.12,GET,media.giga.chat,first party,script,0,
+2.12,GET,media.giga.chat,first party,script,0,
+2.12,GET,media.giga.chat,first party,script,0,
+2.12,GET,media.giga.chat,first party,script,0,
+2.13,GET,mc.yandex.ru,tracker,script,0,

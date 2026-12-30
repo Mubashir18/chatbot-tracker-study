@@ -1,0 +1,125 @@
+﻿country,app,host,kind,company,seen_in_repeats,of_repeats,requests,requests_marked_encrypted
+RU,ALICE,14735.beacon.alice.yandex.ru,first party,,3,3,3,0
+RU,ALICE,21040.beacon.alice.yandex.ru,first party,,3,3,3,0
+RU,ALICE,alice.yandex.ru,first party,,3,3,23,0
+RU,ALICE,android.clients.google.com,phone system,,3,3,4,0
+RU,ALICE,android.googleapis.com,unlabelled,,1,3,1,0
+RU,ALICE,api.browser.yandex.ru,first party,,3,3,3,0
+RU,ALICE,avatars.mds.yandex.net,first party,,3,3,3,0
+RU,ALICE,clck.yandex.net,first party,,3,3,15,0
+RU,ALICE,connectivitycheck.gstatic.com,phone system,,2,3,2,0
+RU,ALICE,content-autofill.googleapis.com,unlabelled,,3,3,3,0
+RU,ALICE,e.mail.ru,unlabelled,Mail.ru (VK),3,3,5,0
+RU,ALICE,favicon.yandex.net,first party,Yandex (icons of web pages),3,3,6,0
+RU,ALICE,firebaseinstallations.googleapis.com,unlabelled,Google Firebase,3,3,3,0
+RU,ALICE,iot.quasar.yandex.ru,first party,,3,3,9,0
+RU,ALICE,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),3,3,246,0
+RU,ALICE,mobileproxy.passport.yandex.net,first party,,3,3,12,0
+RU,ALICE,quasar.yandex.net,first party,,3,3,7,0
+RU,ALICE,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),3,3,211,199
+RU,ALICE,rpc.alice.yandex.ru,first party,,3,3,32,0
+RU,ALICE,startup.mobile.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),3,3,6,0
+RU,ALICE,stats.rustore.ru,unlabelled,RuStore (VK),3,3,11,0
+RU,ALICE,suggest.yandex.ru,first party,,3,3,3,0
+RU,ALICE,surveys.yandex.ru,first party,,3,3,9,0
+RU,ALICE,uid.yandex.ru,first party,,3,3,3,0
+RU,ALICE,uniproxy.alice.yandex.ru,first party,,3,3,3,0
+RU,ALICE,www.google.com,phone system,,2,3,2,0
+RU,ALICE,yabs.yandex.ru,first party,,3,3,3,0
+RU,ALICE,yandex.ru,first party,,3,3,448,0
+RU,ALICE,yastatic.net,first party,,3,3,1317,0
+RU,GIGACHAT,android.clients.google.com,phone system,,4,4,4,0
+RU,GIGACHAT,cdn-app.sberdevices.ru,first party,,4,4,4,0
+RU,GIGACHAT,clickbeat.sberdevices.ru,first party,,4,4,27,0
+RU,GIGACHAT,connectivitycheck.gstatic.com,phone system,,2,4,6,0
+RU,GIGACHAT,favicon.yandex.net,unlabelled,Yandex (icons of web pages),4,4,25,0
+RU,GIGACHAT,firebaseinstallations.googleapis.com,unlabelled,Google Firebase,4,4,4,0
+RU,GIGACHAT,giga.chat,first party,,4,4,116,0
+RU,GIGACHAT,report.appmetrica.yandex.net,unlabelled,Yandex AppMetrica (app analytics),4,4,73,73
+RU,GIGACHAT,sentry-api.sberdevices.ru,first party,,4,4,4,0
+RU,GIGACHAT,startup.mobile.yandex.net,unlabelled,Yandex AppMetrica (app analytics),4,4,4,0
+RU,GIGACHAT,www.google.com,phone system,,2,4,6,0
+SE,ALICE,14735.beacon.alice.yandex.ru,first party,,3,3,3,0
+SE,ALICE,21040.beacon.alice.yandex.ru,first party,,3,3,3,0
+SE,ALICE,alice.yandex.ru,first party,,3,3,21,0
+SE,ALICE,android.clients.google.com,phone system,,3,3,3,0
+SE,ALICE,api.browser.yandex.ru,first party,,3,3,3,0
+SE,ALICE,avatars.mds.yandex.net,first party,,3,3,3,0
+SE,ALICE,clck.yandex.net,first party,,3,3,17,0
+SE,ALICE,connectivitycheck.gstatic.com,phone system,,2,3,2,0
+SE,ALICE,content-autofill.googleapis.com,unlabelled,,3,3,3,0
+SE,ALICE,e.mail.ru,unlabelled,Mail.ru (VK),3,3,6,0
+SE,ALICE,favicon.yandex.net,first party,Yandex (icons of web pages),1,3,1,0
+SE,ALICE,firebaseinstallations.googleapis.com,unlabelled,Google Firebase,3,3,3,0
+SE,ALICE,iot.quasar.yandex.ru,first party,,3,3,7,0
+SE,ALICE,mc.yandex.com,provider's own tracker,Yandex Metrica (web analytics),3,3,233,0
+SE,ALICE,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),3,3,12,0
+SE,ALICE,mobileproxy.passport.yandex.net,first party,,3,3,12,0
+SE,ALICE,quasar.yandex.net,first party,,3,3,6,0
+SE,ALICE,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),3,3,196,181
+SE,ALICE,rpc.alice.yandex.ru,first party,,3,3,30,0
+SE,ALICE,startup.mobile.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),3,3,6,0
+SE,ALICE,stats.rustore.ru,unlabelled,RuStore (VK),3,3,7,0
+SE,ALICE,suggest.yandex.ru,first party,,3,3,3,0
+SE,ALICE,surveys.yandex.ru,first party,,3,3,9,0
+SE,ALICE,uid.yandex.ru,first party,,3,3,3,0
+SE,ALICE,uniproxy.alice.yandex.ru,first party,,3,3,4,0
+SE,ALICE,www.google.com,phone system,,2,3,3,0
+SE,ALICE,yabs.yandex.ru,first party,,3,3,3,0
+SE,ALICE,yandex.ru,first party,,3,3,458,0
+SE,ALICE,yastatic.net,first party,,3,3,3109,0
+SE,GIGACHAT,accounts.google.com,tracker,,1,3,1,0
+SE,GIGACHAT,android.clients.google.com,phone system,,3,3,6,0
+SE,GIGACHAT,android.googleapis.com,unlabelled,,2,3,2,0
+SE,GIGACHAT,app-measurement.com,unlabelled,Google Analytics for Firebase,1,3,8,0
+SE,GIGACHAT,cdn-app.sberdevices.ru,first party,,3,3,3,0
+SE,GIGACHAT,clickbeat.sberdevices.ru,first party,,3,3,21,0
+SE,GIGACHAT,favicon.yandex.net,unlabelled,Yandex (icons of web pages),3,3,28,0
+SE,GIGACHAT,firebaseinstallations.googleapis.com,unlabelled,Google Firebase,3,3,3,0
+SE,GIGACHAT,giga.chat,first party,,3,3,87,0
+SE,GIGACHAT,report.appmetrica.yandex.net,unlabelled,Yandex AppMetrica (app analytics),3,3,47,47
+SE,GIGACHAT,sentry-api.sberdevices.ru,first party,,3,3,3,0
+SE,GIGACHAT,startup.mobile.yandex.net,unlabelled,Yandex AppMetrica (app analytics),3,3,3,0
+SE,GIGACHAT,www.google.com,tracker,,1,3,1,0
+US,ALICE,14735.beacon.alice.yandex.ru,first party,,3,3,3,0
+US,ALICE,21040.beacon.alice.yandex.ru,first party,,3,3,3,0
+US,ALICE,alice.yandex.ru,first party,,3,3,22,0
+US,ALICE,android.clients.google.com,phone system,,3,3,3,0
+US,ALICE,api.browser.yandex.ru,first party,,3,3,3,0
+US,ALICE,avatars.mds.yandex.net,first party,,3,3,3,0
+US,ALICE,cdnrd3c4vquxekdwb6qy.svc.cdn.yandex.net,first party,,1,3,2,0
+US,ALICE,clck.yandex.net,first party,,3,3,17,0
+US,ALICE,connectivitycheck.gstatic.com,phone system,,1,3,1,0
+US,ALICE,content-autofill.googleapis.com,unlabelled,,3,3,3,0
+US,ALICE,e.mail.ru,unlabelled,Mail.ru (VK),3,3,6,0
+US,ALICE,favicon.yandex.net,first party,Yandex (icons of web pages),2,3,2,0
+US,ALICE,firebaseinstallations.googleapis.com,unlabelled,Google Firebase,3,3,3,0
+US,ALICE,iot.quasar.yandex.ru,first party,,3,3,10,0
+US,ALICE,mc.yandex.com,provider's own tracker,Yandex Metrica (web analytics),3,3,234,0
+US,ALICE,mc.yandex.ru,provider's own tracker,Yandex Metrica (web analytics),3,3,17,0
+US,ALICE,mobileproxy.passport.yandex.net,first party,,3,3,12,0
+US,ALICE,quasar.yandex.net,first party,,3,3,6,0
+US,ALICE,report.appmetrica.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),3,3,174,159
+US,ALICE,rpc.alice.yandex.ru,first party,,3,3,30,0
+US,ALICE,startup.mobile.yandex.net,provider's own tracker,Yandex AppMetrica (app analytics),3,3,6,0
+US,ALICE,stats.rustore.ru,unlabelled,RuStore (VK),3,3,12,0
+US,ALICE,suggest.yandex.ru,first party,,3,3,3,0
+US,ALICE,surveys.yandex.ru,first party,,3,3,11,0
+US,ALICE,uid.yandex.ru,first party,,3,3,3,0
+US,ALICE,uniproxy.alice.yandex.ru,first party,,3,3,7,0
+US,ALICE,www.google.com,phone system,,1,3,2,0
+US,ALICE,yabs.yandex.ru,first party,,3,3,3,0
+US,ALICE,yandex.ru,first party,,3,3,455,0
+US,ALICE,yastatic.net,first party,,3,3,3255,0
+US,GIGACHAT,android.clients.google.com,phone system,,3,3,4,0
+US,GIGACHAT,android.googleapis.com,unlabelled,,1,3,1,0
+US,GIGACHAT,cdn-app.sberdevices.ru,first party,,3,3,3,0
+US,GIGACHAT,clickbeat.sberdevices.ru,first party,,3,3,20,0
+US,GIGACHAT,connectivitycheck.gstatic.com,phone system,,3,3,9,0
+US,GIGACHAT,favicon.yandex.net,unlabelled,Yandex (icons of web pages),3,3,26,0
+US,GIGACHAT,firebaseinstallations.googleapis.com,unlabelled,Google Firebase,3,3,3,0
+US,GIGACHAT,giga.chat,first party,,3,3,87,0
+US,GIGACHAT,report.appmetrica.yandex.net,unlabelled,Yandex AppMetrica (app analytics),3,3,31,31
+US,GIGACHAT,sentry-api.sberdevices.ru,first party,,3,3,3,0
+US,GIGACHAT,startup.mobile.yandex.net,unlabelled,Yandex AppMetrica (app analytics),3,3,3,0
+US,GIGACHAT,www.google.com,phone system,,3,3,9,0

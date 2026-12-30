@@ -1,0 +1,31 @@
+﻿form of the data,website search: prompt,website search: chat number,phone search: prompt,phone search: chat number,wider search: prompt,wider search: chat number
+plain text,yes,yes,yes,yes,yes,yes
+percent codes,yes,yes,yes,yes,yes,yes
+percent codes twice,yes,yes,yes,yes,yes,yes
+web form,yes,yes,yes,yes,yes,yes
+JSON inside JSON,yes,yes,yes,yes,yes,yes
+JSON inside JSON inside JSON,yes,yes,yes,yes,yes,yes
+unicode escapes,yes,yes,no,no,yes,yes
+HTML codes,no,no,no,no,yes,yes
+base64,yes,yes,yes,yes,yes,yes
+"base64, web form",yes,yes,yes,yes,yes,yes
+base64 twice,no,no,yes,yes,yes,yes
+hex,no,no,no,no,yes,yes
+gzip,yes,yes,yes,yes,yes,yes
+zlib,yes,yes,yes,yes,yes,yes
+deflate without header,no,no,no,no,yes,yes
+brotli,no,no,no,no,yes,yes
+zstd,no,no,no,no,yes,yes
+gzip in base64,no,no,yes,yes,yes,yes
+zlib in base64,no,no,no,no,yes,yes
+protobuf,yes,yes,yes,yes,yes,yes
+protobuf in base64,yes,yes,yes,yes,yes,yes
+gzip inside protobuf,no,no,yes,yes,yes,yes
+UTF-16,no,no,no,no,yes,yes
+MD5 of the value,no,no,no,no,yes,yes
+SHA-256 of the value,no,no,no,no,yes,yes
+only the beginning of the prompt,no,no,no,no,yes,no
+reversed text,no,no,no,no,yes,yes
+cut into single letters,no,no,no,no,no,no
+encrypted (simple XOR),no,no,no,no,no,no
+nothing planted (must be empty),no,no,no,no,no,no

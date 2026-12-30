@@ -1,0 +1,12 @@
+﻿app,receiver,id,chats,different_values,the_same_value_in_all_chats
+ALICE,VK (e.mail.ru),device ID,9,9,no
+ALICE,VK (stats.rustore.ru),device ID,9,9,no
+ALICE,Yandex AppMetrica,AppMetrica installation ID,9,9,no
+ALICE,Yandex AppMetrica,advertising ID,9,1,yes
+ALICE,Yandex AppMetrica,app set ID,9,9,no
+GIGACHAT,Yandex AppMetrica,AppMetrica installation ID,10,10,no
+GIGACHAT,Yandex AppMetrica,advertising ID,10,1,yes
+GIGACHAT,Yandex AppMetrica,app set ID,10,10,no
+ALICE and GIGACHAT,Yandex AppMetrica,AppMetrica installation ID,19,19,no
+ALICE and GIGACHAT,Yandex AppMetrica,advertising ID,19,1,yes
+ALICE and GIGACHAT,Yandex AppMetrica,app set ID,19,19,no

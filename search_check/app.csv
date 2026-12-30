@@ -1,0 +1,453 @@
+﻿recording,service,request to,place,what,form,found before,requests
+RU/ALICE-T4-20261230,ALICE,alice.yandex.ru,address,AppMetrica device ID,readable,yes,3
+RU/ALICE-T4-20261230,ALICE,alice.yandex.ru,headers,AppMetrica device ID,readable,yes,7
+RU/ALICE-T4-20261230,ALICE,alice.yandex.ru,websocket,AppMetrica device ID,readable,yes,3
+RU/ALICE-T4-20261230,ALICE,alice.yandex.ru,websocket,chat number,readable,yes,1
+RU/ALICE-T4-20261230,ALICE,alice.yandex.ru,websocket,prompt1,readable,yes,1
+RU/ALICE-T4-20261230,ALICE,alice.yandex.ru,websocket,prompt2,readable,yes,1
+RU/ALICE-T4-20261230,ALICE,alice.yandex.ru,websocket,prompt3,readable,yes,1
+RU/ALICE-T4-20261230,ALICE,clck.yandex.net,body,AppMetrica device ID,readable,yes,5
+RU/ALICE-T4-20261230,ALICE,mc.yandex.ru,address,AppMetrica device ID,readable,yes,75
+RU/ALICE-T4-20261230,ALICE,mc.yandex.ru,address,chat number,readable,yes,52
+RU/ALICE-T4-20261230,ALICE,mc.yandex.ru,address,prompt1,readable,yes,7
+RU/ALICE-T4-20261230,ALICE,mc.yandex.ru,body,chat number,readable,yes,28
+RU/ALICE-T4-20261230,ALICE,mc.yandex.ru,body,prompt1,first 24 characters,NEW,3
+RU/ALICE-T4-20261230,ALICE,mc.yandex.ru,body,prompt1,readable,yes,13
+RU/ALICE-T4-20261230,ALICE,mc.yandex.ru,body,prompt2,first 24 characters,NEW,3
+RU/ALICE-T4-20261230,ALICE,mc.yandex.ru,body,prompt2,readable,yes,2
+RU/ALICE-T4-20261230,ALICE,mc.yandex.ru,body,prompt3,readable,yes,2
+RU/ALICE-T4-20261230,ALICE,mobileproxy.passport.yandex.net,address,AppMetrica device ID,readable,yes,4
+RU/ALICE-T4-20261230,ALICE,quasar.yandex.net,address,AppMetrica device ID,readable,yes,2
+RU/ALICE-T4-20261230,ALICE,report.appmetrica.yandex.net,address,AppMetrica device ID,readable,yes,69
+RU/ALICE-T4-20261230,ALICE,report.appmetrica.yandex.net,address,advertising ID,readable,yes,65
+RU/ALICE-T4-20261230,ALICE,report.appmetrica.yandex.net,address,app set ID,readable,yes,65
+RU/ALICE-T4-20261230,ALICE,report.appmetrica.yandex.net,body,AppMetrica device ID,readable,yes,1
+RU/ALICE-T4-20261230,ALICE,rpc.alice.yandex.ru,body,chat number,readable,yes,4
+RU/ALICE-T4-20261230,ALICE,rpc.alice.yandex.ru,headers,AppMetrica device ID,readable,yes,6
+RU/ALICE-T4-20261230,ALICE,startup.mobile.yandex.net,address,AppMetrica device ID,readable,yes,2
+RU/ALICE-T4-20261230,ALICE,startup.mobile.yandex.net,address,advertising ID,readable,yes,1
+RU/ALICE-T4-20261230,ALICE,startup.mobile.yandex.net,address,app set ID,readable,yes,1
+RU/ALICE-T4-20261230,ALICE,suggest.yandex.ru,address,prompt1,readable,yes,1
+RU/ALICE-T4-20261230,ALICE,surveys.yandex.ru,address,AppMetrica device ID,readable,yes,2
+RU/ALICE-T4-20261230,ALICE,uniproxy.alice.yandex.ru,websocket,AppMetrica device ID,readable,yes,1
+RU/ALICE-T4-20261230,ALICE,uniproxy.alice.yandex.ru,websocket,chat number,readable,yes,1
+RU/ALICE-T4-20261230,ALICE,yandex.ru,body,AppMetrica device ID,readable,yes,70
+RU/ALICE-T4-20261230,ALICE,yandex.ru,body,chat number,readable,yes,11
+RU/ALICE-T4-20261230,ALICE,yandex.ru,body,prompt1,first 24 characters,NEW,1
+RU/ALICE-T4-20261230,ALICE,yandex.ru,body,prompt2,first 24 characters,NEW,1
+RU/ALICE-T5-20261230,ALICE,alice.yandex.ru,address,AppMetrica device ID,readable,yes,3
+RU/ALICE-T5-20261230,ALICE,alice.yandex.ru,headers,AppMetrica device ID,readable,yes,6
+RU/ALICE-T5-20261230,ALICE,alice.yandex.ru,websocket,AppMetrica device ID,readable,yes,2
+RU/ALICE-T5-20261230,ALICE,alice.yandex.ru,websocket,chat number,readable,yes,1
+RU/ALICE-T5-20261230,ALICE,alice.yandex.ru,websocket,prompt1,readable,yes,1
+RU/ALICE-T5-20261230,ALICE,alice.yandex.ru,websocket,prompt2,readable,yes,1
+RU/ALICE-T5-20261230,ALICE,alice.yandex.ru,websocket,prompt3,readable,yes,1
+RU/ALICE-T5-20261230,ALICE,clck.yandex.net,body,AppMetrica device ID,readable,yes,5
+RU/ALICE-T5-20261230,ALICE,mc.yandex.ru,address,AppMetrica device ID,readable,yes,80
+RU/ALICE-T5-20261230,ALICE,mc.yandex.ru,address,chat number,readable,yes,57
+RU/ALICE-T5-20261230,ALICE,mc.yandex.ru,address,prompt1,readable,yes,9
+RU/ALICE-T5-20261230,ALICE,mc.yandex.ru,body,chat number,readable,yes,26
+RU/ALICE-T5-20261230,ALICE,mc.yandex.ru,body,prompt1,first 24 characters,NEW,6
+RU/ALICE-T5-20261230,ALICE,mc.yandex.ru,body,prompt1,readable,yes,12
+RU/ALICE-T5-20261230,ALICE,mc.yandex.ru,body,prompt2,readable,yes,2
+RU/ALICE-T5-20261230,ALICE,mc.yandex.ru,body,prompt3,readable,yes,2
+RU/ALICE-T5-20261230,ALICE,mobileproxy.passport.yandex.net,address,AppMetrica device ID,readable,yes,4
+RU/ALICE-T5-20261230,ALICE,quasar.yandex.net,address,AppMetrica device ID,readable,yes,3
+RU/ALICE-T5-20261230,ALICE,report.appmetrica.yandex.net,address,AppMetrica device ID,readable,yes,73
+RU/ALICE-T5-20261230,ALICE,report.appmetrica.yandex.net,address,advertising ID,readable,yes,69
+RU/ALICE-T5-20261230,ALICE,report.appmetrica.yandex.net,address,app set ID,readable,yes,69
+RU/ALICE-T5-20261230,ALICE,report.appmetrica.yandex.net,body,AppMetrica device ID,readable,yes,1
+RU/ALICE-T5-20261230,ALICE,rpc.alice.yandex.ru,body,chat number,readable,yes,3
+RU/ALICE-T5-20261230,ALICE,rpc.alice.yandex.ru,headers,AppMetrica device ID,readable,yes,5
+RU/ALICE-T5-20261230,ALICE,startup.mobile.yandex.net,address,AppMetrica device ID,readable,yes,2
+RU/ALICE-T5-20261230,ALICE,startup.mobile.yandex.net,address,advertising ID,readable,yes,1
+RU/ALICE-T5-20261230,ALICE,startup.mobile.yandex.net,address,app set ID,readable,yes,1
+RU/ALICE-T5-20261230,ALICE,suggest.yandex.ru,address,prompt1,readable,yes,1
+RU/ALICE-T5-20261230,ALICE,surveys.yandex.ru,address,AppMetrica device ID,readable,yes,2
+RU/ALICE-T5-20261230,ALICE,uniproxy.alice.yandex.ru,websocket,AppMetrica device ID,readable,yes,1
+RU/ALICE-T5-20261230,ALICE,uniproxy.alice.yandex.ru,websocket,chat number,readable,yes,1
+RU/ALICE-T5-20261230,ALICE,yandex.ru,body,AppMetrica device ID,readable,yes,84
+RU/ALICE-T5-20261230,ALICE,yandex.ru,body,chat number,readable,yes,11
+RU/ALICE-T5-20261230,ALICE,yandex.ru,body,prompt1,first 24 characters,NEW,1
+RU/ALICE-T6-20261230,ALICE,alice.yandex.ru,address,AppMetrica device ID,readable,yes,3
+RU/ALICE-T6-20261230,ALICE,alice.yandex.ru,headers,AppMetrica device ID,readable,yes,7
+RU/ALICE-T6-20261230,ALICE,alice.yandex.ru,websocket,AppMetrica device ID,readable,yes,3
+RU/ALICE-T6-20261230,ALICE,alice.yandex.ru,websocket,chat number,readable,yes,1
+RU/ALICE-T6-20261230,ALICE,alice.yandex.ru,websocket,prompt1,readable,yes,1
+RU/ALICE-T6-20261230,ALICE,alice.yandex.ru,websocket,prompt2,readable,yes,1
+RU/ALICE-T6-20261230,ALICE,alice.yandex.ru,websocket,prompt3,readable,yes,1
+RU/ALICE-T6-20261230,ALICE,clck.yandex.net,body,AppMetrica device ID,readable,yes,5
+RU/ALICE-T6-20261230,ALICE,mc.yandex.ru,address,AppMetrica device ID,readable,yes,85
+RU/ALICE-T6-20261230,ALICE,mc.yandex.ru,address,chat number,readable,yes,62
+RU/ALICE-T6-20261230,ALICE,mc.yandex.ru,address,prompt1,readable,yes,9
+RU/ALICE-T6-20261230,ALICE,mc.yandex.ru,body,chat number,readable,yes,29
+RU/ALICE-T6-20261230,ALICE,mc.yandex.ru,body,prompt1,first 24 characters,NEW,6
+RU/ALICE-T6-20261230,ALICE,mc.yandex.ru,body,prompt1,readable,yes,14
+RU/ALICE-T6-20261230,ALICE,mc.yandex.ru,body,prompt2,first 24 characters,NEW,3
+RU/ALICE-T6-20261230,ALICE,mc.yandex.ru,body,prompt2,readable,yes,2
+RU/ALICE-T6-20261230,ALICE,mc.yandex.ru,body,prompt3,readable,yes,2
+RU/ALICE-T6-20261230,ALICE,mobileproxy.passport.yandex.net,address,AppMetrica device ID,readable,yes,4
+RU/ALICE-T6-20261230,ALICE,quasar.yandex.net,address,AppMetrica device ID,readable,yes,2
+RU/ALICE-T6-20261230,ALICE,report.appmetrica.yandex.net,address,AppMetrica device ID,readable,yes,69
+RU/ALICE-T6-20261230,ALICE,report.appmetrica.yandex.net,address,advertising ID,readable,yes,65
+RU/ALICE-T6-20261230,ALICE,report.appmetrica.yandex.net,address,app set ID,readable,yes,65
+RU/ALICE-T6-20261230,ALICE,report.appmetrica.yandex.net,body,AppMetrica device ID,readable,yes,1
+RU/ALICE-T6-20261230,ALICE,rpc.alice.yandex.ru,body,chat number,readable,yes,3
+RU/ALICE-T6-20261230,ALICE,rpc.alice.yandex.ru,headers,AppMetrica device ID,readable,yes,5
+RU/ALICE-T6-20261230,ALICE,startup.mobile.yandex.net,address,AppMetrica device ID,readable,yes,2
+RU/ALICE-T6-20261230,ALICE,startup.mobile.yandex.net,address,advertising ID,readable,yes,1
+RU/ALICE-T6-20261230,ALICE,startup.mobile.yandex.net,address,app set ID,readable,yes,1
+RU/ALICE-T6-20261230,ALICE,suggest.yandex.ru,address,prompt1,readable,yes,1
+RU/ALICE-T6-20261230,ALICE,surveys.yandex.ru,address,AppMetrica device ID,readable,yes,2
+RU/ALICE-T6-20261230,ALICE,uniproxy.alice.yandex.ru,websocket,AppMetrica device ID,readable,yes,1
+RU/ALICE-T6-20261230,ALICE,uniproxy.alice.yandex.ru,websocket,chat number,readable,yes,1
+RU/ALICE-T6-20261230,ALICE,yandex.ru,body,AppMetrica device ID,readable,yes,79
+RU/ALICE-T6-20261230,ALICE,yandex.ru,body,chat number,readable,yes,10
+RU/ALICE-T6-20261230,ALICE,yandex.ru,body,prompt1,first 24 characters,NEW,2
+RU/ALICE-T6-20261230,ALICE,yandex.ru,body,prompt2,first 24 characters,NEW,1
+RU/GIGACHAT-T1-20261230,GIGACHAT,clickbeat.sberdevices.ru,body,AppMetrica device ID,readable,yes,7
+RU/GIGACHAT-T1-20261230,GIGACHAT,clickbeat.sberdevices.ru,body,advertising ID,readable,yes,7
+RU/GIGACHAT-T1-20261230,GIGACHAT,clickbeat.sberdevices.ru,body,app set ID,readable,yes,7
+RU/GIGACHAT-T1-20261230,GIGACHAT,clickbeat.sberdevices.ru,body,chat number,readable,yes,5
+RU/GIGACHAT-T1-20261230,GIGACHAT,giga.chat,address,chat number,readable,yes,9
+RU/GIGACHAT-T1-20261230,GIGACHAT,giga.chat,body,prompt1,readable,yes,1
+RU/GIGACHAT-T1-20261230,GIGACHAT,giga.chat,body,prompt2,readable,yes,1
+RU/GIGACHAT-T1-20261230,GIGACHAT,giga.chat,body,prompt3,readable,yes,1
+RU/GIGACHAT-T1-20261230,GIGACHAT,report.appmetrica.yandex.net,address,AppMetrica device ID,readable,yes,23
+RU/GIGACHAT-T1-20261230,GIGACHAT,report.appmetrica.yandex.net,address,advertising ID,readable,yes,23
+RU/GIGACHAT-T1-20261230,GIGACHAT,report.appmetrica.yandex.net,address,app set ID,readable,yes,23
+RU/GIGACHAT-T1-20261230,GIGACHAT,startup.mobile.yandex.net,address,AppMetrica device ID,readable,yes,1
+RU/GIGACHAT-T1-20261230,GIGACHAT,startup.mobile.yandex.net,address,advertising ID,readable,yes,1
+RU/GIGACHAT-T1-20261230,GIGACHAT,startup.mobile.yandex.net,address,app set ID,readable,yes,1
+RU/GIGACHAT-T2-20261230,GIGACHAT,clickbeat.sberdevices.ru,body,AppMetrica device ID,readable,yes,6
+RU/GIGACHAT-T2-20261230,GIGACHAT,clickbeat.sberdevices.ru,body,advertising ID,readable,yes,6
+RU/GIGACHAT-T2-20261230,GIGACHAT,clickbeat.sberdevices.ru,body,app set ID,readable,yes,6
+RU/GIGACHAT-T2-20261230,GIGACHAT,clickbeat.sberdevices.ru,body,chat number,readable,yes,5
+RU/GIGACHAT-T2-20261230,GIGACHAT,giga.chat,address,chat number,readable,yes,9
+RU/GIGACHAT-T2-20261230,GIGACHAT,giga.chat,body,prompt1,readable,yes,1
+RU/GIGACHAT-T2-20261230,GIGACHAT,giga.chat,body,prompt2,readable,yes,1
+RU/GIGACHAT-T2-20261230,GIGACHAT,giga.chat,body,prompt3,readable,yes,1
+RU/GIGACHAT-T2-20261230,GIGACHAT,report.appmetrica.yandex.net,address,AppMetrica device ID,readable,yes,24
+RU/GIGACHAT-T2-20261230,GIGACHAT,report.appmetrica.yandex.net,address,advertising ID,readable,yes,24
+RU/GIGACHAT-T2-20261230,GIGACHAT,report.appmetrica.yandex.net,address,app set ID,readable,yes,24
+RU/GIGACHAT-T2-20261230,GIGACHAT,startup.mobile.yandex.net,address,AppMetrica device ID,readable,yes,1
+RU/GIGACHAT-T2-20261230,GIGACHAT,startup.mobile.yandex.net,address,advertising ID,readable,yes,1
+RU/GIGACHAT-T2-20261230,GIGACHAT,startup.mobile.yandex.net,address,app set ID,readable,yes,1
+RU/GIGACHAT-T3-20261230,GIGACHAT,clickbeat.sberdevices.ru,body,AppMetrica device ID,readable,yes,7
+RU/GIGACHAT-T3-20261230,GIGACHAT,clickbeat.sberdevices.ru,body,advertising ID,readable,yes,7
+RU/GIGACHAT-T3-20261230,GIGACHAT,clickbeat.sberdevices.ru,body,app set ID,readable,yes,7
+RU/GIGACHAT-T3-20261230,GIGACHAT,clickbeat.sberdevices.ru,body,chat number,readable,yes,6
+RU/GIGACHAT-T3-20261230,GIGACHAT,giga.chat,address,chat number,readable,yes,9
+RU/GIGACHAT-T3-20261230,GIGACHAT,giga.chat,body,prompt1,readable,yes,1
+RU/GIGACHAT-T3-20261230,GIGACHAT,giga.chat,body,prompt2,readable,yes,1
+RU/GIGACHAT-T3-20261230,GIGACHAT,giga.chat,body,prompt3,readable,yes,1
+RU/GIGACHAT-T3-20261230,GIGACHAT,report.appmetrica.yandex.net,address,AppMetrica device ID,readable,yes,15
+RU/GIGACHAT-T3-20261230,GIGACHAT,report.appmetrica.yandex.net,address,advertising ID,readable,yes,15
+RU/GIGACHAT-T3-20261230,GIGACHAT,report.appmetrica.yandex.net,address,app set ID,readable,yes,15
+RU/GIGACHAT-T3-20261230,GIGACHAT,startup.mobile.yandex.net,address,AppMetrica device ID,readable,yes,1
+RU/GIGACHAT-T3-20261230,GIGACHAT,startup.mobile.yandex.net,address,advertising ID,readable,yes,1
+RU/GIGACHAT-T3-20261230,GIGACHAT,startup.mobile.yandex.net,address,app set ID,readable,yes,1
+RU/GIGACHAT-T4-20261230,GIGACHAT,clickbeat.sberdevices.ru,body,AppMetrica device ID,readable,yes,7
+RU/GIGACHAT-T4-20261230,GIGACHAT,clickbeat.sberdevices.ru,body,advertising ID,readable,yes,7
+RU/GIGACHAT-T4-20261230,GIGACHAT,clickbeat.sberdevices.ru,body,app set ID,readable,yes,7
+RU/GIGACHAT-T4-20261230,GIGACHAT,clickbeat.sberdevices.ru,body,chat number,readable,yes,5
+RU/GIGACHAT-T4-20261230,GIGACHAT,giga.chat,address,chat number,readable,yes,9
+RU/GIGACHAT-T4-20261230,GIGACHAT,giga.chat,body,prompt1,readable,yes,1
+RU/GIGACHAT-T4-20261230,GIGACHAT,giga.chat,body,prompt2,readable,yes,1
+RU/GIGACHAT-T4-20261230,GIGACHAT,giga.chat,body,prompt3,readable,yes,1
+RU/GIGACHAT-T4-20261230,GIGACHAT,report.appmetrica.yandex.net,address,AppMetrica device ID,readable,yes,11
+RU/GIGACHAT-T4-20261230,GIGACHAT,report.appmetrica.yandex.net,address,advertising ID,readable,yes,11
+RU/GIGACHAT-T4-20261230,GIGACHAT,report.appmetrica.yandex.net,address,app set ID,readable,yes,11
+RU/GIGACHAT-T4-20261230,GIGACHAT,startup.mobile.yandex.net,address,AppMetrica device ID,readable,yes,1
+RU/GIGACHAT-T4-20261230,GIGACHAT,startup.mobile.yandex.net,address,advertising ID,readable,yes,1
+RU/GIGACHAT-T4-20261230,GIGACHAT,startup.mobile.yandex.net,address,app set ID,readable,yes,1
+SE/ALICE-T1-20261230,ALICE,alice.yandex.ru,address,AppMetrica device ID,readable,yes,3
+SE/ALICE-T1-20261230,ALICE,alice.yandex.ru,headers,AppMetrica device ID,readable,yes,6
+SE/ALICE-T1-20261230,ALICE,alice.yandex.ru,websocket,AppMetrica device ID,readable,yes,2
+SE/ALICE-T1-20261230,ALICE,alice.yandex.ru,websocket,chat number,readable,yes,1
+SE/ALICE-T1-20261230,ALICE,alice.yandex.ru,websocket,prompt1,readable,yes,1
+SE/ALICE-T1-20261230,ALICE,alice.yandex.ru,websocket,prompt2,readable,yes,1
+SE/ALICE-T1-20261230,ALICE,alice.yandex.ru,websocket,prompt3,readable,yes,1
+SE/ALICE-T1-20261230,ALICE,clck.yandex.net,body,AppMetrica device ID,readable,yes,6
+SE/ALICE-T1-20261230,ALICE,mc.yandex.com,address,AppMetrica device ID,readable,yes,73
+SE/ALICE-T1-20261230,ALICE,mc.yandex.com,address,chat number,readable,yes,48
+SE/ALICE-T1-20261230,ALICE,mc.yandex.com,address,prompt1,readable,yes,9
+SE/ALICE-T1-20261230,ALICE,mc.yandex.com,body,chat number,readable,yes,26
+SE/ALICE-T1-20261230,ALICE,mc.yandex.com,body,prompt1,readable,yes,12
+SE/ALICE-T1-20261230,ALICE,mc.yandex.com,body,prompt2,readable,yes,2
+SE/ALICE-T1-20261230,ALICE,mc.yandex.com,body,prompt3,readable,yes,2
+SE/ALICE-T1-20261230,ALICE,mc.yandex.ru,address,AppMetrica device ID,readable,yes,2
+SE/ALICE-T1-20261230,ALICE,quasar.yandex.net,address,AppMetrica device ID,readable,yes,2
+SE/ALICE-T1-20261230,ALICE,report.appmetrica.yandex.net,address,AppMetrica device ID,readable,yes,5
+SE/ALICE-T1-20261230,ALICE,report.appmetrica.yandex.net,address,advertising ID,readable,yes,58
+SE/ALICE-T1-20261230,ALICE,report.appmetrica.yandex.net,address,app set ID,readable,yes,58
+SE/ALICE-T1-20261230,ALICE,report.appmetrica.yandex.net,body,AppMetrica device ID,readable,yes,2
+SE/ALICE-T1-20261230,ALICE,rpc.alice.yandex.ru,body,chat number,readable,yes,3
+SE/ALICE-T1-20261230,ALICE,rpc.alice.yandex.ru,headers,AppMetrica device ID,readable,yes,5
+SE/ALICE-T1-20261230,ALICE,startup.mobile.yandex.net,address,AppMetrica device ID,readable,yes,1
+SE/ALICE-T1-20261230,ALICE,startup.mobile.yandex.net,address,advertising ID,readable,yes,1
+SE/ALICE-T1-20261230,ALICE,startup.mobile.yandex.net,address,app set ID,readable,yes,1
+SE/ALICE-T1-20261230,ALICE,suggest.yandex.ru,address,prompt1,readable,yes,1
+SE/ALICE-T1-20261230,ALICE,surveys.yandex.ru,address,AppMetrica device ID,readable,yes,2
+SE/ALICE-T1-20261230,ALICE,uniproxy.alice.yandex.ru,websocket,AppMetrica device ID,readable,yes,1
+SE/ALICE-T1-20261230,ALICE,uniproxy.alice.yandex.ru,websocket,chat number,readable,yes,1
+SE/ALICE-T1-20261230,ALICE,yandex.ru,body,AppMetrica device ID,readable,yes,42
+SE/ALICE-T1-20261230,ALICE,yandex.ru,body,chat number,readable,yes,11
+SE/ALICE-T2-20261230,ALICE,alice.yandex.ru,address,AppMetrica device ID,readable,yes,3
+SE/ALICE-T2-20261230,ALICE,alice.yandex.ru,headers,AppMetrica device ID,readable,yes,6
+SE/ALICE-T2-20261230,ALICE,alice.yandex.ru,websocket,AppMetrica device ID,readable,yes,2
+SE/ALICE-T2-20261230,ALICE,alice.yandex.ru,websocket,chat number,readable,yes,1
+SE/ALICE-T2-20261230,ALICE,alice.yandex.ru,websocket,prompt1,readable,yes,1
+SE/ALICE-T2-20261230,ALICE,alice.yandex.ru,websocket,prompt2,readable,yes,1
+SE/ALICE-T2-20261230,ALICE,alice.yandex.ru,websocket,prompt3,readable,yes,1
+SE/ALICE-T2-20261230,ALICE,clck.yandex.net,body,AppMetrica device ID,readable,yes,6
+SE/ALICE-T2-20261230,ALICE,mc.yandex.com,address,AppMetrica device ID,readable,yes,79
+SE/ALICE-T2-20261230,ALICE,mc.yandex.com,address,chat number,readable,yes,54
+SE/ALICE-T2-20261230,ALICE,mc.yandex.com,address,prompt1,readable,yes,9
+SE/ALICE-T2-20261230,ALICE,mc.yandex.com,body,chat number,readable,yes,28
+SE/ALICE-T2-20261230,ALICE,mc.yandex.com,body,prompt1,first 24 characters,NEW,3
+SE/ALICE-T2-20261230,ALICE,mc.yandex.com,body,prompt1,readable,yes,13
+SE/ALICE-T2-20261230,ALICE,mc.yandex.com,body,prompt2,readable,yes,2
+SE/ALICE-T2-20261230,ALICE,mc.yandex.com,body,prompt3,readable,yes,2
+SE/ALICE-T2-20261230,ALICE,mc.yandex.ru,address,AppMetrica device ID,readable,yes,2
+SE/ALICE-T2-20261230,ALICE,quasar.yandex.net,address,AppMetrica device ID,readable,yes,2
+SE/ALICE-T2-20261230,ALICE,report.appmetrica.yandex.net,address,AppMetrica device ID,readable,yes,5
+SE/ALICE-T2-20261230,ALICE,report.appmetrica.yandex.net,address,advertising ID,readable,yes,60
+SE/ALICE-T2-20261230,ALICE,report.appmetrica.yandex.net,address,app set ID,readable,yes,60
+SE/ALICE-T2-20261230,ALICE,report.appmetrica.yandex.net,body,AppMetrica device ID,readable,yes,2
+SE/ALICE-T2-20261230,ALICE,rpc.alice.yandex.ru,body,chat number,readable,yes,3
+SE/ALICE-T2-20261230,ALICE,rpc.alice.yandex.ru,headers,AppMetrica device ID,readable,yes,5
+SE/ALICE-T2-20261230,ALICE,startup.mobile.yandex.net,address,AppMetrica device ID,readable,yes,1
+SE/ALICE-T2-20261230,ALICE,startup.mobile.yandex.net,address,advertising ID,readable,yes,1
+SE/ALICE-T2-20261230,ALICE,startup.mobile.yandex.net,address,app set ID,readable,yes,1
+SE/ALICE-T2-20261230,ALICE,suggest.yandex.ru,address,prompt1,readable,yes,1
+SE/ALICE-T2-20261230,ALICE,surveys.yandex.ru,address,AppMetrica device ID,readable,yes,2
+SE/ALICE-T2-20261230,ALICE,uniproxy.alice.yandex.ru,websocket,AppMetrica device ID,readable,yes,1
+SE/ALICE-T2-20261230,ALICE,uniproxy.alice.yandex.ru,websocket,chat number,readable,yes,1
+SE/ALICE-T2-20261230,ALICE,yandex.ru,body,AppMetrica device ID,readable,yes,39
+SE/ALICE-T2-20261230,ALICE,yandex.ru,body,chat number,readable,yes,10
+SE/ALICE-T2-20261230,ALICE,yandex.ru,body,prompt1,first 24 characters,NEW,1
+SE/ALICE-T3-20261230,ALICE,alice.yandex.ru,address,AppMetrica device ID,readable,yes,3
+SE/ALICE-T3-20261230,ALICE,alice.yandex.ru,headers,AppMetrica device ID,readable,yes,6
+SE/ALICE-T3-20261230,ALICE,alice.yandex.ru,websocket,AppMetrica device ID,readable,yes,2
+SE/ALICE-T3-20261230,ALICE,alice.yandex.ru,websocket,chat number,readable,yes,1
+SE/ALICE-T3-20261230,ALICE,alice.yandex.ru,websocket,prompt1,readable,yes,1
+SE/ALICE-T3-20261230,ALICE,alice.yandex.ru,websocket,prompt2,readable,yes,1
+SE/ALICE-T3-20261230,ALICE,alice.yandex.ru,websocket,prompt3,readable,yes,1
+SE/ALICE-T3-20261230,ALICE,clck.yandex.net,body,AppMetrica device ID,readable,yes,5
+SE/ALICE-T3-20261230,ALICE,mc.yandex.com,address,AppMetrica device ID,readable,yes,72
+SE/ALICE-T3-20261230,ALICE,mc.yandex.com,address,chat number,readable,yes,49
+SE/ALICE-T3-20261230,ALICE,mc.yandex.com,address,prompt1,readable,yes,9
+SE/ALICE-T3-20261230,ALICE,mc.yandex.com,body,chat number,readable,yes,26
+SE/ALICE-T3-20261230,ALICE,mc.yandex.com,body,prompt1,readable,yes,12
+SE/ALICE-T3-20261230,ALICE,mc.yandex.com,body,prompt2,readable,yes,2
+SE/ALICE-T3-20261230,ALICE,mc.yandex.com,body,prompt3,readable,yes,2
+SE/ALICE-T3-20261230,ALICE,mc.yandex.ru,address,AppMetrica device ID,readable,yes,2
+SE/ALICE-T3-20261230,ALICE,quasar.yandex.net,address,AppMetrica device ID,readable,yes,2
+SE/ALICE-T3-20261230,ALICE,report.appmetrica.yandex.net,address,AppMetrica device ID,readable,yes,5
+SE/ALICE-T3-20261230,ALICE,report.appmetrica.yandex.net,address,advertising ID,readable,yes,63
+SE/ALICE-T3-20261230,ALICE,report.appmetrica.yandex.net,address,app set ID,readable,yes,63
+SE/ALICE-T3-20261230,ALICE,report.appmetrica.yandex.net,body,AppMetrica device ID,readable,yes,2
+SE/ALICE-T3-20261230,ALICE,rpc.alice.yandex.ru,body,chat number,readable,yes,3
+SE/ALICE-T3-20261230,ALICE,rpc.alice.yandex.ru,headers,AppMetrica device ID,readable,yes,5
+SE/ALICE-T3-20261230,ALICE,startup.mobile.yandex.net,address,AppMetrica device ID,readable,yes,1
+SE/ALICE-T3-20261230,ALICE,startup.mobile.yandex.net,address,advertising ID,readable,yes,1
+SE/ALICE-T3-20261230,ALICE,startup.mobile.yandex.net,address,app set ID,readable,yes,1
+SE/ALICE-T3-20261230,ALICE,suggest.yandex.ru,address,prompt1,readable,yes,1
+SE/ALICE-T3-20261230,ALICE,surveys.yandex.ru,address,AppMetrica device ID,readable,yes,2
+SE/ALICE-T3-20261230,ALICE,uniproxy.alice.yandex.ru,websocket,AppMetrica device ID,readable,yes,2
+SE/ALICE-T3-20261230,ALICE,uniproxy.alice.yandex.ru,websocket,chat number,readable,yes,2
+SE/ALICE-T3-20261230,ALICE,yandex.ru,body,AppMetrica device ID,readable,yes,39
+SE/ALICE-T3-20261230,ALICE,yandex.ru,body,chat number,readable,yes,11
+SE/GIGACHAT-T1-20261230,GIGACHAT,clickbeat.sberdevices.ru,body,AppMetrica device ID,readable,yes,7
+SE/GIGACHAT-T1-20261230,GIGACHAT,clickbeat.sberdevices.ru,body,advertising ID,readable,yes,7
+SE/GIGACHAT-T1-20261230,GIGACHAT,clickbeat.sberdevices.ru,body,app set ID,readable,yes,7
+SE/GIGACHAT-T1-20261230,GIGACHAT,clickbeat.sberdevices.ru,body,chat number,readable,yes,5
+SE/GIGACHAT-T1-20261230,GIGACHAT,giga.chat,address,chat number,readable,yes,9
+SE/GIGACHAT-T1-20261230,GIGACHAT,giga.chat,body,prompt1,readable,yes,1
+SE/GIGACHAT-T1-20261230,GIGACHAT,giga.chat,body,prompt2,readable,yes,1
+SE/GIGACHAT-T1-20261230,GIGACHAT,giga.chat,body,prompt3,readable,yes,1
+SE/GIGACHAT-T1-20261230,GIGACHAT,report.appmetrica.yandex.net,address,AppMetrica device ID,readable,yes,20
+SE/GIGACHAT-T1-20261230,GIGACHAT,report.appmetrica.yandex.net,address,advertising ID,readable,yes,20
+SE/GIGACHAT-T1-20261230,GIGACHAT,report.appmetrica.yandex.net,address,app set ID,readable,yes,20
+SE/GIGACHAT-T1-20261230,GIGACHAT,startup.mobile.yandex.net,address,AppMetrica device ID,readable,yes,1
+SE/GIGACHAT-T1-20261230,GIGACHAT,startup.mobile.yandex.net,address,advertising ID,readable,yes,1
+SE/GIGACHAT-T1-20261230,GIGACHAT,startup.mobile.yandex.net,address,app set ID,readable,yes,1
+SE/GIGACHAT-T2-20261230,GIGACHAT,app-measurement.com,body,advertising ID,readable,yes,7
+SE/GIGACHAT-T2-20261230,GIGACHAT,clickbeat.sberdevices.ru,body,AppMetrica device ID,readable,yes,7
+SE/GIGACHAT-T2-20261230,GIGACHAT,clickbeat.sberdevices.ru,body,advertising ID,readable,yes,7
+SE/GIGACHAT-T2-20261230,GIGACHAT,clickbeat.sberdevices.ru,body,app set ID,readable,yes,7
+SE/GIGACHAT-T2-20261230,GIGACHAT,clickbeat.sberdevices.ru,body,chat number,readable,yes,4
+SE/GIGACHAT-T2-20261230,GIGACHAT,giga.chat,address,chat number,readable,yes,9
+SE/GIGACHAT-T2-20261230,GIGACHAT,giga.chat,body,prompt1,readable,yes,1
+SE/GIGACHAT-T2-20261230,GIGACHAT,giga.chat,body,prompt2,readable,yes,1
+SE/GIGACHAT-T2-20261230,GIGACHAT,giga.chat,body,prompt3,readable,yes,1
+SE/GIGACHAT-T2-20261230,GIGACHAT,report.appmetrica.yandex.net,address,AppMetrica device ID,readable,yes,15
+SE/GIGACHAT-T2-20261230,GIGACHAT,report.appmetrica.yandex.net,address,advertising ID,readable,yes,15
+SE/GIGACHAT-T2-20261230,GIGACHAT,report.appmetrica.yandex.net,address,app set ID,readable,yes,15
+SE/GIGACHAT-T2-20261230,GIGACHAT,startup.mobile.yandex.net,address,AppMetrica device ID,readable,yes,1
+SE/GIGACHAT-T2-20261230,GIGACHAT,startup.mobile.yandex.net,address,advertising ID,readable,yes,1
+SE/GIGACHAT-T2-20261230,GIGACHAT,startup.mobile.yandex.net,address,app set ID,readable,yes,1
+SE/GIGACHAT-T3-20261230,GIGACHAT,clickbeat.sberdevices.ru,body,AppMetrica device ID,readable,yes,7
+SE/GIGACHAT-T3-20261230,GIGACHAT,clickbeat.sberdevices.ru,body,advertising ID,readable,yes,7
+SE/GIGACHAT-T3-20261230,GIGACHAT,clickbeat.sberdevices.ru,body,app set ID,readable,yes,7
+SE/GIGACHAT-T3-20261230,GIGACHAT,clickbeat.sberdevices.ru,body,chat number,readable,yes,4
+SE/GIGACHAT-T3-20261230,GIGACHAT,giga.chat,address,chat number,readable,yes,9
+SE/GIGACHAT-T3-20261230,GIGACHAT,giga.chat,body,prompt1,readable,yes,1
+SE/GIGACHAT-T3-20261230,GIGACHAT,giga.chat,body,prompt2,readable,yes,1
+SE/GIGACHAT-T3-20261230,GIGACHAT,giga.chat,body,prompt3,readable,yes,1
+SE/GIGACHAT-T3-20261230,GIGACHAT,report.appmetrica.yandex.net,address,AppMetrica device ID,readable,yes,12
+SE/GIGACHAT-T3-20261230,GIGACHAT,report.appmetrica.yandex.net,address,advertising ID,readable,yes,12
+SE/GIGACHAT-T3-20261230,GIGACHAT,report.appmetrica.yandex.net,address,app set ID,readable,yes,12
+SE/GIGACHAT-T3-20261230,GIGACHAT,startup.mobile.yandex.net,address,AppMetrica device ID,readable,yes,1
+SE/GIGACHAT-T3-20261230,GIGACHAT,startup.mobile.yandex.net,address,advertising ID,readable,yes,1
+SE/GIGACHAT-T3-20261230,GIGACHAT,startup.mobile.yandex.net,address,app set ID,readable,yes,1
+US/ALICE-T1-20261230,ALICE,alice.yandex.ru,address,AppMetrica device ID,readable,yes,3
+US/ALICE-T1-20261230,ALICE,alice.yandex.ru,headers,AppMetrica device ID,readable,yes,6
+US/ALICE-T1-20261230,ALICE,alice.yandex.ru,websocket,AppMetrica device ID,readable,yes,2
+US/ALICE-T1-20261230,ALICE,alice.yandex.ru,websocket,chat number,readable,yes,1
+US/ALICE-T1-20261230,ALICE,alice.yandex.ru,websocket,prompt1,readable,yes,1
+US/ALICE-T1-20261230,ALICE,alice.yandex.ru,websocket,prompt2,readable,yes,1
+US/ALICE-T1-20261230,ALICE,alice.yandex.ru,websocket,prompt3,readable,yes,1
+US/ALICE-T1-20261230,ALICE,clck.yandex.net,body,AppMetrica device ID,readable,yes,6
+US/ALICE-T1-20261230,ALICE,mc.yandex.com,address,AppMetrica device ID,readable,yes,77
+US/ALICE-T1-20261230,ALICE,mc.yandex.com,address,chat number,readable,yes,54
+US/ALICE-T1-20261230,ALICE,mc.yandex.com,address,prompt1,readable,yes,9
+US/ALICE-T1-20261230,ALICE,mc.yandex.com,body,chat number,readable,yes,28
+US/ALICE-T1-20261230,ALICE,mc.yandex.com,body,prompt1,first 24 characters,NEW,3
+US/ALICE-T1-20261230,ALICE,mc.yandex.com,body,prompt1,readable,yes,13
+US/ALICE-T1-20261230,ALICE,mc.yandex.com,body,prompt2,readable,yes,2
+US/ALICE-T1-20261230,ALICE,mc.yandex.com,body,prompt3,readable,yes,2
+US/ALICE-T1-20261230,ALICE,mc.yandex.ru,address,AppMetrica device ID,readable,yes,2
+US/ALICE-T1-20261230,ALICE,quasar.yandex.net,address,AppMetrica device ID,readable,yes,2
+US/ALICE-T1-20261230,ALICE,report.appmetrica.yandex.net,address,AppMetrica device ID,readable,yes,5
+US/ALICE-T1-20261230,ALICE,report.appmetrica.yandex.net,address,advertising ID,readable,yes,54
+US/ALICE-T1-20261230,ALICE,report.appmetrica.yandex.net,address,app set ID,readable,yes,54
+US/ALICE-T1-20261230,ALICE,report.appmetrica.yandex.net,body,AppMetrica device ID,readable,yes,2
+US/ALICE-T1-20261230,ALICE,rpc.alice.yandex.ru,body,chat number,readable,yes,3
+US/ALICE-T1-20261230,ALICE,rpc.alice.yandex.ru,headers,AppMetrica device ID,readable,yes,5
+US/ALICE-T1-20261230,ALICE,startup.mobile.yandex.net,address,AppMetrica device ID,readable,yes,1
+US/ALICE-T1-20261230,ALICE,startup.mobile.yandex.net,address,advertising ID,readable,yes,1
+US/ALICE-T1-20261230,ALICE,startup.mobile.yandex.net,address,app set ID,readable,yes,1
+US/ALICE-T1-20261230,ALICE,suggest.yandex.ru,address,prompt1,readable,yes,1
+US/ALICE-T1-20261230,ALICE,surveys.yandex.ru,address,AppMetrica device ID,readable,yes,2
+US/ALICE-T1-20261230,ALICE,uniproxy.alice.yandex.ru,websocket,AppMetrica device ID,readable,yes,2
+US/ALICE-T1-20261230,ALICE,uniproxy.alice.yandex.ru,websocket,chat number,readable,yes,2
+US/ALICE-T1-20261230,ALICE,yandex.ru,body,AppMetrica device ID,readable,yes,35
+US/ALICE-T1-20261230,ALICE,yandex.ru,body,chat number,readable,yes,10
+US/ALICE-T1-20261230,ALICE,yandex.ru,body,prompt1,first 24 characters,NEW,1
+US/ALICE-T2-20261230,ALICE,alice.yandex.ru,address,AppMetrica device ID,readable,yes,3
+US/ALICE-T2-20261230,ALICE,alice.yandex.ru,headers,AppMetrica device ID,readable,yes,6
+US/ALICE-T2-20261230,ALICE,alice.yandex.ru,websocket,AppMetrica device ID,readable,yes,2
+US/ALICE-T2-20261230,ALICE,alice.yandex.ru,websocket,chat number,readable,yes,1
+US/ALICE-T2-20261230,ALICE,alice.yandex.ru,websocket,prompt1,readable,yes,1
+US/ALICE-T2-20261230,ALICE,alice.yandex.ru,websocket,prompt2,readable,yes,1
+US/ALICE-T2-20261230,ALICE,alice.yandex.ru,websocket,prompt3,readable,yes,1
+US/ALICE-T2-20261230,ALICE,clck.yandex.net,body,AppMetrica device ID,readable,yes,5
+US/ALICE-T2-20261230,ALICE,mc.yandex.com,address,AppMetrica device ID,readable,yes,70
+US/ALICE-T2-20261230,ALICE,mc.yandex.com,address,chat number,readable,yes,47
+US/ALICE-T2-20261230,ALICE,mc.yandex.com,address,prompt1,readable,yes,9
+US/ALICE-T2-20261230,ALICE,mc.yandex.com,body,chat number,readable,yes,26
+US/ALICE-T2-20261230,ALICE,mc.yandex.com,body,prompt1,readable,yes,12
+US/ALICE-T2-20261230,ALICE,mc.yandex.com,body,prompt2,readable,yes,2
+US/ALICE-T2-20261230,ALICE,mc.yandex.com,body,prompt3,readable,yes,2
+US/ALICE-T2-20261230,ALICE,mc.yandex.ru,address,AppMetrica device ID,readable,yes,2
+US/ALICE-T2-20261230,ALICE,mobileproxy.passport.yandex.net,address,AppMetrica device ID,readable,yes,4
+US/ALICE-T2-20261230,ALICE,quasar.yandex.net,address,AppMetrica device ID,readable,yes,2
+US/ALICE-T2-20261230,ALICE,report.appmetrica.yandex.net,address,AppMetrica device ID,readable,yes,56
+US/ALICE-T2-20261230,ALICE,report.appmetrica.yandex.net,address,advertising ID,readable,yes,51
+US/ALICE-T2-20261230,ALICE,report.appmetrica.yandex.net,address,app set ID,readable,yes,51
+US/ALICE-T2-20261230,ALICE,report.appmetrica.yandex.net,body,AppMetrica device ID,readable,yes,2
+US/ALICE-T2-20261230,ALICE,rpc.alice.yandex.ru,body,chat number,readable,yes,3
+US/ALICE-T2-20261230,ALICE,rpc.alice.yandex.ru,headers,AppMetrica device ID,readable,yes,5
+US/ALICE-T2-20261230,ALICE,startup.mobile.yandex.net,address,AppMetrica device ID,readable,yes,2
+US/ALICE-T2-20261230,ALICE,startup.mobile.yandex.net,address,advertising ID,readable,yes,1
+US/ALICE-T2-20261230,ALICE,startup.mobile.yandex.net,address,app set ID,readable,yes,1
+US/ALICE-T2-20261230,ALICE,suggest.yandex.ru,address,prompt1,readable,yes,1
+US/ALICE-T2-20261230,ALICE,surveys.yandex.ru,address,AppMetrica device ID,readable,yes,2
+US/ALICE-T2-20261230,ALICE,uniproxy.alice.yandex.ru,websocket,AppMetrica device ID,readable,yes,2
+US/ALICE-T2-20261230,ALICE,uniproxy.alice.yandex.ru,websocket,chat number,readable,yes,2
+US/ALICE-T2-20261230,ALICE,yandex.ru,body,AppMetrica device ID,readable,yes,85
+US/ALICE-T2-20261230,ALICE,yandex.ru,body,chat number,readable,yes,10
+US/ALICE-T3-20261230,ALICE,alice.yandex.ru,address,AppMetrica device ID,readable,yes,3
+US/ALICE-T3-20261230,ALICE,alice.yandex.ru,headers,AppMetrica device ID,readable,yes,7
+US/ALICE-T3-20261230,ALICE,alice.yandex.ru,websocket,AppMetrica device ID,readable,yes,2
+US/ALICE-T3-20261230,ALICE,alice.yandex.ru,websocket,chat number,readable,yes,1
+US/ALICE-T3-20261230,ALICE,alice.yandex.ru,websocket,prompt1,readable,yes,1
+US/ALICE-T3-20261230,ALICE,alice.yandex.ru,websocket,prompt2,readable,yes,1
+US/ALICE-T3-20261230,ALICE,alice.yandex.ru,websocket,prompt3,readable,yes,1
+US/ALICE-T3-20261230,ALICE,app-measurement.com,body,advertising ID,readable,yes,2
+US/ALICE-T3-20261230,ALICE,clck.yandex.net,body,AppMetrica device ID,readable,yes,6
+US/ALICE-T3-20261230,ALICE,mc.yandex.com,address,AppMetrica device ID,readable,yes,78
+US/ALICE-T3-20261230,ALICE,mc.yandex.com,address,chat number,readable,yes,55
+US/ALICE-T3-20261230,ALICE,mc.yandex.com,address,prompt1,readable,yes,9
+US/ALICE-T3-20261230,ALICE,mc.yandex.com,body,chat number,readable,yes,28
+US/ALICE-T3-20261230,ALICE,mc.yandex.com,body,prompt1,first 24 characters,NEW,3
+US/ALICE-T3-20261230,ALICE,mc.yandex.com,body,prompt1,readable,yes,13
+US/ALICE-T3-20261230,ALICE,mc.yandex.com,body,prompt2,readable,yes,2
+US/ALICE-T3-20261230,ALICE,mc.yandex.com,body,prompt3,readable,yes,2
+US/ALICE-T3-20261230,ALICE,mc.yandex.ru,address,AppMetrica device ID,readable,yes,6
+US/ALICE-T3-20261230,ALICE,mc.yandex.ru,address,chat number,readable,yes,4
+US/ALICE-T3-20261230,ALICE,quasar.yandex.net,address,AppMetrica device ID,readable,yes,2
+US/ALICE-T3-20261230,ALICE,report.appmetrica.yandex.net,address,AppMetrica device ID,readable,yes,5
+US/ALICE-T3-20261230,ALICE,report.appmetrica.yandex.net,address,advertising ID,readable,yes,54
+US/ALICE-T3-20261230,ALICE,report.appmetrica.yandex.net,address,app set ID,readable,yes,54
+US/ALICE-T3-20261230,ALICE,report.appmetrica.yandex.net,body,AppMetrica device ID,readable,yes,2
+US/ALICE-T3-20261230,ALICE,rpc.alice.yandex.ru,body,chat number,readable,yes,3
+US/ALICE-T3-20261230,ALICE,rpc.alice.yandex.ru,headers,AppMetrica device ID,readable,yes,5
+US/ALICE-T3-20261230,ALICE,startup.mobile.yandex.net,address,AppMetrica device ID,readable,yes,1
+US/ALICE-T3-20261230,ALICE,startup.mobile.yandex.net,address,advertising ID,readable,yes,1
+US/ALICE-T3-20261230,ALICE,startup.mobile.yandex.net,address,app set ID,readable,yes,1
+US/ALICE-T3-20261230,ALICE,suggest.yandex.ru,address,prompt1,readable,yes,1
+US/ALICE-T3-20261230,ALICE,surveys.yandex.ru,address,AppMetrica device ID,readable,yes,2
+US/ALICE-T3-20261230,ALICE,uniproxy.alice.yandex.ru,websocket,AppMetrica device ID,readable,yes,3
+US/ALICE-T3-20261230,ALICE,uniproxy.alice.yandex.ru,websocket,chat number,readable,yes,3
+US/ALICE-T3-20261230,ALICE,yandex.ru,address,AppMetrica device ID,readable,yes,3
+US/ALICE-T3-20261230,ALICE,yandex.ru,address,chat number,readable,yes,3
+US/ALICE-T3-20261230,ALICE,yandex.ru,body,AppMetrica device ID,readable,yes,38
+US/ALICE-T3-20261230,ALICE,yandex.ru,body,chat number,readable,yes,10
+US/ALICE-T3-20261230,ALICE,yandex.ru,body,prompt1,first 24 characters,NEW,1
+US/ALICE-T3-20261230,ALICE,yandex.ru,headers,AppMetrica device ID,readable,yes,6
+US/ALICE-T3-20261230,ALICE,yandex.ru,headers,chat number,readable,yes,6
+US/GIGACHAT-T1-20261230,GIGACHAT,clickbeat.sberdevices.ru,body,AppMetrica device ID,readable,yes,6
+US/GIGACHAT-T1-20261230,GIGACHAT,clickbeat.sberdevices.ru,body,advertising ID,readable,yes,7
+US/GIGACHAT-T1-20261230,GIGACHAT,clickbeat.sberdevices.ru,body,app set ID,readable,yes,7
+US/GIGACHAT-T1-20261230,GIGACHAT,clickbeat.sberdevices.ru,body,chat number,readable,yes,5
+US/GIGACHAT-T1-20261230,GIGACHAT,giga.chat,address,chat number,readable,yes,9
+US/GIGACHAT-T1-20261230,GIGACHAT,giga.chat,body,prompt1,readable,yes,1
+US/GIGACHAT-T1-20261230,GIGACHAT,giga.chat,body,prompt2,readable,yes,1
+US/GIGACHAT-T1-20261230,GIGACHAT,giga.chat,body,prompt3,readable,yes,1
+US/GIGACHAT-T1-20261230,GIGACHAT,report.appmetrica.yandex.net,address,AppMetrica device ID,readable,yes,11
+US/GIGACHAT-T1-20261230,GIGACHAT,report.appmetrica.yandex.net,address,advertising ID,readable,yes,11
+US/GIGACHAT-T1-20261230,GIGACHAT,report.appmetrica.yandex.net,address,app set ID,readable,yes,11
+US/GIGACHAT-T1-20261230,GIGACHAT,startup.mobile.yandex.net,address,AppMetrica device ID,readable,yes,1
+US/GIGACHAT-T1-20261230,GIGACHAT,startup.mobile.yandex.net,address,advertising ID,readable,yes,1
+US/GIGACHAT-T1-20261230,GIGACHAT,startup.mobile.yandex.net,address,app set ID,readable,yes,1
+US/GIGACHAT-T2-20261230,GIGACHAT,clickbeat.sberdevices.ru,body,AppMetrica device ID,readable,yes,7
+US/GIGACHAT-T2-20261230,GIGACHAT,clickbeat.sberdevices.ru,body,advertising ID,readable,yes,7
+US/GIGACHAT-T2-20261230,GIGACHAT,clickbeat.sberdevices.ru,body,app set ID,readable,yes,7
+US/GIGACHAT-T2-20261230,GIGACHAT,clickbeat.sberdevices.ru,body,chat number,readable,yes,5
+US/GIGACHAT-T2-20261230,GIGACHAT,giga.chat,address,chat number,readable,yes,9
+US/GIGACHAT-T2-20261230,GIGACHAT,giga.chat,body,prompt1,readable,yes,1
+US/GIGACHAT-T2-20261230,GIGACHAT,giga.chat,body,prompt2,readable,yes,1
+US/GIGACHAT-T2-20261230,GIGACHAT,giga.chat,body,prompt3,readable,yes,1
+US/GIGACHAT-T2-20261230,GIGACHAT,report.appmetrica.yandex.net,address,AppMetrica device ID,readable,yes,10
+US/GIGACHAT-T2-20261230,GIGACHAT,report.appmetrica.yandex.net,address,advertising ID,readable,yes,10
+US/GIGACHAT-T2-20261230,GIGACHAT,report.appmetrica.yandex.net,address,app set ID,readable,yes,10
+US/GIGACHAT-T2-20261230,GIGACHAT,startup.mobile.yandex.net,address,AppMetrica device ID,readable,yes,1
+US/GIGACHAT-T2-20261230,GIGACHAT,startup.mobile.yandex.net,address,advertising ID,readable,yes,1
+US/GIGACHAT-T2-20261230,GIGACHAT,startup.mobile.yandex.net,address,app set ID,readable,yes,1
+US/GIGACHAT-T3-20261230,GIGACHAT,clickbeat.sberdevices.ru,body,AppMetrica device ID,readable,yes,6
+US/GIGACHAT-T3-20261230,GIGACHAT,clickbeat.sberdevices.ru,body,advertising ID,readable,yes,6
+US/GIGACHAT-T3-20261230,GIGACHAT,clickbeat.sberdevices.ru,body,app set ID,readable,yes,6
+US/GIGACHAT-T3-20261230,GIGACHAT,clickbeat.sberdevices.ru,body,chat number,readable,yes,4
+US/GIGACHAT-T3-20261230,GIGACHAT,giga.chat,address,chat number,readable,yes,9
+US/GIGACHAT-T3-20261230,GIGACHAT,giga.chat,body,prompt1,readable,yes,1
+US/GIGACHAT-T3-20261230,GIGACHAT,giga.chat,body,prompt2,readable,yes,1
+US/GIGACHAT-T3-20261230,GIGACHAT,giga.chat,body,prompt3,readable,yes,1
+US/GIGACHAT-T3-20261230,GIGACHAT,report.appmetrica.yandex.net,address,AppMetrica device ID,readable,yes,10
+US/GIGACHAT-T3-20261230,GIGACHAT,report.appmetrica.yandex.net,address,advertising ID,readable,yes,10
+US/GIGACHAT-T3-20261230,GIGACHAT,report.appmetrica.yandex.net,address,app set ID,readable,yes,10
+US/GIGACHAT-T3-20261230,GIGACHAT,startup.mobile.yandex.net,address,AppMetrica device ID,readable,yes,1
+US/GIGACHAT-T3-20261230,GIGACHAT,startup.mobile.yandex.net,address,advertising ID,readable,yes,1
+US/GIGACHAT-T3-20261230,GIGACHAT,startup.mobile.yandex.net,address,app set ID,readable,yes,1

@@ -1,0 +1,73 @@
+﻿seconds,method,host,kind,company,reply_status,marked_encrypted,data_found
+0.0,POST,firebaseinstallations.googleapis.com,unlabelled,Google Firebase,200,,
+0.82,POST,sentry-api.sberdevices.ru,first party,,200,,
+2.47,GET,giga.chat,first party,,200,,
+2.97,GET,giga.chat,first party,,200,,
+3.01,GET,giga.chat,first party,,200,,
+4.3,POST,android.clients.google.com,phone system,,200,,
+4.63,POST,giga.chat,first party,,200,,
+5.3,POST,giga.chat,first party,,201,,
+6.34,GET,giga.chat,first party,,200,,
+6.34,GET,giga.chat,first party,,200,,
+6.34,GET,giga.chat,first party,,200,,
+6.88,GET,startup.mobile.yandex.net,unlabelled,Yandex AppMetrica (app analytics),200,,AppMetrica device ID; advertising ID; app set ID
+7.28,GET,giga.chat,first party,,200,,
+7.33,GET,giga.chat,first party,,200,,
+7.78,GET,giga.chat,first party,,200,,
+18.28,POST,report.appmetrica.yandex.net,unlabelled,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+18.89,POST,report.appmetrica.yandex.net,unlabelled,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+20.25,POST,report.appmetrica.yandex.net,unlabelled,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+21.19,POST,giga.chat,first party,,200,,
+21.94,POST,report.appmetrica.yandex.net,unlabelled,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+22.47,POST,report.appmetrica.yandex.net,unlabelled,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+22.97,GET,giga.chat,first party,,200,,
+23.19,GET,giga.chat,first party,,200,,
+23.38,GET,giga.chat,first party,,200,,
+23.67,POST,report.appmetrica.yandex.net,unlabelled,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+29.77,POST,report.appmetrica.yandex.net,unlabelled,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+33.42,POST,report.appmetrica.yandex.net,unlabelled,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+35.84,POST,android.clients.google.com,phone system,,200,,
+38.63,POST,report.appmetrica.yandex.net,unlabelled,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+39.49,GET,cdn-app.sberdevices.ru,first party,,0,,
+39.56,POST,clickbeat.sberdevices.ru,first party,,200,,AppMetrica device ID; advertising ID; app set ID
+41.72,POST,report.appmetrica.yandex.net,unlabelled,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+43.41,POST,android.clients.google.com,phone system,,400,,
+44.51,POST,report.appmetrica.yandex.net,unlabelled,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+44.95,POST,report.appmetrica.yandex.net,unlabelled,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+45.56,POST,android.googleapis.com,unlabelled,,400,,
+46.8,POST,www.google.com,tracker,,200,,
+72.55,GET,giga.chat,first party,,200,,
+74.45,POST,giga.chat,first party,,200,,prompt 1
+75.71,POST,report.appmetrica.yandex.net,unlabelled,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+82.91,GET,giga.chat,first party,,200,,
+82.92,GET,giga.chat,first party,,200,,chat number
+82.94,POST,clickbeat.sberdevices.ru,first party,,200,,AppMetrica device ID; advertising ID; app set ID
+83.87,POST,report.appmetrica.yandex.net,unlabelled,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+84.79,GET,giga.chat,first party,,200,,chat number
+84.99,POST,report.appmetrica.yandex.net,unlabelled,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+85.57,GET,favicon.yandex.net,unlabelled,Yandex (icons of web pages),200,,
+85.58,GET,favicon.yandex.net,unlabelled,Yandex (icons of web pages),200,,
+85.67,GET,favicon.yandex.net,unlabelled,Yandex (icons of web pages),200,,
+85.69,GET,favicon.yandex.net,unlabelled,Yandex (icons of web pages),200,,
+85.69,GET,favicon.yandex.net,unlabelled,Yandex (icons of web pages),200,,
+86.44,GET,favicon.yandex.net,unlabelled,Yandex (icons of web pages),200,,
+87.14,GET,giga.chat,first party,,200,,chat number
+87.46,POST,report.appmetrica.yandex.net,unlabelled,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+88.5,POST,report.appmetrica.yandex.net,unlabelled,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+94.56,POST,clickbeat.sberdevices.ru,first party,,200,,AppMetrica device ID; advertising ID; app set ID; chat number
+113.92,POST,clickbeat.sberdevices.ru,first party,,200,,AppMetrica device ID; advertising ID; app set ID; chat number
+126.44,GET,giga.chat,first party,,200,,
+126.94,POST,report.appmetrica.yandex.net,unlabelled,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+127.57,POST,giga.chat,first party,,200,,chat number; prompt 2
+133.13,GET,giga.chat,first party,,200,,chat number
+133.51,GET,giga.chat,first party,,200,,chat number
+134.17,POST,report.appmetrica.yandex.net,unlabelled,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+135.56,POST,clickbeat.sberdevices.ru,first party,,200,,AppMetrica device ID; advertising ID; app set ID; chat number
+156.72,POST,clickbeat.sberdevices.ru,first party,,200,,AppMetrica device ID; advertising ID; app set ID; chat number
+163.81,GET,giga.chat,first party,,200,,
+164.56,POST,giga.chat,first party,,200,,chat number; prompt 3
+166.41,GET,giga.chat,first party,,200,,chat number
+166.74,GET,giga.chat,first party,,200,,chat number
+167.71,POST,report.appmetrica.yandex.net,unlabelled,Yandex AppMetrica (app analytics),200,yes,AppMetrica device ID; advertising ID; app set ID
+193.96,POST,clickbeat.sberdevices.ru,first party,,200,,AppMetrica device ID; advertising ID; app set ID; chat number
+200.46,POST,accounts.google.com,tracker,,200,,
